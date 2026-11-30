@@ -1,25 +1,9 @@
 {
  "stock": "AMZN",
  "name": "亞馬遜",
- "price": 244.43,
- "change_pct": -3.12,
+ "price": 258.74,
+ "change_pct": 1.82,
  "ohlc": [
-  {
-   "time": "2026-09-02",
-   "o": 254.26,
-   "h": 256.24,
-   "l": 253.4,
-   "c": 254.98,
-   "v": 24013300
-  },
-  {
-   "time": "2026-09-03",
-   "o": 256.2,
-   "h": 259.5,
-   "l": 256.0,
-   "c": 258.9,
-   "v": 26891500
-  },
   {
    "time": "2026-09-04",
    "o": 259.07,
@@ -483,23 +467,37 @@
    "l": 235.96,
    "c": 244.43,
    "v": 62479500
+  },
+  {
+   "time": "2026-11-27",
+   "o": 250.45,
+   "h": 255.28,
+   "l": 248.45,
+   "c": 254.12,
+   "v": 27263100
+  },
+  {
+   "time": "2026-11-30",
+   "o": 256.7,
+   "h": 261.18,
+   "l": 255.63,
+   "c": 258.74,
+   "v": 45178723
   }
  ],
  "sr": {
-  "price": 244.43,
+  "price": 258.74,
   "resistance": [
-   246.35,
-   247.78
+   259.49,
+   261.12
   ],
   "support": [
-   244.3,
-   238.25
+   257.04,
+   256.16
   ],
   "strong_support": 196.0
  },
  "spark": [
-  254.98,
-  258.9,
   258.51,
   256.97,
   252.4,
@@ -557,150 +555,155 @@
   246.82,
   255.39,
   252.29,
-  244.43
+  244.43,
+  254.12,
+  258.74
  ],
- "spark_start": "2026-09-02",
- "spark_end": "2026-11-25",
+ "spark_start": "2026-09-04",
+ "spark_end": "2026-11-30",
  "fundamental": {
-  "pe_trailing": 19.759903,
-  "pe_forward": 22.371244,
+  "pe_trailing": 20.916733,
+  "pe_forward": 23.680954,
   "eps_trailing": 12.37,
   "eps_forward": 10.92608,
   "stale": false,
   "source": "yfinance"
  },
- "levels": null,
+ "levels": {
+  "entry": 258.74,
+  "stop": 240.63,
+  "target": 304.02,
+  "atr_bracket": 304.02,
+  "measured_move": 294.0,
+  "target_band": [
+   294.0,
+   304.02
+  ],
+  "stop_pct": -7.0,
+  "target_pct": 17.5,
+  "rr": 2.5,
+  "atr_pct": 3.9,
+  "swing_stop": 232.9,
+  "chandelier": 240.68,
+  "fib_targets": []
+ },
  "generated_for": "detail",
  "overlays": [
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Weeks Before His Wife Needs a Nursing Home, He Buys a $75,000 SUV Online. Medicaid Ignores One Car Whatever It Costs, Ta",
+   "label": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
    "value": {
-    "headline": "Weeks Before His Wife Needs a Nursing Home, He Buys a $75,000 SUV Online. Medicaid Ignores One Car Whatever It Costs, Taking $75,000 Off the Savings It Expects Them to Spend Down",
+    "headline": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1795737847,
-    "url": "https://247wallst.com/personal-finance/2026/11/26/weeks-before-his-wife-needs-a-nursing-home-he-buys-a-75000-suv-online-medicaid-ignores-one-car-whatever-it-costs-taking-75000-off-the-savings-it-expects-them-to-spend-down/?.tsrc=rss",
+    "ts": 1796077498,
+    "url": "https://finance.yahoo.com/video/openai-and-anthropic-hit-the-brakes-is-ai-moving-too-fast-222458812.html?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/personal-finance/2026/11/26/weeks-before-his-wife-needs-a-nursing-home-he-buys-a-75000-suv-online-medicaid-ignores-one-car-whatever-it-costs-taking-75000-off-the-savings-it-expects-them-to-spend-down/?.tsrc=rss"
+     "https://finance.yahoo.com/video/openai-and-anthropic-hit-the-brakes-is-ai-moving-too-fast-222458812.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Amazon tried to kill Musk’s plan for 1 million AI satellites. The FCC chair scolded it and gave SpaceX the green light",
+   "label": "Is oversupply contributing to rising GPU prices, falling token costs?",
    "value": {
-    "headline": "Amazon tried to kill Musk’s plan for 1 million AI satellites. The FCC chair scolded it and gave SpaceX the green light",
+    "headline": "Is oversupply contributing to rising GPU prices, falling token costs?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1795735800,
-    "url": "https://finance.yahoo.com/technology/ai/articles/amazon-tried-kill-musk-plan-233000718.html?.tsrc=rss",
+    "ts": 1796076381,
+    "url": "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/amazon-tried-kill-musk-plan-233000718.html?.tsrc=rss"
+     "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Steve Cohen’s 5 Biggest Stock Bets for 2027",
+   "label": "Billionaire George Soros’ Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding",
    "value": {
-    "headline": "Steve Cohen’s 5 Biggest Stock Bets for 2027",
+    "headline": "Billionaire George Soros’ Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1795730774,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/steve-cohen-5-biggest-stock-220614898.html?.tsrc=rss",
+    "ts": 1796075073,
+    "url": "https://247wallst.com/investing/2026/11/30/billionaire-george-soros-fund-grew-its-intel-stake-2730-to-340-million-making-it-the-top-holding/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/steve-cohen-5-biggest-stock-220614898.html?.tsrc=rss"
+     "https://247wallst.com/investing/2026/11/30/billionaire-george-soros-fund-grew-its-intel-stake-2730-to-340-million-making-it-the-top-holding/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Jensen Huang’s Return Doesn’t Make Nvidia Stock (NVDA) a Buy",
+   "label": "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?",
    "value": {
-    "headline": "Jensen Huang’s Return Doesn’t Make Nvidia Stock (NVDA) a Buy",
+    "headline": "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1795728120,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-return-doesn-t-212200380.html?.tsrc=rss",
+    "ts": 1796073540,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-back-above-211900077.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-return-doesn-t-212200380.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-back-above-211900077.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "SpaceX Stocks Rise 1.3% as FCC Approves 1 Million Orbital Data Center Satellites",
+   "label": "Wall Street tech stocks suffer worst November in 18 years",
    "value": {
-    "headline": "SpaceX Stocks Rise 1.3% as FCC Approves 1 Million Orbital Data Center Satellites",
+    "headline": "Wall Street tech stocks suffer worst November in 18 years",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1795720228,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stocks-rise-1-3-191028542.html?.tsrc=rss",
+    "ts": 1796071367,
+    "url": "https://uk.finance.yahoo.com/news/wall-street-tech-stocks-suffer-204247617.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/spacex-stocks-rise-1-3-191028542.html?.tsrc=rss"
+     "https://uk.finance.yahoo.com/news/wall-street-tech-stocks-suffer-204247617.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 18 則（最高 1 來源確認）",
+   "label": "新聞聲量 21 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 18,
+    "headline_count": 21,
     "max_source_count": 1,
     "distinct_sources": [
+     "udn",
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  },
-  {
-   "source": "hackernews",
-   "kind": "sentiment",
-   "label": "HN 討論熱度 12 篇 / 264 分 / 149 留言",
-   "value": {
-    "metric": "hn_buzz",
-    "points": 264,
-    "comments": 149,
-    "n": 12,
-    "window_hours": 72
-   },
-   "severity": "info",
-   "as_of": "2026-11-27",
-   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
    "source": "sec_ftd",
@@ -714,7 +717,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

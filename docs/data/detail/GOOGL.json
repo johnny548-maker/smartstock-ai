@@ -1,25 +1,9 @@
 {
  "stock": "GOOGL",
- "name": "Alphabet Inc. - Class A Common Stock",
- "price": 273.1,
- "change_pct": -2.13,
+ "name": "Alphabet",
+ "price": 295.16,
+ "change_pct": 7.35,
  "ohlc": [
-  {
-   "time": "2026-09-02",
-   "o": 333.85,
-   "h": 339.78,
-   "l": 332.61,
-   "c": 336.9,
-   "v": 22582300
-  },
-  {
-   "time": "2026-09-03",
-   "o": 340.34,
-   "h": 344.46,
-   "l": 339.84,
-   "c": 342.26,
-   "v": 20726900
-  },
   {
    "time": "2026-09-04",
    "o": 342.47,
@@ -483,20 +467,37 @@
    "l": 262.73,
    "c": 273.1,
    "v": 41283700
+  },
+  {
+   "time": "2026-11-27",
+   "o": 279.14,
+   "h": 279.58,
+   "l": 270.03,
+   "c": 274.96,
+   "v": 22623000
+  },
+  {
+   "time": "2026-11-30",
+   "o": 278.52,
+   "h": 295.75,
+   "l": 278.4,
+   "c": 295.16,
+   "v": 69049943
   }
  ],
  "sr": {
-  "price": 273.1,
+  "price": 295.16,
   "resistance": [
    295.43,
    296.49
   ],
-  "support": [],
-  "strong_support": 276.92
+  "support": [
+   293.72,
+   277.07
+  ],
+  "strong_support": 271.77
  },
  "spark": [
-  336.9,
-  342.26,
   338.46,
   338.36,
   330.65,
@@ -554,14 +555,153 @@
   265.29,
   282.1,
   279.05,
-  273.1
+  273.1,
+  274.96,
+  295.16
  ],
- "spark_start": "2026-09-02",
- "spark_end": "2026-11-25",
- "fundamental": null,
+ "spark_start": "2026-09-04",
+ "spark_end": "2026-11-30",
+ "fundamental": {
+  "pe_trailing": 15.413055,
+  "pe_forward": 19.294807,
+  "eps_trailing": 19.15,
+  "eps_forward": 15.29738,
+  "stale": false,
+  "source": "yfinance"
+ },
  "levels": null,
  "generated_for": "detail",
  "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
+   "value": {
+    "headline": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796077498,
+    "url": "https://finance.yahoo.com/video/openai-and-anthropic-hit-the-brakes-is-ai-moving-too-fast-222458812.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/video/openai-and-anthropic-hit-the-brakes-is-ai-moving-too-fast-222458812.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-11-30",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Is oversupply contributing to rising GPU prices, falling token costs?",
+   "value": {
+    "headline": "Is oversupply contributing to rising GPU prices, falling token costs?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796076381,
+    "url": "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-11-30",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Stock Market Today: Dow Rallies As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
+   "value": {
+    "headline": "Stock Market Today: Dow Rallies As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796075558,
+    "url": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-11-30",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?",
+   "value": {
+    "headline": "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796073540,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-back-above-211900077.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-back-above-211900077.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-11-30",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Stocks Close Out Volatile November With a Win: Stock Market Today",
+   "value": {
+    "headline": "Stocks Close Out Volatile November With a Win: Stock Market Today",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796072946,
+    "url": "https://www.kiplinger.com/investing/stocks/stocks-close-out-volatile-november-with-a-win-stock-market-today?.tsrc=rss",
+    "urls": [
+     "https://www.kiplinger.com/investing/stocks/stocks-close-out-volatile-november-with-a-win-stock-market-today?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-11-30",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 19,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-11-30",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "hackernews",
+   "kind": "sentiment",
+   "label": "HN 討論熱度 20 篇 / 70 分 / 26 留言",
+   "value": {
+    "metric": "hn_buzz",
+    "points": 70,
+    "comments": 26,
+    "n": 20,
+    "window_hours": 72
+   },
+   "severity": "info",
+   "as_of": "2026-11-30",
+   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
+  },
   {
    "source": "sec_ftd",
    "kind": "chip",
@@ -574,7 +714,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-11-28",
+   "as_of": "2026-11-30",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

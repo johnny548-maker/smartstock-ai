@@ -1,25 +1,9 @@
 {
  "stock": "RBBN",
  "name": "Ribbon Communications",
- "price": 1.2,
- "change_pct": -3.23,
+ "price": 1.17,
+ "change_pct": -0.85,
  "ohlc": [
-  {
-   "time": "2026-09-02",
-   "o": 1.96,
-   "h": 1.97,
-   "l": 1.94,
-   "c": 1.96,
-   "v": 563200
-  },
-  {
-   "time": "2026-09-03",
-   "o": 1.97,
-   "h": 2.0,
-   "l": 1.94,
-   "c": 1.99,
-   "v": 606000
-  },
   {
    "time": "2026-09-04",
    "o": 1.99,
@@ -483,10 +467,26 @@
    "l": 1.18,
    "c": 1.2,
    "v": 661100
+  },
+  {
+   "time": "2026-11-27",
+   "o": 1.24,
+   "h": 1.25,
+   "l": 1.16,
+   "c": 1.18,
+   "v": 633700
+  },
+  {
+   "time": "2026-11-30",
+   "o": 1.2,
+   "h": 1.23,
+   "l": 1.15,
+   "c": 1.17,
+   "v": 2154787
   }
  ],
  "sr": {
-  "price": 1.2,
+  "price": 1.17,
   "resistance": [
    1.51,
    1.53
@@ -495,8 +495,6 @@
   "strong_support": 1.28
  },
  "spark": [
-  1.96,
-  1.99,
   1.99,
   1.95,
   1.97,
@@ -554,28 +552,13 @@
   1.23,
   1.28,
   1.24,
-  1.2
+  1.2,
+  1.18,
+  1.17
  ],
- "spark_start": "2026-09-02",
- "spark_end": "2026-11-25",
+ "spark_start": "2026-09-04",
+ "spark_end": "2026-11-30",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail",
- "overlays": [
-  {
-   "source": "sec_ftd",
-   "kind": "chip",
-   "label": "FTD 交割失敗偏高（連續 2 個交割日）",
-   "value": {
-    "total_shares": 5539,
-    "days": 2,
-    "max_shares": 5510,
-    "persistent": true,
-    "elevated": false
-   },
-   "severity": "warn",
-   "as_of": "2026-11-28",
-   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
-  }
- ]
+ "generated_for": "detail"
 }

@@ -1,25 +1,9 @@
 {
  "stock": "MSFT",
  "name": "微軟",
- "price": 489.93,
- "change_pct": -1.25,
+ "price": 487.2,
+ "change_pct": -1.15,
  "ohlc": [
-  {
-   "time": "2026-09-02",
-   "o": 498.89,
-   "h": 499.31,
-   "l": 492.86,
-   "c": 495.86,
-   "v": 15336100
-  },
-  {
-   "time": "2026-09-03",
-   "o": 500.69,
-   "h": 514.66,
-   "l": 499.83,
-   "c": 509.14,
-   "v": 24125900
-  },
   {
    "time": "2026-09-04",
    "o": 509.02,
@@ -483,13 +467,29 @@
    "l": 477.39,
    "c": 489.93,
    "v": 26759500
+  },
+  {
+   "time": "2026-11-27",
+   "o": 499.76,
+   "h": 500.47,
+   "l": 488.83,
+   "c": 492.85,
+   "v": 12489400
+  },
+  {
+   "time": "2026-11-30",
+   "o": 494.62,
+   "h": 495.87,
+   "l": 485.79,
+   "c": 487.2,
+   "v": 39885762
   }
  ],
  "sr": {
-  "price": 489.93,
+  "price": 487.2,
   "resistance": [
-   508.97,
-   511.78
+   488.25,
+   508.97
   ],
   "support": [
    486.29,
@@ -498,8 +498,6 @@
   "strong_support": 347.87
  },
  "spark": [
-  495.86,
-  509.14,
   498.74,
   493.0,
   490.7,
@@ -557,15 +555,17 @@
   484.52,
   492.5,
   496.13,
-  489.93
+  489.93,
+  492.85,
+  487.2
  ],
- "spark_start": "2026-09-02",
- "spark_end": "2026-11-25",
+ "spark_start": "2026-09-04",
+ "spark_end": "2026-11-30",
  "fundamental": {
-  "pe_trailing": 25.57046,
-  "pe_forward": 20.241896,
+  "pe_trailing": 25.427977,
+  "pe_forward": 20.109123,
   "eps_trailing": 19.16,
-  "eps_forward": 24.20376,
+  "eps_forward": 24.22781,
   "stale": false,
   "source": "yfinance"
  },
@@ -575,101 +575,101 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "LUNR Aerospace Appoints Draganfly CEO Cameron Chell to Board of Directors",
+   "label": "A $3,000 Monthly Dividend Paycheck Could Take $600,000 or $1.2 Million",
    "value": {
-    "headline": "LUNR Aerospace Appoints Draganfly CEO Cameron Chell to Board of Directors",
+    "headline": "A $3,000 Monthly Dividend Paycheck Could Take $600,000 or $1.2 Million",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1795734000,
-    "url": "https://finance.yahoo.com/technology/articles/lunr-aerospace-appoints-draganfly-ceo-230000859.html?.tsrc=rss",
+    "ts": 1796078828,
+    "url": "https://247wallst.com/investing/2026/11/30/a-3000-monthly-dividend-paycheck-could-take-600000-or-1-2-million/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/articles/lunr-aerospace-appoints-draganfly-ceo-230000859.html?.tsrc=rss"
+     "https://247wallst.com/investing/2026/11/30/a-3000-monthly-dividend-paycheck-could-take-600000-or-1-2-million/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Tech Stock Sell-Off: Down 13%, Is Microsoft a Buy Now?",
+   "label": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
    "value": {
-    "headline": "Tech Stock Sell-Off: Down 13%, Is Microsoft a Buy Now?",
+    "headline": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1795731602,
-    "url": "https://www.fool.com/investing/2026/11/26/tech-stock-sell-off-down-13-is-microsoft-a-buy-now/?.tsrc=rss",
+    "ts": 1796077498,
+    "url": "https://finance.yahoo.com/video/openai-and-anthropic-hit-the-brakes-is-ai-moving-too-fast-222458812.html?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/11/26/tech-stock-sell-off-down-13-is-microsoft-a-buy-now/?.tsrc=rss"
+     "https://finance.yahoo.com/video/openai-and-anthropic-hit-the-brakes-is-ai-moving-too-fast-222458812.html?.tsrc=rss"
     ]
    },
-   "severity": "warn",
-   "as_of": "2026-11-27",
+   "severity": "info",
+   "as_of": "2026-11-30",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Steve Cohen’s 5 Biggest Stock Bets for 2027",
+   "label": "Is oversupply contributing to rising GPU prices, falling token costs?",
    "value": {
-    "headline": "Steve Cohen’s 5 Biggest Stock Bets for 2027",
+    "headline": "Is oversupply contributing to rising GPU prices, falling token costs?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1795730774,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/steve-cohen-5-biggest-stock-220614898.html?.tsrc=rss",
+    "ts": 1796076381,
+    "url": "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/steve-cohen-5-biggest-stock-220614898.html?.tsrc=rss"
+     "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Jensen Huang’s Return Doesn’t Make Nvidia Stock (NVDA) a Buy",
+   "label": "Billionaire Steve Cohen’s 5 Biggest Stock Bets for 2027",
    "value": {
-    "headline": "Jensen Huang’s Return Doesn’t Make Nvidia Stock (NVDA) a Buy",
+    "headline": "Billionaire Steve Cohen’s 5 Biggest Stock Bets for 2027",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1795728120,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-return-doesn-t-212200380.html?.tsrc=rss",
+    "ts": 1796075588,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-steve-cohen-5-biggest-215308185.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-return-doesn-t-212200380.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/billionaire-steve-cohen-5-biggest-215308185.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Microsoft Stocks Slip 1.25% While Nadella Backs Cheaper In-House AI Models",
+   "label": "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?",
    "value": {
-    "headline": "Microsoft Stocks Slip 1.25% While Nadella Backs Cheaper In-House AI Models",
+    "headline": "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1795718520,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-slip-1-25-184200035.html?.tsrc=rss",
+    "ts": 1796073540,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-back-above-211900077.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-slip-1-25-184200035.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-back-above-211900077.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -684,7 +684,7 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
@@ -699,7 +699,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

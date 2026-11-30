@@ -1,25 +1,9 @@
 {
  "stock": "NDSN",
  "name": "Nordson Corp",
- "price": 321.02,
- "change_pct": 0.27,
+ "price": 324.98,
+ "change_pct": 0.25,
  "ohlc": [
-  {
-   "time": "2026-09-02",
-   "o": 315.77,
-   "h": 320.01,
-   "l": 313.2,
-   "c": 315.68,
-   "v": 322300
-  },
-  {
-   "time": "2026-09-03",
-   "o": 315.68,
-   "h": 316.94,
-   "l": 310.97,
-   "c": 316.54,
-   "v": 213300
-  },
   {
    "time": "2026-09-04",
    "o": 316.13,
@@ -483,23 +467,37 @@
    "l": 309.7,
    "c": 321.02,
    "v": 211200
+  },
+  {
+   "time": "2026-11-27",
+   "o": 326.29,
+   "h": 328.46,
+   "l": 321.94,
+   "c": 324.17,
+   "v": 129800
+  },
+  {
+   "time": "2026-11-30",
+   "o": 325.93,
+   "h": 327.33,
+   "l": 322.47,
+   "c": 324.98,
+   "v": 494016
   }
  ],
  "sr": {
-  "price": 321.02,
+  "price": 324.98,
   "resistance": [
    325.35,
    330.22
   ],
   "support": [
-   318.68,
-   311.55
+   322.21,
+   318.68
   ],
   "strong_support": 161.81
  },
  "spark": [
-  315.68,
-  316.54,
   317.41,
   315.85,
   313.0,
@@ -557,14 +555,131 @@
   307.22,
   322.63,
   320.15,
-  321.02
+  321.02,
+  324.17,
+  324.98
  ],
- "spark_start": "2026-09-02",
- "spark_end": "2026-11-25",
+ "spark_start": "2026-09-04",
+ "spark_end": "2026-11-30",
  "fundamental": null,
  "levels": null,
  "generated_for": "detail",
  "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Are Wall Street Analysts Predicting Nordson Stock Will Climb or Sink?",
+   "value": {
+    "headline": "Are Wall Street Analysts Predicting Nordson Stock Will Climb or Sink?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795721594,
+    "url": "https://www.barchart.com/story/news/9022937/are-wall-street-analysts-predicting-nordson-stock-will-climb-or-sink?.tsrc=rss",
+    "urls": [
+     "https://www.barchart.com/story/news/9022937/are-wall-street-analysts-predicting-nordson-stock-will-climb-or-sink?.tsrc=rss"
+    ]
+   },
+   "severity": "warn",
+   "as_of": "2026-11-30",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Nordson (NDSN) Stock Looks Hard To Call On A 44% Run",
+   "value": {
+    "headline": "Nordson (NDSN) Stock Looks Hard To Call On A 44% Run",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795083292,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-ndsn-stock-looks-hard-101452413.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/nordson-ndsn-stock-looks-hard-101452413.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-11-30",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Nordson EFD Launches PICO Pμlse XP HV Jetting System to Meet Assembly Market Demand for Dispensing High-Viscosity Materi",
+   "value": {
+    "headline": "Nordson EFD Launches PICO Pμlse XP HV Jetting System to Meet Assembly Market Demand for Dispensing High-Viscosity Materials",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1794236400,
+    "url": "https://finance.yahoo.com/technology/articles/nordson-efd-launches-pico-p-150000162.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/technology/articles/nordson-efd-launches-pico-p-150000162.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-11-30",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Nordson Corporation Announces Earnings Release and Webcast for Fourth Quarter and Fiscal Year 2026",
+   "value": {
+    "headline": "Nordson Corporation Announces Earnings Release and Webcast for Fourth Quarter and Fiscal Year 2026",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1793992500,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-corporation-announces-earnings-release-191500539.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/nordson-corporation-announces-earnings-release-191500539.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-11-30",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "3 Dividend Aristocrats With the Most Room to Keep Raising Their Dividends",
+   "value": {
+    "headline": "3 Dividend Aristocrats With the Most Room to Keep Raising Their Dividends",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1793800372,
+    "url": "https://247wallst.com/investing/2026/11/04/3-dividend-aristocrats-with-the-most-room-to-keep-raising-their-dividends/?.tsrc=rss",
+    "urls": [
+     "https://247wallst.com/investing/2026/11/04/3-dividend-aristocrats-with-the-most-room-to-keep-raising-their-dividends/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-11-30",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 20 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 20,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-11-30",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
   {
    "source": "sec_ftd",
    "kind": "chip",
@@ -577,7 +692,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-11-28",
+   "as_of": "2026-11-30",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

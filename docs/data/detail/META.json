@@ -1,25 +1,9 @@
 {
  "stock": "META",
  "name": "Meta",
- "price": 609.89,
- "change_pct": 3.4,
+ "price": 633.47,
+ "change_pct": 0.72,
  "ohlc": [
-  {
-   "time": "2026-09-02",
-   "o": 578.33,
-   "h": 599.91,
-   "l": 576.54,
-   "c": 592.38,
-   "v": 16552700
-  },
-  {
-   "time": "2026-09-03",
-   "o": 604.01,
-   "h": 618.97,
-   "l": 603.87,
-   "c": 610.2,
-   "v": 19737100
-  },
   {
    "time": "2026-09-04",
    "o": 611.87,
@@ -483,23 +467,37 @@
    "l": 567.75,
    "c": 609.89,
    "v": 18668200
+  },
+  {
+   "time": "2026-11-27",
+   "o": 628.39,
+   "h": 636.62,
+   "l": 620.8,
+   "c": 628.96,
+   "v": 11143500
+  },
+  {
+   "time": "2026-11-30",
+   "o": 630.91,
+   "h": 641.82,
+   "l": 621.8,
+   "c": 633.47,
+   "v": 19237307
   }
  ],
  "sr": {
-  "price": 609.89,
+  "price": 633.47,
   "resistance": [
-   611.95,
-   622.66
+   641.3,
+   641.9
   ],
   "support": [
-   607.98,
-   598.97
+   632.87,
+   627.36
   ],
   "strong_support": 519.37
  },
  "spark": [
-  592.38,
-  610.2,
   616.28,
   613.0,
   653.17,
@@ -557,34 +555,36 @@
   560.84,
   597.6,
   589.82,
-  609.89
+  609.89,
+  628.96,
+  633.47
  ],
- "spark_start": "2026-09-02",
- "spark_end": "2026-11-25",
+ "spark_start": "2026-09-04",
+ "spark_end": "2026-11-30",
  "fundamental": {
-  "pe_trailing": 20.808258,
-  "pe_forward": 17.09565,
-  "eps_trailing": 29.31,
-  "eps_forward": 35.67516,
+  "pe_trailing": 20.899702,
+  "pe_forward": 17.815128,
+  "eps_trailing": 30.31,
+  "eps_forward": 35.55798,
   "stale": false,
   "source": "yfinance"
  },
  "levels": {
-  "entry": 609.89,
-  "stop": 567.2,
-  "target": 716.62,
-  "atr_bracket": 716.62,
+  "entry": 633.47,
+  "stop": 589.13,
+  "target": 744.33,
+  "atr_bracket": 744.33,
   "measured_move": 641.2,
   "target_band": [
    641.2,
-   716.62
+   744.33
   ],
   "stop_pct": -7.0,
   "target_pct": 17.5,
   "rr": 2.5,
-  "atr_pct": 4.0,
-  "swing_stop": 551.39,
-  "chandelier": 578.6,
+  "atr_pct": 3.7,
+  "swing_stop": 560.69,
+  "chandelier": 575.87,
   "fib_targets": []
  },
  "generated_for": "detail",
@@ -592,101 +592,101 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Jensen Huang’s Return Doesn’t Make Nvidia Stock (NVDA) a Buy",
+   "label": "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?",
    "value": {
-    "headline": "Jensen Huang’s Return Doesn’t Make Nvidia Stock (NVDA) a Buy",
+    "headline": "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1795728120,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-return-doesn-t-212200380.html?.tsrc=rss",
+    "ts": 1796073540,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-back-above-211900077.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-return-doesn-t-212200380.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-back-above-211900077.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Apple Enters the AI Agent Race as It Takes on OpenAI, Anthropic, and Meta. What That Means for AAPL Stock.",
+   "label": "Wall Street tech stocks suffer worst November in 18 years",
    "value": {
-    "headline": "Apple Enters the AI Agent Race as It Takes on OpenAI, Anthropic, and Meta. What That Means for AAPL Stock.",
+    "headline": "Wall Street tech stocks suffer worst November in 18 years",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1795721403,
-    "url": "https://www.barchart.com/story/news/9022924/apple-enters-the-ai-agent-race-as-it-takes-on-openai-anthropic-and-meta-what-that-means-for-aapl-stock?.tsrc=rss",
+    "ts": 1796071367,
+    "url": "https://uk.finance.yahoo.com/news/wall-street-tech-stocks-suffer-204247617.html?.tsrc=rss",
     "urls": [
-     "https://www.barchart.com/story/news/9022924/apple-enters-the-ai-agent-race-as-it-takes-on-openai-anthropic-and-meta-what-that-means-for-aapl-stock?.tsrc=rss"
+     "https://uk.finance.yahoo.com/news/wall-street-tech-stocks-suffer-204247617.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "AMD Stocks Slip 1.75% After Filing Registers 337 Million Shares for Resale",
+   "label": "3 ETFs That Give You Mitsubishi UFJ In Very Different Ways",
    "value": {
-    "headline": "AMD Stocks Slip 1.75% After Filing Registers 337 Million Shares for Resale",
+    "headline": "3 ETFs That Give You Mitsubishi UFJ In Very Different Ways",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1795717768,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-slip-1-75-182928246.html?.tsrc=rss",
+    "ts": 1796069419,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-mitsubishi-ufj-very-201019768.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-slip-1-75-182928246.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/3-etfs-mitsubishi-ufj-very-201019768.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Stanley Druckenmiller, Bill Ackman and 7 Other Famous Investors Own Amazon. Here’s Who Bought and Sold Recently",
+   "label": "Meta's AI agent Muse hit 11 dead ends during a $200 holiday shopping test — and Amazon blocked it entirely",
    "value": {
-    "headline": "Stanley Druckenmiller, Bill Ackman and 7 Other Famous Investors Own Amazon. Here’s Who Bought and Sold Recently",
+    "headline": "Meta's AI agent Muse hit 11 dead ends during a $200 holiday shopping test — and Amazon blocked it entirely",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1795716673,
-    "url": "https://www.tikr.com/blog/stanley-druckenmiller-bill-ackman-and-7-other-famous-investors-own-amazon-heres-who-bought-and-sold-recently?ref=yahoofinance&tlnk=yf-261126-2mffj2wm&.tsrc=rss",
+    "ts": 1796067900,
+    "url": "https://finance.yahoo.com/technology/ai/articles/metas-ai-agent-muse-hit-194500856.html?.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/stanley-druckenmiller-bill-ackman-and-7-other-famous-investors-own-amazon-heres-who-bought-and-sold-recently?ref=yahoofinance&tlnk=yf-261126-2mffj2wm&.tsrc=rss"
+     "https://finance.yahoo.com/technology/ai/articles/metas-ai-agent-muse-hit-194500856.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "George Soros and 64 Other Big Funds Bought Meta Last Quarter. David Tepper and 33 Others Sold. Who’s Right?",
+   "label": "Which ETFs Give You Meta As Its AI Usage Surprises?",
    "value": {
-    "headline": "George Soros and 64 Other Big Funds Bought Meta Last Quarter. David Tepper and 33 Others Sold. Who’s Right?",
+    "headline": "Which ETFs Give You Meta As Its AI Usage Surprises?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1795716599,
-    "url": "https://www.tikr.com/blog/george-soros-and-64-other-big-funds-bought-meta-last-quarter-david-tepper-and-33-others-sold-whos-right?ref=yahoofinance&tlnk=yf-261126-jj5cfjgh&.tsrc=rss",
+    "ts": 1796065796,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-meta-ai-usage-surprises-190956505.html?.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/george-soros-and-64-other-big-funds-bought-meta-last-quarter-david-tepper-and-33-others-sold-whos-right?ref=yahoofinance&tlnk=yf-261126-jj5cfjgh&.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/etfs-meta-ai-usage-surprises-190956505.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -701,22 +701,22 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 176 分 / 118 留言",
+   "label": "HN 討論熱度 20 篇 / 114 分 / 20 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 176,
-    "comments": 118,
+    "points": 114,
+    "comments": 20,
     "n": 20,
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -731,7 +731,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

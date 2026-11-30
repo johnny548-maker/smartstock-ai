@@ -1,25 +1,9 @@
 {
  "stock": "INSG",
  "name": "Inseego Corp",
- "price": 3.48,
- "change_pct": 1.46,
+ "price": 3.64,
+ "change_pct": 4.0,
  "ohlc": [
-  {
-   "time": "2026-09-02",
-   "o": 4.09,
-   "h": 4.23,
-   "l": 4.0,
-   "c": 4.17,
-   "v": 307700
-  },
-  {
-   "time": "2026-09-03",
-   "o": 4.21,
-   "h": 4.22,
-   "l": 4.01,
-   "c": 4.03,
-   "v": 211800
-  },
   {
    "time": "2026-09-04",
    "o": 4.02,
@@ -483,22 +467,37 @@
    "l": 3.2,
    "c": 3.48,
    "v": 194100
+  },
+  {
+   "time": "2026-11-27",
+   "o": 3.62,
+   "h": 3.62,
+   "l": 3.38,
+   "c": 3.5,
+   "v": 88900
+  },
+  {
+   "time": "2026-11-30",
+   "o": 3.54,
+   "h": 3.65,
+   "l": 3.43,
+   "c": 3.64,
+   "v": 112477
   }
  ],
  "sr": {
-  "price": 3.48,
+  "price": 3.64,
   "resistance": [
    4.57,
    4.62
   ],
   "support": [
+   3.58,
    2.96
   ],
   "strong_support": 2.96
  },
  "spark": [
-  4.17,
-  4.03,
   4.24,
   4.36,
   4.3,
@@ -556,28 +555,13 @@
   3.0,
   3.48,
   3.43,
-  3.48
+  3.48,
+  3.5,
+  3.64
  ],
- "spark_start": "2026-09-02",
- "spark_end": "2026-11-25",
+ "spark_start": "2026-09-04",
+ "spark_end": "2026-11-30",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail",
- "overlays": [
-  {
-   "source": "sec_ftd",
-   "kind": "chip",
-   "label": "FTD 交割失敗偏高（連續 6 個交割日）",
-   "value": {
-    "total_shares": 37455,
-    "days": 6,
-    "max_shares": 22951,
-    "persistent": true,
-    "elevated": false
-   },
-   "severity": "warn",
-   "as_of": "2026-11-28",
-   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
-  }
- ]
+ "generated_for": "detail"
 }
