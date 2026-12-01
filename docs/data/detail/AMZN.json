@@ -478,11 +478,11 @@
   },
   {
    "time": "2026-11-30",
-   "o": 256.7,
-   "h": 261.18,
+   "o": 256.69,
+   "h": 261.19,
    "l": 255.63,
    "c": 258.74,
-   "v": 45178723
+   "v": 45621600
   }
  ],
  "sr": {
@@ -566,29 +566,32 @@
   "pe_forward": 23.680954,
   "eps_trailing": 12.37,
   "eps_forward": 10.92608,
-  "stale": false,
+  "stale": true,
   "source": "yfinance"
  },
- "levels": {
-  "entry": 258.74,
-  "stop": 240.63,
-  "target": 304.02,
-  "atr_bracket": 304.02,
-  "measured_move": 294.0,
-  "target_band": [
-   294.0,
-   304.02
-  ],
-  "stop_pct": -7.0,
-  "target_pct": 17.5,
-  "rr": 2.5,
-  "atr_pct": 3.9,
-  "swing_stop": 232.9,
-  "chandelier": 240.68,
-  "fib_targets": []
- },
+ "levels": null,
  "generated_for": "detail",
  "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Cohesity Data Protection Technology Helps Extend AWS Backup to On-Premises and Self-Managed Workloads",
+   "value": {
+    "headline": "Cohesity Data Protection Technology Helps Extend AWS Backup to On-Premises and Self-Managed Workloads",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796086800,
+    "url": "https://finance.yahoo.com/technology/articles/cohesity-data-protection-technology-helps-010000979.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/technology/articles/cohesity-data-protection-technology-helps-010000979.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-01",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
   {
    "source": "news",
    "kind": "catalyst",
@@ -606,7 +609,7 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-01",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -626,7 +629,27 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-01",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Stock Picks That Billionaires Love",
+   "value": {
+    "headline": "Stock Picks That Billionaires Love",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796075582,
+    "url": "https://www.kiplinger.com/investing/stocks/stocks-to-buy/604302/stock-picks-that-billionaires-love?.tsrc=rss",
+    "urls": [
+     "https://www.kiplinger.com/investing/stocks/stocks-to-buy/604302/stock-picks-that-billionaires-love?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-01",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -646,55 +669,15 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-30",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?",
-   "value": {
-    "headline": "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1796073540,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-back-above-211900077.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-back-above-211900077.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-11-30",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Wall Street tech stocks suffer worst November in 18 years",
-   "value": {
-    "headline": "Wall Street tech stocks suffer worst November in 18 years",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1796071367,
-    "url": "https://uk.finance.yahoo.com/news/wall-street-tech-stocks-suffer-204247617.html?.tsrc=rss",
-    "urls": [
-     "https://uk.finance.yahoo.com/news/wall-street-tech-stocks-suffer-204247617.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-01",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 21 則（最高 1 來源確認）",
+   "label": "新聞聲量 22 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 21,
+    "headline_count": 22,
     "max_source_count": 1,
     "distinct_sources": [
      "udn",
@@ -702,22 +685,22 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-01",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "sec_ftd",
    "kind": "chip",
-   "label": "FTD 交割失敗偏高（連續 6 個交割日）",
+   "label": "FTD 交割失敗偏高（連續 9 個交割日、累計 113,618 股交割失敗）",
    "value": {
-    "total_shares": 76464,
-    "days": 6,
-    "max_shares": 54801,
+    "total_shares": 113618,
+    "days": 9,
+    "max_shares": 75527,
     "persistent": true,
-    "elevated": false
+    "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-01",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]
