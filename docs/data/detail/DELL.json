@@ -1,25 +1,9 @@
 {
  "stock": "DELL",
  "name": "Dell Technologies",
- "price": 316.96,
- "change_pct": 6.7,
+ "price": 353.01,
+ "change_pct": 7.49,
  "ohlc": [
-  {
-   "time": "2026-09-03",
-   "o": 485.64,
-   "h": 530.05,
-   "l": 477.65,
-   "c": 515.68,
-   "v": 20328000
-  },
-  {
-   "time": "2026-09-04",
-   "o": 513.07,
-   "h": 534.25,
-   "l": 509.44,
-   "c": 523.41,
-   "v": 11118700
-  },
   {
    "time": "2026-09-08",
    "o": 520.43,
@@ -483,23 +467,37 @@
    "l": 297.1,
    "c": 316.96,
    "v": 9254700
+  },
+  {
+   "time": "2026-11-30",
+   "o": 325.62,
+   "h": 337.0,
+   "l": 324.26,
+   "c": 328.4,
+   "v": 10831800
+  },
+  {
+   "time": "2026-12-01",
+   "o": 333.78,
+   "h": 353.5,
+   "l": 333.5,
+   "c": 353.01,
+   "v": 9939100
   }
  ],
  "sr": {
-  "price": 316.96,
+  "price": 353.01,
   "resistance": [
    379.03,
    384.69
   ],
   "support": [
    315.0,
-   226.58
+   265.0
   ],
   "strong_support": 64.65
  },
  "spark": [
-  515.68,
-  523.41,
   533.14,
   534.51,
   505.92,
@@ -557,48 +555,13 @@
   334.91,
   295.28,
   297.06,
-  316.96
+  316.96,
+  328.4,
+  353.01
  ],
- "spark_start": "2026-09-03",
- "spark_end": "2026-11-27",
+ "spark_start": "2026-09-08",
+ "spark_end": "2026-12-01",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail",
- "overlays": [
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "AI伺服器|8顆B300不裝液冷也能跑!為何戴爾、仁寶兩種都做?",
-   "value": {
-    "headline": "AI伺服器|8顆B300不裝液冷也能跑!為何戴爾、仁寶兩種都做?",
-    "sources": [
-     "cnyes"
-    ],
-    "source_count": 1,
-    "ts": 1796086828,
-    "url": "cnyes:6676508",
-    "urls": [
-     "cnyes:6676508"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-01",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "sentiment",
-   "label": "新聞聲量 1 則（最高 1 來源確認）",
-   "value": {
-    "headline_count": 1,
-    "max_source_count": 1,
-    "distinct_sources": [
-     "cnyes"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-01",
-   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  }
- ]
+ "generated_for": "detail"
 }

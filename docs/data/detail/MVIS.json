@@ -1,17 +1,9 @@
 {
  "stock": "MVIS",
  "name": "MicroVision",
- "price": 0.92,
- "change_pct": 4.55,
+ "price": 1.06,
+ "change_pct": 15.22,
  "ohlc": [
-  {
-   "time": "2026-09-04",
-   "o": 1.69,
-   "h": 1.69,
-   "l": 1.58,
-   "c": 1.65,
-   "v": 761300
-  },
   {
    "time": "2026-09-08",
    "o": 1.64,
@@ -483,19 +475,28 @@
    "l": 0.86,
    "c": 0.92,
    "v": 904700
+  },
+  {
+   "time": "2026-12-01",
+   "o": 0.94,
+   "h": 1.08,
+   "l": 0.91,
+   "c": 1.06,
+   "v": 1993800
   }
  ],
  "sr": {
-  "price": 0.92,
+  "price": 1.06,
   "resistance": [
    1.52,
    1.68
   ],
-  "support": [],
-  "strong_support": 1.08
+  "support": [
+   0.77
+  ],
+  "strong_support": 0.77
  },
  "spark": [
-  1.65,
   1.67,
   1.61,
   1.59,
@@ -554,10 +555,11 @@
   0.86,
   0.87,
   0.88,
-  0.92
+  0.92,
+  1.06
  ],
- "spark_start": "2026-09-04",
- "spark_end": "2026-11-30",
+ "spark_start": "2026-09-08",
+ "spark_end": "2026-12-01",
  "fundamental": null,
  "levels": null,
  "generated_for": "detail"

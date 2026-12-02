@@ -1,17 +1,9 @@
 {
  "stock": "GVA",
  "name": "Granite Construction",
- "price": 124.53,
- "change_pct": -0.72,
+ "price": 128.46,
+ "change_pct": 3.16,
  "ohlc": [
-  {
-   "time": "2026-09-04",
-   "o": 119.26,
-   "h": 120.85,
-   "l": 118.31,
-   "c": 119.17,
-   "v": 312200
-  },
   {
    "time": "2026-09-08",
    "o": 118.63,
@@ -483,22 +475,29 @@
    "l": 124.34,
    "c": 124.53,
    "v": 640800
+  },
+  {
+   "time": "2026-12-01",
+   "o": 124.96,
+   "h": 129.0,
+   "l": 123.83,
+   "c": 128.46,
+   "v": 575500
   }
  ],
  "sr": {
-  "price": 124.53,
+  "price": 128.46,
   "resistance": [
-   124.61,
-   126.5
+   128.6,
+   128.76
   ],
   "support": [
-   123.14,
-   121.66
+   127.42,
+   126.04
   ],
   "strong_support": 68.61
  },
  "spark": [
-  119.17,
   118.95,
   116.52,
   115.12,
@@ -557,11 +556,129 @@
   120.87,
   124.12,
   125.43,
-  124.53
+  124.53,
+  128.46
  ],
- "spark_start": "2026-09-04",
- "spark_end": "2026-11-30",
+ "spark_start": "2026-09-08",
+ "spark_end": "2026-12-01",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Groundwater Project Win Might Change The Case For Investing In Granite Construction Stock (GVA)",
+   "value": {
+    "headline": "Groundwater Project Win Might Change The Case For Investing In Granite Construction Stock (GVA)",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795885836,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/groundwater-project-win-might-change-171036078.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/groundwater-project-win-might-change-171036078.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Granite Appoints Stan Bass to Board of Directors",
+   "value": {
+    "headline": "Granite Appoints Stan Bass to Board of Directors",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795175100,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/granite-appoints-stan-bass-board-114500912.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/granite-appoints-stan-bass-board-114500912.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Granite Awarded Groundwater Replenishment Project in Coachella Valley",
+   "value": {
+    "headline": "Granite Awarded Groundwater Replenishment Project in Coachella Valley",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795037400,
+    "url": "https://finance.yahoo.com/energy/articles/granite-awarded-groundwater-replenishment-project-213000767.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/energy/articles/granite-awarded-groundwater-replenishment-project-213000767.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Sterling Infrastructure Stock Is Down 35%. Time To Buy?",
+   "value": {
+    "headline": "Sterling Infrastructure Stock Is Down 35%. Time To Buy?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795001938,
+    "url": "https://www.trefis.com/stock/strl/articles/626154/sterling-infrastructure-stock-is-down-35-time-to-buy/2026-11-18?.tsrc=rss",
+    "urls": [
+     "https://www.trefis.com/stock/strl/articles/626154/sterling-infrastructure-stock-is-down-35-time-to-buy/2026-11-18?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Granite buys materials businesses in Utah, Tennessee",
+   "value": {
+    "headline": "Granite buys materials businesses in Utah, Tennessee",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1794928920,
+    "url": "https://www.constructiondive.com/news/granite-materials-businesses-utah-tennessee/874816/?.tsrc=rss",
+    "urls": [
+     "https://www.constructiondive.com/news/granite-materials-businesses-utah-tennessee/874816/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 19,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-02",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  }
+ ]
 }

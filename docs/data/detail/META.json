@@ -1,17 +1,9 @@
 {
  "stock": "META",
  "name": "Meta",
- "price": 633.47,
- "change_pct": 0.72,
+ "price": 647.97,
+ "change_pct": 2.29,
  "ohlc": [
-  {
-   "time": "2026-09-04",
-   "o": 611.87,
-   "h": 616.97,
-   "l": 604.79,
-   "c": 616.28,
-   "v": 15966200
-  },
   {
    "time": "2026-09-08",
    "o": 615.72,
@@ -478,27 +470,34 @@
   },
   {
    "time": "2026-11-30",
-   "o": 630.91,
-   "h": 641.82,
+   "o": 630.83,
+   "h": 641.85,
    "l": 621.8,
    "c": 633.47,
-   "v": 19237307
+   "v": 19381400
+  },
+  {
+   "time": "2026-12-01",
+   "o": 633.85,
+   "h": 652.55,
+   "l": 631.79,
+   "c": 647.97,
+   "v": 14896900
   }
  ],
  "sr": {
-  "price": 633.47,
+  "price": 647.97,
   "resistance": [
-   641.3,
-   641.9
+   648.45,
+   659.3
   ],
   "support": [
-   632.87,
-   627.36
+   644.84,
+   641.85
   ],
   "strong_support": 519.37
  },
  "spark": [
-  616.28,
   613.0,
   653.17,
   643.87,
@@ -557,34 +556,34 @@
   589.82,
   609.89,
   628.96,
-  633.47
+  633.47,
+  647.97
  ],
- "spark_start": "2026-09-04",
- "spark_end": "2026-11-30",
+ "spark_start": "2026-09-08",
+ "spark_end": "2026-12-01",
  "fundamental": {
-  "pe_trailing": 20.899702,
-  "pe_forward": 17.815128,
-  "eps_trailing": 30.31,
-  "eps_forward": 35.55798,
+  "pe_trailing": 22.107471,
+  "pe_forward": 18.163057,
+  "eps_trailing": 29.31,
+  "eps_forward": 35.67516,
   "stale": false,
   "source": "yfinance"
  },
  "levels": {
-  "entry": 633.47,
-  "stop": 589.13,
-  "target": 744.33,
-  "atr_bracket": 744.33,
-  "measured_move": 641.2,
+  "entry": 647.97,
+  "stop": 602.61,
+  "target": 761.36,
+  "atr_bracket": 761.36,
+  "measured_move": null,
   "target_band": [
-   641.2,
-   744.33
+   761.36
   ],
   "stop_pct": -7.0,
   "target_pct": 17.5,
   "rr": 2.5,
   "atr_pct": 3.7,
-  "swing_stop": 560.69,
-  "chandelier": 575.87,
+  "swing_stop": 560.5,
+  "chandelier": 580.16,
   "fib_targets": []
  },
  "generated_for": "detail",
@@ -592,131 +591,131 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?",
+   "label": "Qualcomm Holds 2027 Forecast as Data Center Demand Outpaces Supply",
    "value": {
-    "headline": "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?",
+    "headline": "Qualcomm Holds 2027 Forecast as Data Center Demand Outpaces Supply",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796073540,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-back-above-211900077.html?.tsrc=rss",
+    "ts": 1796177525,
+    "url": "https://www.marketbeat.com/instant-alerts/event-qualcomm-holds-2027-forecast-as-data-center-demand-outpaces-supply-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-back-above-211900077.html?.tsrc=rss"
+     "https://www.marketbeat.com/instant-alerts/event-qualcomm-holds-2027-forecast-as-data-center-demand-outpaces-supply-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Wall Street tech stocks suffer worst November in 18 years",
+   "label": "Omnichat and ECCO Explore the Next Era of AI-Powered Conversational Commerce",
    "value": {
-    "headline": "Wall Street tech stocks suffer worst November in 18 years",
+    "headline": "Omnichat and ECCO Explore the Next Era of AI-Powered Conversational Commerce",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796071367,
-    "url": "https://uk.finance.yahoo.com/news/wall-street-tech-stocks-suffer-204247617.html?.tsrc=rss",
+    "ts": 1796175000,
+    "url": "https://finance.yahoo.com/technology/ai/articles/omnichat-ecco-explore-next-era-013000376.html?.tsrc=rss",
     "urls": [
-     "https://uk.finance.yahoo.com/news/wall-street-tech-stocks-suffer-204247617.html?.tsrc=rss"
+     "https://finance.yahoo.com/technology/ai/articles/omnichat-ecco-explore-next-era-013000376.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "3 ETFs That Give You Mitsubishi UFJ In Very Different Ways",
+   "label": "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why",
    "value": {
-    "headline": "3 ETFs That Give You Mitsubishi UFJ In Very Different Ways",
+    "headline": "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796069419,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-mitsubishi-ufj-very-201019768.html?.tsrc=rss",
+    "ts": 1796170957,
+    "url": "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-ai-playbook-002237763.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/3-etfs-mitsubishi-ufj-very-201019768.html?.tsrc=rss"
+     "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-ai-playbook-002237763.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Meta's AI agent Muse hit 11 dead ends during a $200 holiday shopping test — and Amazon blocked it entirely",
+   "label": "5 Best Quality Stocks to Buy and Hold for the Next 10 Years",
    "value": {
-    "headline": "Meta's AI agent Muse hit 11 dead ends during a $200 holiday shopping test — and Amazon blocked it entirely",
+    "headline": "5 Best Quality Stocks to Buy and Hold for the Next 10 Years",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796067900,
-    "url": "https://finance.yahoo.com/technology/ai/articles/metas-ai-agent-muse-hit-194500856.html?.tsrc=rss",
+    "ts": 1796170100,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-quality-stocks-buy-000820494.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/metas-ai-agent-muse-hit-194500856.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/5-best-quality-stocks-buy-000820494.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Which ETFs Give You Meta As Its AI Usage Surprises?",
+   "label": "MongoDB Delivers a Beat and Raise—and the Stock Gets Punished Anyway",
    "value": {
-    "headline": "Which ETFs Give You Meta As Its AI Usage Surprises?",
+    "headline": "MongoDB Delivers a Beat and Raise—and the Stock Gets Punished Anyway",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796065796,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-meta-ai-usage-surprises-190956505.html?.tsrc=rss",
+    "ts": 1796169120,
+    "url": "https://finance.yahoo.com/m/6351592f-0223-35a7-928f-829a8b15c751/mongodb-delivers-a-beat-and.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/etfs-meta-ai-usage-surprises-190956505.html?.tsrc=rss"
+     "https://finance.yahoo.com/m/6351592f-0223-35a7-928f-829a8b15c751/mongodb-delivers-a-beat-and.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 19,
+    "headline_count": 18,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-02",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 114 分 / 20 留言",
+   "label": "HN 討論熱度 20 篇 / 50 分 / 14 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 114,
-    "comments": 20,
+    "points": 50,
+    "comments": 14,
     "n": 20,
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-02",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -724,14 +723,14 @@
    "kind": "chip",
    "label": "FTD 交割失敗偏高（連續 8 個交割日）",
    "value": {
-    "total_shares": 87306,
+    "total_shares": 7826,
     "days": 8,
-    "max_shares": 76235,
+    "max_shares": 2800,
     "persistent": true,
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-02",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

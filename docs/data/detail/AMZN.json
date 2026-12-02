@@ -1,17 +1,9 @@
 {
  "stock": "AMZN",
  "name": "亞馬遜",
- "price": 258.74,
- "change_pct": 1.82,
+ "price": 262.48,
+ "change_pct": 1.45,
  "ohlc": [
-  {
-   "time": "2026-09-04",
-   "o": 259.07,
-   "h": 261.12,
-   "l": 255.29,
-   "c": 258.51,
-   "v": 30749900
-  },
   {
    "time": "2026-09-08",
    "o": 256.68,
@@ -482,14 +474,22 @@
    "h": 261.19,
    "l": 255.63,
    "c": 258.74,
-   "v": 45621600
+   "v": 45768400
+  },
+  {
+   "time": "2026-12-01",
+   "o": 254.2,
+   "h": 262.96,
+   "l": 251.11,
+   "c": 262.48,
+   "v": 56534200
   }
  ],
  "sr": {
-  "price": 258.74,
+  "price": 262.48,
   "resistance": [
-   259.49,
-   261.12
+   263.7,
+   265.34
   ],
   "support": [
    257.04,
@@ -498,7 +498,6 @@
   "strong_support": 196.0
  },
  "spark": [
-  258.51,
   256.97,
   252.4,
   251.89,
@@ -557,135 +556,152 @@
   252.29,
   244.43,
   254.12,
-  258.74
+  258.74,
+  262.48
  ],
- "spark_start": "2026-09-04",
- "spark_end": "2026-11-30",
+ "spark_start": "2026-09-08",
+ "spark_end": "2026-12-01",
  "fundamental": {
-  "pe_trailing": 20.916733,
-  "pe_forward": 23.680954,
+  "pe_trailing": 21.21908,
+  "pe_forward": 24.023256,
   "eps_trailing": 12.37,
   "eps_forward": 10.92608,
-  "stale": true,
+  "stale": false,
   "source": "yfinance"
  },
- "levels": null,
+ "levels": {
+  "entry": 262.48,
+  "stop": 244.11,
+  "target": 308.41,
+  "atr_bracket": 308.41,
+  "measured_move": 294.0,
+  "target_band": [
+   294.0,
+   308.41
+  ],
+  "stop_pct": -7.0,
+  "target_pct": 17.5,
+  "rr": 2.5,
+  "atr_pct": 4.0,
+  "swing_stop": 232.79,
+  "chandelier": 240.88,
+  "fib_targets": []
+ },
  "generated_for": "detail",
  "overlays": [
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Cohesity Data Protection Technology Helps Extend AWS Backup to On-Premises and Self-Managed Workloads",
+   "label": "European AI stocks: Here are the 10 biggest winners since ChatGPT's launch",
    "value": {
-    "headline": "Cohesity Data Protection Technology Helps Extend AWS Backup to On-Premises and Self-Managed Workloads",
+    "headline": "European AI stocks: Here are the 10 biggest winners since ChatGPT's launch",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796086800,
-    "url": "https://finance.yahoo.com/technology/articles/cohesity-data-protection-technology-helps-010000979.html?.tsrc=rss",
+    "ts": 1796191974,
+    "url": "https://www.euronews.com/2026/12/02/european-ai-stocks-here-are-the-10-biggest-winners-since-chatgpts-launch?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/articles/cohesity-data-protection-technology-helps-010000979.html?.tsrc=rss"
+     "https://www.euronews.com/2026/12/02/european-ai-stocks-here-are-the-10-biggest-winners-since-chatgpts-launch?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
+   "label": "Fast, Free Wi-Fi Powered by Amazon Leo Is Taking Off on Allegiant Flights Beginning in 2028",
    "value": {
-    "headline": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
+    "headline": "Fast, Free Wi-Fi Powered by Amazon Leo Is Taking Off on Allegiant Flights Beginning in 2028",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796077498,
-    "url": "https://finance.yahoo.com/video/openai-and-anthropic-hit-the-brakes-is-ai-moving-too-fast-222458812.html?.tsrc=rss",
+    "ts": 1796191200,
+    "url": "https://finance.yahoo.com/technology/articles/fast-free-wi-fi-powered-060000563.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/video/openai-and-anthropic-hit-the-brakes-is-ai-moving-too-fast-222458812.html?.tsrc=rss"
+     "https://finance.yahoo.com/technology/articles/fast-free-wi-fi-powered-060000563.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Is oversupply contributing to rising GPU prices, falling token costs?",
+   "label": "Amazon's Holiday Quarter Could Be Its Biggest Ever. Here's Why I'd Buy the Stock Before 2027.",
    "value": {
-    "headline": "Is oversupply contributing to rising GPU prices, falling token costs?",
+    "headline": "Amazon's Holiday Quarter Could Be Its Biggest Ever. Here's Why I'd Buy the Stock Before 2027.",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796076381,
-    "url": "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html?.tsrc=rss",
+    "ts": 1796190602,
+    "url": "https://www.fool.com/investing/2026/12/02/amazon-s-holiday-quarter-could-be-its-biggest-ever-here-s-why-i-d-buy-the-stock-before-2027/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html?.tsrc=rss"
+     "https://www.fool.com/investing/2026/12/02/amazon-s-holiday-quarter-could-be-its-biggest-ever-here-s-why-i-d-buy-the-stock-before-2027/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Stock Picks That Billionaires Love",
+   "label": "What Bezos Is Really Selling With Amazon's AI Model That Trails a Chinese Rival",
    "value": {
-    "headline": "Stock Picks That Billionaires Love",
+    "headline": "What Bezos Is Really Selling With Amazon's AI Model That Trails a Chinese Rival",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796075582,
-    "url": "https://www.kiplinger.com/investing/stocks/stocks-to-buy/604302/stock-picks-that-billionaires-love?.tsrc=rss",
+    "ts": 1796190170,
+    "url": "https://beincrypto.com/bezos-amazon-ai-model-chinese-rival/?.tsrc=rss",
     "urls": [
-     "https://www.kiplinger.com/investing/stocks/stocks-to-buy/604302/stock-picks-that-billionaires-love?.tsrc=rss"
+     "https://beincrypto.com/bezos-amazon-ai-model-chinese-rival/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Billionaire George Soros’ Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding",
+   "label": "Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidia, Chinese",
    "value": {
-    "headline": "Billionaire George Soros’ Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding",
+    "headline": "Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidia, Chinese Rivals",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796075073,
-    "url": "https://247wallst.com/investing/2026/11/30/billionaire-george-soros-fund-grew-its-intel-stake-2730-to-340-million-making-it-the-top-holding/?.tsrc=rss",
+    "ts": 1796186583,
+    "url": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-says-people-sleeping-044303624.html?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/2026/11/30/billionaire-george-soros-fund-grew-its-intel-stake-2730-to-340-million-making-it-the-top-holding/?.tsrc=rss"
+     "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-says-people-sleeping-044303624.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 22 則（最高 1 來源確認）",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 22,
+    "headline_count": 18,
     "max_source_count": 1,
     "distinct_sources": [
-     "udn",
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
@@ -700,7 +716,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

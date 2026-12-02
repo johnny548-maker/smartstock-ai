@@ -1,17 +1,9 @@
 {
  "stock": "MSFT",
  "name": "微軟",
- "price": 487.2,
- "change_pct": -1.15,
+ "price": 475.46,
+ "change_pct": -2.41,
  "ohlc": [
-  {
-   "time": "2026-09-04",
-   "o": 509.02,
-   "h": 510.01,
-   "l": 498.4,
-   "c": 498.74,
-   "v": 18101800
-  },
   {
    "time": "2026-09-08",
    "o": 492.06,
@@ -482,23 +474,30 @@
    "h": 495.9,
    "l": 485.79,
    "c": 487.2,
-   "v": 40253000
+   "v": 40284300
+  },
+  {
+   "time": "2026-12-01",
+   "o": 484.3,
+   "h": 484.8,
+   "l": 471.96,
+   "c": 475.46,
+   "v": 34178800
   }
  ],
  "sr": {
-  "price": 487.2,
+  "price": 475.46,
   "resistance": [
-   488.25,
-   508.97
+   479.76,
+   485.58
   ],
   "support": [
-   486.29,
-   485.06
+   475.34,
+   467.01
   ],
   "strong_support": 347.87
  },
  "spark": [
-  498.74,
   493.0,
   490.7,
   491.49,
@@ -557,16 +556,17 @@
   496.13,
   489.93,
   492.85,
-  487.2
+  487.2,
+  475.46
  ],
- "spark_start": "2026-09-04",
- "spark_end": "2026-11-30",
+ "spark_start": "2026-09-08",
+ "spark_end": "2026-12-01",
  "fundamental": {
-  "pe_trailing": 25.427977,
-  "pe_forward": 20.109123,
+  "pe_trailing": 24.815239,
+  "pe_forward": 19.644054,
   "eps_trailing": 19.16,
-  "eps_forward": 24.22781,
-  "stale": true,
+  "eps_forward": 24.20376,
+  "stale": false,
   "source": "yfinance"
  },
  "levels": null,
@@ -575,116 +575,116 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "A $3,000 Monthly Dividend Paycheck Could Take $600,000 or $1.2 Million",
+   "label": "LMT Stock In Focus: Lockheed Martin CEO Says US Defense Needs A Tech Makeover, And Nvidia Is Already In The Picture",
    "value": {
-    "headline": "A $3,000 Monthly Dividend Paycheck Could Take $600,000 or $1.2 Million",
+    "headline": "LMT Stock In Focus: Lockheed Martin CEO Says US Defense Needs A Tech Makeover, And Nvidia Is Already In The Picture",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796078828,
-    "url": "https://247wallst.com/investing/2026/11/30/a-3000-monthly-dividend-paycheck-could-take-600000-or-1-2-million/?.tsrc=rss",
+    "ts": 1796194282,
+    "url": "https://stocktwits.com/news-articles/markets/equity/lmt-stock-lockheed-martin-ceo-us-defense-tech-makeover-nvidia-microsoft/cN5TJB7R9Yt?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/2026/11/30/a-3000-monthly-dividend-paycheck-could-take-600000-or-1-2-million/?.tsrc=rss"
+     "https://stocktwits.com/news-articles/markets/equity/lmt-stock-lockheed-martin-ceo-us-defense-tech-makeover-nvidia-microsoft/cN5TJB7R9Yt?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
+   "label": "European AI stocks: Here are the 10 biggest winners since ChatGPT's launch",
    "value": {
-    "headline": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
+    "headline": "European AI stocks: Here are the 10 biggest winners since ChatGPT's launch",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796077498,
-    "url": "https://finance.yahoo.com/video/openai-and-anthropic-hit-the-brakes-is-ai-moving-too-fast-222458812.html?.tsrc=rss",
+    "ts": 1796191974,
+    "url": "https://www.euronews.com/2026/12/02/european-ai-stocks-here-are-the-10-biggest-winners-since-chatgpts-launch?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/video/openai-and-anthropic-hit-the-brakes-is-ai-moving-too-fast-222458812.html?.tsrc=rss"
+     "https://www.euronews.com/2026/12/02/european-ai-stocks-here-are-the-10-biggest-winners-since-chatgpts-launch?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Is oversupply contributing to rising GPU prices, falling token costs?",
+   "label": "VLAI Robotics Future Power Completes Three Consecutive Financing Rounds; Mass Production of Physical AI Manipulation Fou",
    "value": {
-    "headline": "Is oversupply contributing to rising GPU prices, falling token costs?",
+    "headline": "VLAI Robotics Future Power Completes Three Consecutive Financing Rounds; Mass Production of Physical AI Manipulation Foundation Lands, Covering Over 70% of Industry Clients",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796076381,
-    "url": "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html?.tsrc=rss",
+    "ts": 1796180880,
+    "url": "https://finance.yahoo.com/technology/ai/articles/vlai-robotics-future-power-completes-030800962.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html?.tsrc=rss"
+     "https://finance.yahoo.com/technology/ai/articles/vlai-robotics-future-power-completes-030800962.html?.tsrc=rss"
     ]
    },
-   "severity": "info",
-   "as_of": "2026-12-01",
+   "severity": "warn",
+   "as_of": "2026-12-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Billionaire Steve Cohen’s 5 Biggest Stock Bets for 2027",
+   "label": "Satya Nadella’s Microsoft Offered 60,000 Employees a Buyout. A 57-Year-Old Who Takes It Could Owe $9,000 for Rolling Her",
    "value": {
-    "headline": "Billionaire Steve Cohen’s 5 Biggest Stock Bets for 2027",
+    "headline": "Satya Nadella’s Microsoft Offered 60,000 Employees a Buyout. A 57-Year-Old Who Takes It Could Owe $9,000 for Rolling Her $1 Million 401(k) Into an IRA",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796075588,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-steve-cohen-5-biggest-215308185.html?.tsrc=rss",
+    "ts": 1796177580,
+    "url": "https://247wallst.com/investing/2026/12/01/satya-nadellas-microsoft-offered-60000-employees-a-buyout-a-57-year-old-who-takes-it-could-owe-9000-for-rolling-her-1-million-401k-into-an-ira/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/billionaire-steve-cohen-5-biggest-215308185.html?.tsrc=rss"
+     "https://247wallst.com/investing/2026/12/01/satya-nadellas-microsoft-offered-60000-employees-a-buyout-a-57-year-old-who-takes-it-could-owe-9000-for-rolling-her-1-million-401k-into-an-ira/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Stock Picks That Billionaires Love",
+   "label": "Tim Cook, Jamie Dimon, Bill Gates, and More Pay Tribute to Warren Buffett",
    "value": {
-    "headline": "Stock Picks That Billionaires Love",
+    "headline": "Tim Cook, Jamie Dimon, Bill Gates, and More Pay Tribute to Warren Buffett",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796075582,
-    "url": "https://www.kiplinger.com/investing/stocks/stocks-to-buy/604302/stock-picks-that-billionaires-love?.tsrc=rss",
+    "ts": 1796176440,
+    "url": "https://finance.yahoo.com/m/da4c5584-cacf-3929-8398-33972e3728db/tim-cook%2C-jamie-dimon%2C-bill.html?.tsrc=rss",
     "urls": [
-     "https://www.kiplinger.com/investing/stocks/stocks-to-buy/604302/stock-picks-that-billionaires-love?.tsrc=rss"
+     "https://finance.yahoo.com/m/da4c5584-cacf-3929-8398-33972e3728db/tim-cook%2C-jamie-dimon%2C-bill.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 20 則（最高 1 來源確認）",
+   "label": "新聞聲量 16 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 20,
+    "headline_count": 16,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
@@ -699,7 +699,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]
