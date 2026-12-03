@@ -1,17 +1,9 @@
 {
  "stock": "PI",
  "name": "Impinj",
- "price": 171.83,
- "change_pct": 3.28,
+ "price": 190.49,
+ "change_pct": 10.86,
  "ohlc": [
-  {
-   "time": "2026-09-08",
-   "o": 172.95,
-   "h": 176.25,
-   "l": 171.48,
-   "c": 171.82,
-   "v": 537800
-  },
   {
    "time": "2026-09-09",
    "o": 168.02,
@@ -483,22 +475,29 @@
    "l": 168.05,
    "c": 171.83,
    "v": 972900
+  },
+  {
+   "time": "2026-12-02",
+   "o": 170.23,
+   "h": 191.5,
+   "l": 163.89,
+   "c": 190.49,
+   "v": 497000
   }
  ],
  "sr": {
-  "price": 171.83,
+  "price": 190.49,
   "resistance": [
-   175.57,
-   179.55
+   192.65,
+   192.82
   ],
   "support": [
-   161.17,
-   160.6
+   184.68,
+   180.86
   ],
   "strong_support": 60.85
  },
  "spark": [
-  171.82,
   164.7,
   171.79,
   176.82,
@@ -557,11 +556,144 @@
   154.62,
   162.32,
   166.37,
-  171.83
+  171.83,
+  190.49
  ],
- "spark_start": "2026-09-08",
- "spark_end": "2026-12-01",
+ "spark_start": "2026-09-09",
+ "spark_end": "2026-12-02",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Impinj (PI) Stock Is Down 10.9% Today: Chip Selloff Amid AI Spending Fears",
+   "value": {
+    "headline": "Impinj (PI) Stock Is Down 10.9% Today: Chip Selloff Amid AI Spending Fears",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795625121,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/impinj-pi-stock-down-10-164521469.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/impinj-pi-stock-down-10-164521469.html?.tsrc=rss"
+    ]
+   },
+   "severity": "warn",
+   "as_of": "2026-12-03",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Radio Frequency Identification (RFID) Track and Trace Solutions Global Market Report 2026 | Capitalize on AI, Cloud and ",
+   "value": {
+    "headline": "Radio Frequency Identification (RFID) Track and Trace Solutions Global Market Report 2026 | Capitalize on AI, Cloud and Automation with Honeywell, Impinj, Zebra and Avery Dennison",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795616700,
+    "url": "https://finance.yahoo.com/technology/articles/radio-frequency-identification-rfid-track-142500146.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/technology/articles/radio-frequency-identification-rfid-track-142500146.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-03",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Impinj (PI) Stock Looks Pricey As Sales Expectations Stay High",
+   "value": {
+    "headline": "Impinj (PI) Stock Looks Pricey As Sales Expectations Stay High",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795255786,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/impinj-pi-stock-looks-pricey-100946391.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/impinj-pi-stock-looks-pricey-100946391.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-03",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Impinj: 3 Key Takeaways for Long-Term Investors",
+   "value": {
+    "headline": "Impinj: 3 Key Takeaways for Long-Term Investors",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795032302,
+    "url": "https://www.fool.com/earnings/takeaways/2026/11/18/impinj-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+    "urls": [
+     "https://www.fool.com/earnings/takeaways/2026/11/18/impinj-3-key-takeaways-for-long-term-investors/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-03",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Global Veterinary Asset Tracking Market Report 2026: Trends and Forecast to 2030 | Capitalize on AI, IoT and RFID as Hon",
+   "value": {
+    "headline": "Global Veterinary Asset Tracking Market Report 2026: Trends and Forecast to 2030 | Capitalize on AI, IoT and RFID as Honeywell, Zebra, Avery Dennison and Impinj Accelerate",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795013040,
+    "url": "https://finance.yahoo.com/technology/articles/global-veterinary-asset-tracking-market-144400887.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/technology/articles/global-veterinary-asset-tracking-market-144400887.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-03",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 19,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-03",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 4 個交割日）",
+   "value": {
+    "total_shares": 96959,
+    "days": 4,
+    "max_shares": 96582,
+    "persistent": true,
+    "elevated": false
+   },
+   "severity": "warn",
+   "as_of": "2026-12-03",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }

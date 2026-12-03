@@ -1,17 +1,9 @@
 {
  "stock": "AAPL",
  "name": "蘋果",
- "price": 351.19,
- "change_pct": -0.79,
+ "price": 350.95,
+ "change_pct": -0.07,
  "ohlc": [
-  {
-   "time": "2026-09-08",
-   "o": 316.86,
-   "h": 320.46,
-   "l": 314.66,
-   "c": 315.98,
-   "v": 35477100
-  },
   {
    "time": "2026-09-09",
    "o": 315.25,
@@ -482,14 +474,22 @@
    "h": 351.72,
    "l": 348.45,
    "c": 351.19,
-   "v": 38396200
+   "v": 38480700
+  },
+  {
+   "time": "2026-12-02",
+   "o": 352.07,
+   "h": 352.31,
+   "l": 349.46,
+   "c": 350.95,
+   "v": 30759200
   }
  ],
  "sr": {
-  "price": 351.19,
+  "price": 350.95,
   "resistance": [
-   351.46,
-   355.11
+   351.16,
+   351.46
   ],
   "support": [
    340.56,
@@ -498,7 +498,6 @@
   "strong_support": 242.57
  },
  "spark": [
-  315.98,
   315.1,
   326.32,
   332.02,
@@ -557,14 +556,15 @@
   355.58,
   358.54,
   354.0,
-  351.19
+  351.19,
+  350.95
  ],
- "spark_start": "2026-09-08",
- "spark_end": "2026-12-01",
+ "spark_start": "2026-09-09",
+ "spark_end": "2026-12-02",
  "fundamental": {
-  "pe_trailing": 39.415264,
-  "pe_forward": 33.216587,
-  "eps_trailing": 8.91,
+  "pe_trailing": 39.081295,
+  "pe_forward": 33.193886,
+  "eps_trailing": 8.98,
   "eps_forward": 10.57273,
   "stale": false,
   "source": "yfinance"
@@ -575,132 +575,117 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Michael Burry Says ‘I Will Short PANW Today’ After Waiting For Better Entry — Insiders Line Up Over $19M In Share Sales",
+   "label": "Why Is Palo Alto Networks Stock Surging Today?",
    "value": {
-    "headline": "Michael Burry Says ‘I Will Short PANW Today’ After Waiting For Better Entry — Insiders Line Up Over $19M In Share Sales",
+    "headline": "Why Is Palo Alto Networks Stock Surging Today?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796192553,
-    "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-short-panw-today-waiting-better-entry-insiders-share-sales/cN5T7SnR9Yp?.tsrc=rss",
+    "ts": 1796298695,
+    "url": "https://investorshub.advfn.com/market-news/article/41175/why-is-palo-alto-networks-stock-surging-today?.tsrc=rss",
     "urls": [
-     "https://stocktwits.com/news-articles/markets/equity/michael-burry-short-panw-today-waiting-better-entry-insiders-share-sales/cN5T7SnR9Yp?.tsrc=rss"
+     "https://investorshub.advfn.com/market-news/article/41175/why-is-palo-alto-networks-stock-surging-today?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "‘China Doesn’t Operate That Way’: Daniel Newman Reacts to Jensen Huang’s Warning, Says Beijing Didn’t Skip EVs Over Tesl",
+   "label": "HSBC India launches Apple Pay for credit card customers",
    "value": {
-    "headline": "‘China Doesn’t Operate That Way’: Daniel Newman Reacts to Jensen Huang’s Warning, Says Beijing Didn’t Skip EVs Over Tesla, Won’t Skip AI Over Nvidia",
+    "headline": "HSBC India launches Apple Pay for credit card customers",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796181714,
-    "url": "https://finance.yahoo.com/technology/ai/articles/china-doesn-t-operate-way-032154968.html?.tsrc=rss",
+    "ts": 1796298455,
+    "url": "https://www.electronicpaymentsinternational.com/news/hsbc-india-launches-apple-pay-for-credit-card-customers/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/china-doesn-t-operate-way-032154968.html?.tsrc=rss"
+     "https://www.electronicpaymentsinternational.com/news/hsbc-india-launches-apple-pay-for-credit-card-customers/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-03",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027",
+   "value": {
+    "headline": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796297702,
+    "url": "https://www.fool.com/investing/2026/12/03/prediction-this-will-be-taiwan-semiconductor-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
+    "urls": [
+     "https://www.fool.com/investing/2026/12/03/prediction-this-will-be-taiwan-semiconductor-s-stock-price-by-the-end-of-2027/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-03",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Bitcoin Crashes Below $54K To Two-Year Low, $1.8B In Crypto Liquidations Hit Traders: Arthur Hayes Says ‘Rip Up Your Cha",
+   "value": {
+    "headline": "Bitcoin Crashes Below $54K To Two-Year Low, $1.8B In Crypto Liquidations Hit Traders: Arthur Hayes Says ‘Rip Up Your Charts’",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796297648,
+    "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-crash-btc-eth-xrp-hit-over-2-year-lows-mstr-bmnr-slip-crypto-selloff/cN55nCcR9qw?.tsrc=rss",
+    "urls": [
+     "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-crash-btc-eth-xrp-hit-over-2-year-lows-mstr-bmnr-slip-crypto-selloff/cN55nCcR9qw?.tsrc=rss"
     ]
    },
    "severity": "warn",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Tim Cook, Jamie Dimon, Bill Gates, and More Pay Tribute to Warren Buffett",
+   "label": "5 Of Buffett's 14 Famous Buys Beat The Market",
    "value": {
-    "headline": "Tim Cook, Jamie Dimon, Bill Gates, and More Pay Tribute to Warren Buffett",
+    "headline": "5 Of Buffett's 14 Famous Buys Beat The Market",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796176440,
-    "url": "https://finance.yahoo.com/m/da4c5584-cacf-3929-8398-33972e3728db/tim-cook%2C-jamie-dimon%2C-bill.html?.tsrc=rss",
+    "ts": 1796297544,
+    "url": "https://www.trefis.com/stock/brk-b/articles/630526/5-of-buffett-s-14-famous-buys-beat-the-market/2026-12-03?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/m/da4c5584-cacf-3929-8398-33972e3728db/tim-cook%2C-jamie-dimon%2C-bill.html?.tsrc=rss"
+     "https://www.trefis.com/stock/brk-b/articles/630526/5-of-buffett-s-14-famous-buys-beat-the-market/2026-12-03?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-02",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Remembering Warren Buffett, the World’s Greatest Investor",
-   "value": {
-    "headline": "Remembering Warren Buffett, the World’s Greatest Investor",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1796173140,
-    "url": "https://finance.yahoo.com/m/df4803c7-29aa-32ad-b158-915574deb6ba/remembering-warren-buffett%2C.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/m/df4803c7-29aa-32ad-b158-915574deb6ba/remembering-warren-buffett%2C.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-02",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Microsoft CEO Satya Nadella honors Warren Buffett",
-   "value": {
-    "headline": "Microsoft CEO Satya Nadella honors Warren Buffett",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1796172236,
-    "url": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 13 則（最高 1 來源確認）",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 13,
+    "headline_count": 18,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  },
-  {
-   "source": "hackernews",
-   "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 56 分 / 13 留言",
-   "value": {
-    "metric": "hn_buzz",
-    "points": 56,
-    "comments": 13,
-    "n": 20,
-    "window_hours": 72
-   },
-   "severity": "info",
-   "as_of": "2026-12-02",
-   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
    "source": "sec_ftd",
@@ -714,7 +699,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

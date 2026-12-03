@@ -1,17 +1,9 @@
 {
  "stock": "META",
  "name": "Meta",
- "price": 647.97,
- "change_pct": 2.29,
+ "price": 646.3,
+ "change_pct": -0.26,
  "ohlc": [
-  {
-   "time": "2026-09-08",
-   "o": 615.72,
-   "h": 624.31,
-   "l": 609.26,
-   "c": 613.0,
-   "v": 18909700
-  },
   {
    "time": "2026-09-09",
    "o": 648.13,
@@ -482,11 +474,19 @@
    "h": 652.55,
    "l": 631.79,
    "c": 647.97,
-   "v": 14896900
+   "v": 14918200
+  },
+  {
+   "time": "2026-12-02",
+   "o": 651.24,
+   "h": 655.75,
+   "l": 637.71,
+   "c": 646.3,
+   "v": 12056500
   }
  ],
  "sr": {
-  "price": 647.97,
+  "price": 646.3,
   "resistance": [
    648.45,
    659.3
@@ -498,7 +498,6 @@
   "strong_support": 519.37
  },
  "spark": [
-  613.0,
   653.17,
   643.87,
   647.52,
@@ -557,33 +556,34 @@
   609.89,
   628.96,
   633.47,
-  647.97
+  647.97,
+  646.3
  ],
- "spark_start": "2026-09-08",
- "spark_end": "2026-12-01",
+ "spark_start": "2026-09-09",
+ "spark_end": "2026-12-02",
  "fundamental": {
-  "pe_trailing": 22.107471,
-  "pe_forward": 18.163057,
+  "pe_trailing": 22.050495,
+  "pe_forward": 18.116247,
   "eps_trailing": 29.31,
   "eps_forward": 35.67516,
   "stale": false,
   "source": "yfinance"
  },
  "levels": {
-  "entry": 647.97,
-  "stop": 602.61,
-  "target": 761.36,
-  "atr_bracket": 761.36,
+  "entry": 646.3,
+  "stop": 601.06,
+  "target": 759.4,
+  "atr_bracket": 759.4,
   "measured_move": null,
   "target_band": [
-   761.36
+   759.4
   ],
   "stop_pct": -7.0,
   "target_pct": 17.5,
   "rr": 2.5,
   "atr_pct": 3.7,
-  "swing_stop": 560.5,
-  "chandelier": 580.16,
+  "swing_stop": 560.55,
+  "chandelier": 583.12,
   "fib_targets": []
  },
  "generated_for": "detail",
@@ -591,132 +591,118 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Qualcomm Holds 2027 Forecast as Data Center Demand Outpaces Supply",
+   "label": "Update: Meta Faces EU Scrutiny Over Failure to Address Scam Advertisements",
    "value": {
-    "headline": "Qualcomm Holds 2027 Forecast as Data Center Demand Outpaces Supply",
+    "headline": "Update: Meta Faces EU Scrutiny Over Failure to Address Scam Advertisements",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796177525,
-    "url": "https://www.marketbeat.com/instant-alerts/event-qualcomm-holds-2027-forecast-as-data-center-demand-outpaces-supply-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+    "ts": 1796298084,
+    "url": "https://finance.yahoo.com/media-advertising/articles/meta-faces-eu-scrutiny-over-114124500.html?.tsrc=rss",
     "urls": [
-     "https://www.marketbeat.com/instant-alerts/event-qualcomm-holds-2027-forecast-as-data-center-demand-outpaces-supply-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+     "https://finance.yahoo.com/media-advertising/articles/meta-faces-eu-scrutiny-over-114124500.html?.tsrc=rss",
+     "https://finance.yahoo.com/media-advertising/articles/meta-faces-eu-scrutiny-over-123206775.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Omnichat and ECCO Explore the Next Era of AI-Powered Conversational Commerce",
+   "label": "EU says Meta failing to protect Facebook, Instagram users from scam ads",
    "value": {
-    "headline": "Omnichat and ECCO Explore the Next Era of AI-Powered Conversational Commerce",
+    "headline": "EU says Meta failing to protect Facebook, Instagram users from scam ads",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796175000,
-    "url": "https://finance.yahoo.com/technology/ai/articles/omnichat-ecco-explore-next-era-013000376.html?.tsrc=rss",
+    "ts": 1796296666,
+    "url": "https://finance.yahoo.com/media-advertising/articles/eu-says-meta-failing-protect-111746616.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/omnichat-ecco-explore-next-era-013000376.html?.tsrc=rss"
+     "https://finance.yahoo.com/media-advertising/articles/eu-says-meta-failing-protect-111746616.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why",
+   "label": "Meta’s Muse Charm Is “the Clearest Sign Yet” AI Devices Could Take Over Phones. That’s a Risk for Apple",
    "value": {
-    "headline": "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why",
+    "headline": "Meta’s Muse Charm Is “the Clearest Sign Yet” AI Devices Could Take Over Phones. That’s a Risk for Apple",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796170957,
-    "url": "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-ai-playbook-002237763.html?.tsrc=rss",
+    "ts": 1796295931,
+    "url": "https://www.tikr.com/blog/metas-muse-charm-is-the-clearest-sign-yet-ai-devices-could-take-over-phones-thats-a-risk-for-apple?ref=yahoofinance&tlnk=yf-261203-c37ghmwv&.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-ai-playbook-002237763.html?.tsrc=rss"
+     "https://www.tikr.com/blog/metas-muse-charm-is-the-clearest-sign-yet-ai-devices-could-take-over-phones-thats-a-risk-for-apple?ref=yahoofinance&tlnk=yf-261203-c37ghmwv&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "5 Best Quality Stocks to Buy and Hold for the Next 10 Years",
+   "label": "How Will Huang's Hearing Unfold?",
    "value": {
-    "headline": "5 Best Quality Stocks to Buy and Hold for the Next 10 Years",
+    "headline": "How Will Huang's Hearing Unfold?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796170100,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-quality-stocks-buy-000820494.html?.tsrc=rss",
+    "ts": 1796295826,
+    "url": "https://finance.yahoo.com/m/c9f4cd41-d5fa-3c45-bef4-b883ed6a68cf/how-will-huang%27s-hearing.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/5-best-quality-stocks-buy-000820494.html?.tsrc=rss"
+     "https://finance.yahoo.com/m/c9f4cd41-d5fa-3c45-bef4-b883ed6a68cf/how-will-huang%27s-hearing.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "MongoDB Delivers a Beat and Raise—and the Stock Gets Punished Anyway",
+   "label": "Forget Microsoft: AMD Has More to Lose If OpenAI Can’t Pay for 6 Gigawatts",
    "value": {
-    "headline": "MongoDB Delivers a Beat and Raise—and the Stock Gets Punished Anyway",
+    "headline": "Forget Microsoft: AMD Has More to Lose If OpenAI Can’t Pay for 6 Gigawatts",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796169120,
-    "url": "https://finance.yahoo.com/m/6351592f-0223-35a7-928f-829a8b15c751/mongodb-delivers-a-beat-and.html?.tsrc=rss",
+    "ts": 1796289673,
+    "url": "https://www.tikr.com/blog/forget-microsoft-amd-has-more-to-lose-if-openai-cant-pay-for-6-gigawatts?ref=yahoofinance&tlnk=yf-261203-6gqhrwh6&.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/m/6351592f-0223-35a7-928f-829a8b15c751/mongodb-delivers-a-beat-and.html?.tsrc=rss"
+     "https://www.tikr.com/blog/forget-microsoft-amd-has-more-to-lose-if-openai-cant-pay-for-6-gigawatts?ref=yahoofinance&tlnk=yf-261203-6gqhrwh6&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 18 則（最高 1 來源確認）",
+   "label": "新聞聲量 14 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 18,
+    "headline_count": 14,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  },
-  {
-   "source": "hackernews",
-   "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 50 分 / 14 留言",
-   "value": {
-    "metric": "hn_buzz",
-    "points": 50,
-    "comments": 14,
-    "n": 20,
-    "window_hours": 72
-   },
-   "severity": "info",
-   "as_of": "2026-12-02",
-   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
    "source": "sec_ftd",
@@ -730,7 +716,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]
