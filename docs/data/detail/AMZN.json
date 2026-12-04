@@ -1,17 +1,9 @@
 {
  "stock": "AMZN",
  "name": "亞馬遜",
- "price": 262.47,
- "change_pct": -0.0,
+ "price": 258.78,
+ "change_pct": -1.41,
  "ohlc": [
-  {
-   "time": "2026-09-09",
-   "o": 253.12,
-   "h": 254.69,
-   "l": 250.65,
-   "c": 252.4,
-   "v": 33055500
-  },
   {
    "time": "2026-09-10",
    "o": 250.11,
@@ -482,14 +474,22 @@
    "h": 267.0,
    "l": 260.89,
    "c": 262.47,
-   "v": 56801900
+   "v": 56888500
+  },
+  {
+   "time": "2026-12-03",
+   "o": 258.13,
+   "h": 260.96,
+   "l": 255.18,
+   "c": 258.78,
+   "v": 34695800
   }
  ],
  "sr": {
-  "price": 262.47,
+  "price": 258.78,
   "resistance": [
-   263.7,
-   265.34
+   259.49,
+   261.12
   ],
   "support": [
    257.04,
@@ -498,7 +498,6 @@
   "strong_support": 196.0
  },
  "spark": [
-  252.4,
   251.89,
   256.78,
   253.54,
@@ -557,34 +556,35 @@
   254.12,
   258.74,
   262.48,
-  262.47
+  262.47,
+  258.78
  ],
- "spark_start": "2026-09-09",
- "spark_end": "2026-12-02",
+ "spark_start": "2026-09-10",
+ "spark_end": "2026-12-03",
  "fundamental": {
   "pe_trailing": 21.218271,
   "pe_forward": 24.02234,
   "eps_trailing": 12.37,
   "eps_forward": 10.92608,
-  "stale": false,
+  "stale": true,
   "source": "yfinance"
  },
  "levels": {
-  "entry": 262.47,
-  "stop": 244.1,
-  "target": 308.4,
-  "atr_bracket": 308.4,
+  "entry": 258.78,
+  "stop": 240.67,
+  "target": 304.07,
+  "atr_bracket": 304.07,
   "measured_move": 294.0,
   "target_band": [
    294.0,
-   308.4
+   304.07
   ],
   "stop_pct": -7.0,
   "target_pct": 17.5,
   "rr": 2.5,
-  "atr_pct": 3.9,
+  "atr_pct": 4.0,
   "swing_stop": 232.86,
-  "chandelier": 242.02,
+  "chandelier": 242.86,
   "fib_targets": []
  },
  "generated_for": "detail",
@@ -592,116 +592,116 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Bitcoin Dives, Cryptocurrency Stocks Jump: Tech Giants, U.S. Government Urge 'Post Quantum' Shift Amid AI Gains",
+   "label": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
    "value": {
-    "headline": "Bitcoin Dives, Cryptocurrency Stocks Jump: Tech Giants, U.S. Government Urge 'Post Quantum' Shift Amid AI Gains",
+    "headline": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796300607,
-    "url": "https://finance.yahoo.com/m/81456489-61b7-3ae6-ac05-bc3288a04514/bitcoin-dives%2C-cryptocurrency.html?.tsrc=rss",
+    "ts": 1796378904,
+    "url": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/m/81456489-61b7-3ae6-ac05-bc3288a04514/bitcoin-dives%2C-cryptocurrency.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Why Jeff Bezos gave his AI away for free",
+   "label": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
    "value": {
-    "headline": "Why Jeff Bezos gave his AI away for free",
+    "headline": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796299200,
-    "url": "https://finance.yahoo.com/video/why-jeff-bezos-gave-ai-120000543.html?.tsrc=rss",
+    "ts": 1796369502,
+    "url": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/video/why-jeff-bezos-gave-ai-120000543.html?.tsrc=rss"
+     "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Why Is Palo Alto Networks Stock Surging Today?",
+   "label": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
    "value": {
-    "headline": "Why Is Palo Alto Networks Stock Surging Today?",
+    "headline": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796298695,
-    "url": "https://investorshub.advfn.com/market-news/article/41175/why-is-palo-alto-networks-stock-surging-today?.tsrc=rss",
+    "ts": 1796364613,
+    "url": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss",
     "urls": [
-     "https://investorshub.advfn.com/market-news/article/41175/why-is-palo-alto-networks-stock-surging-today?.tsrc=rss"
+     "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss"
     ]
    },
-   "severity": "info",
-   "as_of": "2026-12-03",
+   "severity": "warn",
+   "as_of": "2026-12-04",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "NIQ Launches Beauty Channel, Advancing The Full ViewTM of Beauty",
+   "label": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
    "value": {
-    "headline": "NIQ Launches Beauty Channel, Advancing The Full ViewTM of Beauty",
+    "headline": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796298300,
-    "url": "https://finance.yahoo.com/media-advertising/articles/niq-launches-beauty-channel-advancing-114500005.html?.tsrc=rss",
+    "ts": 1796360280,
+    "url": "https://www.cryptoprowl.com/releases/01-quantum-says-its-quantum-safe-products-are-ready-as-nsa-urges-faster-encryption-upgrades-8214?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/media-advertising/articles/niq-launches-beauty-channel-advancing-114500005.html?.tsrc=rss"
+     "https://www.cryptoprowl.com/releases/01-quantum-says-its-quantum-safe-products-are-ready-as-nsa-urges-faster-encryption-upgrades-8214?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Cybersecurity Stocks Surge As Apple, Google And Other Tech Giants Back Encryption Upgrades Amid AI Threats",
+   "label": "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
    "value": {
-    "headline": "Cybersecurity Stocks Surge As Apple, Google And Other Tech Giants Back Encryption Upgrades Amid AI Threats",
+    "headline": "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796296196,
-    "url": "https://stocktwits.com/news-articles/markets/equity/cybersecurity-stocks-surge-as-apple-google-and-other-tech-giants-back-encryption-upgrades-amid-ai-threats/cN55nfjR9qt?.tsrc=rss",
+    "ts": 1796358680,
+    "url": "https://www.fool.com/investing/2026/12/03/with-the-world-s-biggest-tech-stocks-down-as-much-as-57-here-s-what-the-most-popular-market-indicators-are-signaling/?.tsrc=rss",
     "urls": [
-     "https://stocktwits.com/news-articles/markets/equity/cybersecurity-stocks-surge-as-apple-google-and-other-tech-giants-back-encryption-upgrades-amid-ai-threats/cN55nfjR9qt?.tsrc=rss"
+     "https://www.fool.com/investing/2026/12/03/with-the-world-s-biggest-tech-stocks-down-as-much-as-57-here-s-what-the-most-popular-market-indicators-are-signaling/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 16 則（最高 1 來源確認）",
+   "label": "新聞聲量 15 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 16,
+    "headline_count": 15,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
@@ -716,7 +716,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

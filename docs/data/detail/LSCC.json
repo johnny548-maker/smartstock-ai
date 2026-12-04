@@ -1,17 +1,9 @@
 {
  "stock": "LSCC",
  "name": "Lattice Semiconductor",
- "price": 121.92,
- "change_pct": 0.09,
+ "price": 143.97,
+ "change_pct": 18.09,
  "ohlc": [
-  {
-   "time": "2026-09-09",
-   "o": 116.59,
-   "h": 118.99,
-   "l": 114.97,
-   "c": 115.45,
-   "v": 1367800
-  },
   {
    "time": "2026-09-10",
    "o": 113.75,
@@ -483,22 +475,29 @@
    "l": 116.82,
    "c": 121.92,
    "v": 2993200
+  },
+  {
+   "time": "2026-12-03",
+   "o": 138.83,
+   "h": 155.74,
+   "l": 138.0,
+   "c": 143.97,
+   "v": 11131500
   }
  ],
  "sr": {
-  "price": 121.92,
+  "price": 143.97,
   "resistance": [
-   122.25,
-   123.18
+   152.07,
+   155.0
   ],
   "support": [
-   117.35,
-   115.58
+   140.21,
+   129.68
   ],
   "strong_support": 34.69
  },
  "spark": [
-  115.45,
   114.14,
   119.76,
   106.5,
@@ -557,11 +556,144 @@
   103.62,
   114.41,
   121.81,
-  121.92
+  121.92,
+  143.97
  ],
- "spark_start": "2026-09-09",
- "spark_end": "2026-12-02",
+ "spark_start": "2026-09-10",
+ "spark_end": "2026-12-03",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+   "value": {
+    "headline": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796328683,
+    "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-04",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns “Do Not Ignore This”",
+   "value": {
+    "headline": "Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns “Do Not Ignore This”",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796326565,
+    "url": "https://www.tikr.com/blog/lattice-semiconductor-soars-16-on-nsa-encryption-warning-cloudflare-ceo-warns-do-not-ignore-this?ref=yahoofinance&tlnk=yf-261203-j6vq4j63&.tsrc=rss",
+    "urls": [
+     "https://www.tikr.com/blog/lattice-semiconductor-soars-16-on-nsa-encryption-warning-cloudflare-ceo-warns-do-not-ignore-this?ref=yahoofinance&tlnk=yf-261203-j6vq4j63&.tsrc=rss"
+    ]
+   },
+   "severity": "warn",
+   "as_of": "2026-12-04",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Why Lattice Semiconductor Could Cash In on a Security Overhaul of AI Data Centers",
+   "value": {
+    "headline": "Why Lattice Semiconductor Could Cash In on a Security Overhaul of AI Data Centers",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796320080,
+    "url": "https://finance.yahoo.com/m/45590c57-635c-39db-ba0d-093da59bfa2f/why-lattice-semiconductor.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/m/45590c57-635c-39db-ba0d-093da59bfa2f/why-lattice-semiconductor.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-04",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
+   "value": {
+    "headline": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796225414,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-lattice-lscc-15-since-153014835.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/why-lattice-lscc-15-since-153014835.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-04",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average",
+   "value": {
+    "headline": "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796218202,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-just-overtook-133002960.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-just-overtook-133002960.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-04",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 19,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-04",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 4 個交割日、累計 842,201 股交割失敗）",
+   "value": {
+    "total_shares": 842201,
+    "days": 4,
+    "max_shares": 839711,
+    "persistent": true,
+    "elevated": true
+   },
+   "severity": "warn",
+   "as_of": "2026-12-04",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }

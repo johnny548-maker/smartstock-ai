@@ -1,17 +1,9 @@
 {
  "stock": "6672",
  "name": "騰輝電子-KY",
- "price": 452.5,
- "change_pct": 6.97,
+ "price": 463.5,
+ "change_pct": 2.43,
  "ohlc": [
-  {
-   "time": "2026-09-07",
-   "o": 293.0,
-   "h": 309.5,
-   "l": 287.0,
-   "c": 299.5,
-   "v": 14166365
-  },
   {
    "time": "2026-09-08",
    "o": 300.5,
@@ -482,11 +474,19 @@
    "h": 460.0,
    "l": 425.5,
    "c": 452.5,
-   "v": 11037266
+   "v": 10899914
+  },
+  {
+   "time": "2026-12-04",
+   "o": 484.0,
+   "h": 491.5,
+   "l": 458.0,
+   "c": 463.5,
+   "v": 16687482
   }
  ],
  "sr": {
-  "price": 452.5,
+  "price": 463.5,
   "resistance": [
    552.0,
    577.0
@@ -498,7 +498,6 @@
   "strong_support": 51.78
  },
  "spark": [
-  299.5,
   294.0,
   299.5,
   299.0,
@@ -557,10 +556,11 @@
   424.0,
   430.0,
   423.0,
-  452.5
+  452.5,
+  463.5
  ],
- "spark_start": "2026-09-07",
- "spark_end": "2026-12-03",
+ "spark_start": "2026-09-08",
+ "spark_end": "2026-12-04",
  "fundamental": {
   "rev_yoy": 224.4,
   "rev_accel": true,
@@ -573,100 +573,42 @@
   {
    "source": "twse_t86",
    "kind": "inst",
-   "label": "三大法人買超 987,000 股",
+   "label": "三大法人賣超 761,275 股",
    "value": {
-    "foreign": 942303,
+    "foreign": -782263,
     "trust": 0,
-    "dealer": 44697,
-    "total": 987000
+    "dealer": 20988,
+    "total": -761275
    },
    "severity": "info",
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "note": "法人買賣超為資訊性籌碼面 overlay，需回測驗證後才加權"
-  },
-  {
-   "source": "twse_margin",
-   "kind": "chip",
-   "label": "融券餘額下降（回補）",
-   "value": {
-    "short_net": -39
-   },
-   "severity": "info",
-   "as_of": "2026-12-03",
-   "note": "融券回補/軋空燃料減少，僅供參考、非操作訊號"
   },
   {
    "source": "twse_pe",
    "kind": "fundamental",
-   "label": "PE 36.7 / 殖利率 0.79% / PB 6.47",
+   "label": "PE 39.2 / 殖利率 0.74% / PB 6.92",
    "value": {
-    "pe": 36.66,
-    "yield": 0.79,
-    "pb": 6.47
+    "pe": 39.21,
+    "yield": 0.74,
+    "pb": 6.92
    },
    "severity": "info",
-   "as_of": "2026-12-02",
-   "note": "本益比/殖利率/PB 來自 TWSE 公開資料，資訊性顯示用、不進評分"
-  },
-  {
-   "source": "twse_notice",
-   "kind": "risk",
-   "label": "⚠️ 注意股：12月02日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率67.79%，且12月02日當日沖銷成交量占該日總成交量比率73.76%<font color='#FF0000'>﹝第十三款﹞</font>。",
-   "value": {
-    "reason": "12月02日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率67.79%，且12月02日當日沖銷成交量占該日總成交量比率73.76%<font color='#FF0000'>﹝第十三款﹞</font>。",
-    "count": 1
-   },
-   "severity": "warn",
    "as_of": "2026-12-03",
-   "note": "注意交易資訊 overlay（投機過熱警示）— 資訊性 badge，不進評分；需回測驗證後才加權"
+   "note": "本益比/殖利率/PB 來自 TWSE 公開資料，資訊性顯示用、不進評分"
   },
   {
    "source": "twse_short",
    "kind": "chip",
    "label": "融券佔流通股 0.00%",
    "value": {
-    "short_today": 30,
+    "short_today": 88,
     "outstanding": 82311633,
-    "short_pct": 3.644685314407503e-05
+    "short_pct": 0.00010691076922262008
    },
    "severity": "info",
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "note": "融券餘額佔已發行股數比率，資訊性籌碼 overlay；需回測驗證後才加權"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "營收速報 - 騰輝電子-KY(6672)11月營收12.89億元年增率高達260.23%",
-   "value": {
-    "headline": "營收速報 - 騰輝電子-KY(6672)11月營收12.89億元年增率高達260.23%",
-    "sources": [
-     "cnyes"
-    ],
-    "source_count": 1,
-    "ts": 1796295027,
-    "url": "cnyes:6679527",
-    "urls": [
-     "cnyes:6679527"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-03",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "sentiment",
-   "label": "新聞聲量 1 則（最高 1 來源確認）",
-   "value": {
-    "headline_count": 1,
-    "max_source_count": 1,
-    "distinct_sources": [
-     "cnyes"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-03",
-   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   }
  ],
  "trends": {
@@ -1194,6 +1136,10 @@
    {
     "t": "2026-12-03",
     "v": 10800
+   },
+   {
+    "t": "2026-12-04",
+    "v": 10039
    }
   ],
   "holder_pct": [

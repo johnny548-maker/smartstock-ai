@@ -1,65 +1,9 @@
 {
  "stock": "TSM",
- "name": "台積電 ADR",
- "price": 363.6,
- "change_pct": 14.08,
+ "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
+ "price": 376.05,
+ "change_pct": 1.47,
  "ohlc": [
-  {
-   "time": "2026-08-31",
-   "o": 416.11,
-   "h": 422.67,
-   "l": 413.49,
-   "c": 414.21,
-   "v": 6748000
-  },
-  {
-   "time": "2026-09-01",
-   "o": 416.68,
-   "h": 417.5,
-   "l": 410.97,
-   "c": 412.89,
-   "v": 7920800
-  },
-  {
-   "time": "2026-09-02",
-   "o": 412.09,
-   "h": 415.39,
-   "l": 410.17,
-   "c": 414.39,
-   "v": 6301000
-  },
-  {
-   "time": "2026-09-03",
-   "o": 412.18,
-   "h": 416.18,
-   "l": 406.73,
-   "c": 415.89,
-   "v": 7827800
-  },
-  {
-   "time": "2026-09-04",
-   "o": 420.75,
-   "h": 428.67,
-   "l": 418.3,
-   "c": 427.76,
-   "v": 12276300
-  },
-  {
-   "time": "2026-09-08",
-   "o": 436.85,
-   "h": 443.1,
-   "l": 432.56,
-   "c": 437.83,
-   "v": 13079900
-  },
-  {
-   "time": "2026-09-09",
-   "o": 433.3,
-   "h": 438.22,
-   "l": 430.71,
-   "c": 434.2,
-   "v": 7499300
-  },
   {
    "time": "2026-09-10",
    "o": 425.3,
@@ -482,29 +426,78 @@
    "h": 386.9,
    "l": 361.66,
    "c": 363.6,
-   "v": 31579400
+   "v": 31668200
+  },
+  {
+   "time": "2026-11-24",
+   "o": 356.47,
+   "h": 357.2,
+   "l": 339.73,
+   "c": 349.2,
+   "v": 17256900
+  },
+  {
+   "time": "2026-11-25",
+   "o": 329.13,
+   "h": 343.17,
+   "l": 321.1,
+   "c": 342.34,
+   "v": 22861100
+  },
+  {
+   "time": "2026-11-27",
+   "o": 352.64,
+   "h": 354.36,
+   "l": 344.6,
+   "c": 353.34,
+   "v": 9487400
+  },
+  {
+   "time": "2026-11-30",
+   "o": 366.0,
+   "h": 369.69,
+   "l": 362.8,
+   "c": 365.37,
+   "v": 17359500
+  },
+  {
+   "time": "2026-12-01",
+   "o": 371.36,
+   "h": 379.24,
+   "l": 367.9,
+   "c": 378.32,
+   "v": 13854400
+  },
+  {
+   "time": "2026-12-02",
+   "o": 373.02,
+   "h": 375.7,
+   "l": 365.51,
+   "c": 370.61,
+   "v": 8784900
+  },
+  {
+   "time": "2026-12-03",
+   "o": 372.26,
+   "h": 381.87,
+   "l": 372.13,
+   "c": 376.05,
+   "v": 9638900
   }
  ],
  "sr": {
-  "price": 363.6,
+  "price": 376.05,
   "resistance": [
-   377.04,
-   380.25
+   386.9,
+   416.8
   ],
   "support": [
-   358.75,
-   351.19
+   351.19,
+   318.48
   ],
-  "strong_support": 272.93
+  "strong_support": 318.48
  },
  "spark": [
-  414.21,
-  412.89,
-  414.39,
-  415.89,
-  427.76,
-  437.83,
-  434.2,
   426.88,
   432.08,
   416.89,
@@ -557,150 +550,18 @@
   362.62,
   352.09,
   318.71,
-  363.6
+  363.6,
+  349.2,
+  342.34,
+  353.34,
+  365.37,
+  378.32,
+  370.61,
+  376.05
  ],
- "spark_start": "2026-08-31",
- "spark_end": "2026-11-23",
- "fundamental": {
-  "pe_trailing": 23.564486,
-  "pe_forward": 15.548236,
-  "eps_trailing": 15.43,
-  "eps_forward": 23.38529,
-  "stale": true,
-  "source": "yfinance"
- },
+ "spark_start": "2026-09-10",
+ "spark_end": "2026-12-03",
+ "fundamental": null,
  "levels": null,
- "generated_for": "detail",
- "overlays": [
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Asian stocks rally after Wall Street rebound as Jensen Huang returns as Nvidia’s CEO",
-   "value": {
-    "headline": "Asian stocks rally after Wall Street rebound as Jensen Huang returns as Nvidia’s CEO",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1795491085,
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rally-wall-street-033125464.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rally-wall-street-033125464.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-11-24",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Taiwan Stocks Jump 9%, Beating Korea and Japan on Huang's Nvidia Return",
-   "value": {
-    "headline": "Taiwan Stocks Jump 9%, Beating Korea and Japan on Huang's Nvidia Return",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1795488852,
-    "url": "https://beincrypto.com/taiwan-stocks-jump-huang-nvidia-return/?.tsrc=rss",
-    "urls": [
-     "https://beincrypto.com/taiwan-stocks-jump-huang-nvidia-return/?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-11-24",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Asia chipmaking stocks soar tracking Nvidia rally; S.Korea, Taiwan lead",
-   "value": {
-    "headline": "Asia chipmaking stocks soar tracking Nvidia rally; S.Korea, Taiwan lead",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1795486520,
-    "url": "https://finance.yahoo.com/technology/ai/articles/asia-chipmaking-stocks-soar-tracking-021520376.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/asia-chipmaking-stocks-soar-tracking-021520376.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-11-24",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Crypto traders saw Anthropic's 34% debut pop coming",
-   "value": {
-    "headline": "Crypto traders saw Anthropic's 34% debut pop coming",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1795474035,
-    "url": "https://www.thestreet.com/crypto/markets/crypto-traders-saw-anthropics-34-debut-pop-coming-?.tsrc=rss",
-    "urls": [
-     "https://www.thestreet.com/crypto/markets/crypto-traders-saw-anthropics-34-debut-pop-coming-?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-11-24",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "EEM Now Moves Like A Chip Fund",
-   "value": {
-    "headline": "EEM Now Moves Like A Chip Fund",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1795473790,
-    "url": "https://www.trefis.com/stock/eem/articles/627624/eem-near-54-now-moves-like-a-chip-fund/2026-11-23?.tsrc=rss",
-    "urls": [
-     "https://www.trefis.com/stock/eem/articles/627624/eem-near-54-now-moves-like-a-chip-fund/2026-11-23?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-11-24",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
-   "value": {
-    "headline_count": 19,
-    "max_source_count": 1,
-    "distinct_sources": [
-     "yahoo_us"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-11-24",
-   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  },
-  {
-   "source": "sec_ftd",
-   "kind": "chip",
-   "label": "FTD 交割失敗偏高（連續 6 個交割日）",
-   "value": {
-    "total_shares": 13284,
-    "days": 6,
-    "max_shares": 7270,
-    "persistent": true,
-    "elevated": false
-   },
-   "severity": "warn",
-   "as_of": "2026-11-24",
-   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
-  }
- ]
+ "generated_for": "detail"
 }

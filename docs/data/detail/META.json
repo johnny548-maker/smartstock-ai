@@ -1,17 +1,9 @@
 {
  "stock": "META",
  "name": "Meta",
- "price": 646.3,
- "change_pct": -0.26,
+ "price": 627.51,
+ "change_pct": -2.91,
  "ohlc": [
-  {
-   "time": "2026-09-09",
-   "o": 648.13,
-   "h": 657.34,
-   "l": 638.06,
-   "c": 653.17,
-   "v": 35900700
-  },
   {
    "time": "2026-09-10",
    "o": 653.19,
@@ -482,23 +474,30 @@
    "h": 655.75,
    "l": 637.71,
    "c": 646.3,
-   "v": 12056500
+   "v": 12072300
+  },
+  {
+   "time": "2026-12-03",
+   "o": 636.37,
+   "h": 636.97,
+   "l": 625.0,
+   "c": 627.51,
+   "v": 10486500
   }
  ],
  "sr": {
-  "price": 646.3,
+  "price": 627.51,
   "resistance": [
-   648.45,
-   659.3
+   627.78,
+   641.3
   ],
   "support": [
-   644.84,
-   641.85
+   627.36,
+   626.54
   ],
   "strong_support": 519.37
  },
  "spark": [
-  653.17,
   643.87,
   647.52,
   665.08,
@@ -557,152 +556,151 @@
   628.96,
   633.47,
   647.97,
-  646.3
+  646.3,
+  627.51
  ],
- "spark_start": "2026-09-09",
- "spark_end": "2026-12-02",
+ "spark_start": "2026-09-10",
+ "spark_end": "2026-12-03",
  "fundamental": {
   "pe_trailing": 22.050495,
   "pe_forward": 18.116247,
   "eps_trailing": 29.31,
   "eps_forward": 35.67516,
-  "stale": false,
+  "stale": true,
   "source": "yfinance"
  },
- "levels": {
-  "entry": 646.3,
-  "stop": 601.06,
-  "target": 759.4,
-  "atr_bracket": 759.4,
-  "measured_move": null,
-  "target_band": [
-   759.4
-  ],
-  "stop_pct": -7.0,
-  "target_pct": 17.5,
-  "rr": 2.5,
-  "atr_pct": 3.7,
-  "swing_stop": 560.55,
-  "chandelier": 583.12,
-  "fib_targets": []
- },
+ "levels": null,
  "generated_for": "detail",
  "overlays": [
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Update: Meta Faces EU Scrutiny Over Failure to Address Scam Advertisements",
+   "label": "Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning",
    "value": {
-    "headline": "Update: Meta Faces EU Scrutiny Over Failure to Address Scam Advertisements",
+    "headline": "Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796298084,
-    "url": "https://finance.yahoo.com/media-advertising/articles/meta-faces-eu-scrutiny-over-114124500.html?.tsrc=rss",
+    "ts": 1796379114,
+    "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-goldman-scotiabank-see-bargains-in-mu-and-meta-stocks-while-tmus-faces-a-starlink-reckoning/cN54sU0R9rF?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/media-advertising/articles/meta-faces-eu-scrutiny-over-114124500.html?.tsrc=rss",
-     "https://finance.yahoo.com/media-advertising/articles/meta-faces-eu-scrutiny-over-123206775.html?.tsrc=rss"
+     "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-goldman-scotiabank-see-bargains-in-mu-and-meta-stocks-while-tmus-faces-a-starlink-reckoning/cN54sU0R9rF?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "EU says Meta failing to protect Facebook, Instagram users from scam ads",
+   "label": "Zelestra secures $754m financing for three Texas solar projects",
    "value": {
-    "headline": "EU says Meta failing to protect Facebook, Instagram users from scam ads",
+    "headline": "Zelestra secures $754m financing for three Texas solar projects",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796296666,
-    "url": "https://finance.yahoo.com/media-advertising/articles/eu-says-meta-failing-protect-111746616.html?.tsrc=rss",
+    "ts": 1796372122,
+    "url": "https://www.power-technology.com/news/zelestra-754m-financing-texas-solar-projects/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/media-advertising/articles/eu-says-meta-failing-protect-111746616.html?.tsrc=rss"
+     "https://www.power-technology.com/news/zelestra-754m-financing-texas-solar-projects/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Meta’s Muse Charm Is “the Clearest Sign Yet” AI Devices Could Take Over Phones. That’s a Risk for Apple",
+   "label": "The “Bank of Nvidia” Is Closing Its Windows. CoreWeave Leans on a $6.3 Billion Backstop",
    "value": {
-    "headline": "Meta’s Muse Charm Is “the Clearest Sign Yet” AI Devices Could Take Over Phones. That’s a Risk for Apple",
+    "headline": "The “Bank of Nvidia” Is Closing Its Windows. CoreWeave Leans on a $6.3 Billion Backstop",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796295931,
-    "url": "https://www.tikr.com/blog/metas-muse-charm-is-the-clearest-sign-yet-ai-devices-could-take-over-phones-thats-a-risk-for-apple?ref=yahoofinance&tlnk=yf-261203-c37ghmwv&.tsrc=rss",
+    "ts": 1796357986,
+    "url": "https://www.tikr.com/blog/the-bank-of-nvidia-is-closing-its-windows-coreweave-leans-on-a-6-3-billion-backstop?ref=yahoofinance&tlnk=yf-261204-3jx8wgx3&.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/metas-muse-charm-is-the-clearest-sign-yet-ai-devices-could-take-over-phones-thats-a-risk-for-apple?ref=yahoofinance&tlnk=yf-261203-c37ghmwv&.tsrc=rss"
+     "https://www.tikr.com/blog/the-bank-of-nvidia-is-closing-its-windows-coreweave-leans-on-a-6-3-billion-backstop?ref=yahoofinance&tlnk=yf-261204-3jx8wgx3&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "How Will Huang's Hearing Unfold?",
+   "label": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZ",
    "value": {
-    "headline": "How Will Huang's Hearing Unfold?",
+    "headline": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796295826,
-    "url": "https://finance.yahoo.com/m/c9f4cd41-d5fa-3c45-bef4-b883ed6a68cf/how-will-huang%27s-hearing.html?.tsrc=rss",
+    "ts": 1796351951,
+    "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/m/c9f4cd41-d5fa-3c45-bef4-b883ed6a68cf/how-will-huang%27s-hearing.html?.tsrc=rss"
+     "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Forget Microsoft: AMD Has More to Lose If OpenAI Can’t Pay for 6 Gigawatts",
+   "label": "Google Is Planning Its Next Big Move for Search in 2027: A Personal AI Agent That Knows You and Acts on Your Behalf: Rep",
    "value": {
-    "headline": "Forget Microsoft: AMD Has More to Lose If OpenAI Can’t Pay for 6 Gigawatts",
+    "headline": "Google Is Planning Its Next Big Move for Search in 2027: A Personal AI Agent That Knows You and Acts on Your Behalf: Report",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796289673,
-    "url": "https://www.tikr.com/blog/forget-microsoft-amd-has-more-to-lose-if-openai-cant-pay-for-6-gigawatts?ref=yahoofinance&tlnk=yf-261203-6gqhrwh6&.tsrc=rss",
+    "ts": 1796351406,
+    "url": "https://finance.yahoo.com/technology/ai/articles/google-planning-next-big-move-023006473.html?.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/forget-microsoft-amd-has-more-to-lose-if-openai-cant-pay-for-6-gigawatts?ref=yahoofinance&tlnk=yf-261203-6gqhrwh6&.tsrc=rss"
+     "https://finance.yahoo.com/technology/ai/articles/google-planning-next-big-move-023006473.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 14 則（最高 1 來源確認）",
+   "label": "新聞聲量 17 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 14,
+    "headline_count": 17,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "hackernews",
+   "kind": "sentiment",
+   "label": "HN 討論熱度 20 篇 / 54 分 / 7 留言",
+   "value": {
+    "metric": "hn_buzz",
+    "points": 54,
+    "comments": 7,
+    "n": 20,
+    "window_hours": 72
+   },
+   "severity": "info",
+   "as_of": "2026-12-04",
+   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
    "source": "sec_ftd",
@@ -716,7 +714,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]
