@@ -1,0 +1,80 @@
+[universe csv] universe_15y_draft.csv → 669 tickers (busted peers appended: True); cache-first + sanitize
+[load] 25/669 cache=0 miss=25 dropped=0
+[load] 50/669 cache=0 miss=50 dropped=0
+[load] 75/669 cache=0 miss=75 dropped=0
+[load] 100/669 cache=0 miss=100 dropped=0
+[load] 125/669 cache=0 miss=125 dropped=0
+[load] 150/669 cache=0 miss=150 dropped=0
+[load] 175/669 cache=0 miss=175 dropped=0
+[load] 200/669 cache=0 miss=200 dropped=0
+[load] 225/669 cache=0 miss=225 dropped=0
+[load] 250/669 cache=0 miss=250 dropped=0
+[load] 275/669 cache=0 miss=275 dropped=0
+[load] 300/669 cache=0 miss=300 dropped=0
+[load] 325/669 cache=0 miss=325 dropped=0
+[load] 350/669 cache=0 miss=350 dropped=0
+[load] 375/669 cache=0 miss=375 dropped=0
+[load] 400/669 cache=0 miss=400 dropped=0
+[load] 425/669 cache=0 miss=425 dropped=0
+[load] 450/669 cache=0 miss=450 dropped=0
+[load] 475/669 cache=0 miss=475 dropped=0
+[load] 500/669 cache=0 miss=500 dropped=0
+[load] 525/669 cache=0 miss=525 dropped=0
+[load] 550/669 cache=0 miss=550 dropped=0
+[load] 575/669 cache=0 miss=575 dropped=0
+[load] 600/669 cache=0 miss=600 dropped=0
+[load] 625/669 cache=0 miss=625 dropped=0
+[load] 650/669 cache=0 miss=650 dropped=0
+[load] 669/669 cache=0 miss=669 dropped=0
+[load done] hist=654 cache=0 fetched=654 dropped=['6669.TW', '3661.TW', '6919.TW', '6446.TW', '6805.TW', '6526.TW'] skipped=['AES', 'AVB', 'TECH', 'EA', 'EQR', 'KVUE', 'PSKY', 'WBD', 'NKLA'] repaired=41
+[PIT] point-in-time membership applied (652 dated names; 654→654)
+Got 654 histories (16 busted peers resolved). Fills: next-open=True, slippage=ADV-scaled (base/k/cap per config), fee=30.0bps (net-of-cost)
+
+signal                 fired   prec  lift   CIlo CI>base        p  Bonf   BH  KEEP    UP  FLAT  DOWN    p50
+-----------------------------------------------------------------------------------------------------------
+[signal 1/15] Trend Template fired=57582 prec=6.94%
+[signal 2/15] VCP 收縮 fired=12051 prec=5.57%
+[signal 3/15] Pocket pivot fired=22154 prec=6.92%
+[signal 4/15] Power pivot(放量突破) fired=684 prec=10.09%
+[signal 5/15] 首次新高(久盤後) fired=614 prec=6.35%
+[signal 6/15] VDU→Thrust(量縮噴出) fired=1260 prec=11.59%
+[signal 7/15] U/D量比吸籌 fired=46647 prec=10.56%
+[signal 8/15] A/D吸籌A/B級 fired=95494 prec=6.49%
+[signal 9/15] RS線新高(純) fired=16181 prec=6.19%
+[signal 10/15] VCP∧TrendTemplate fired=3583 prec=6.48%
+[signal 11/15] RS純∧TrendTemplate fired=8405 prec=6.92%
+[signal 12/15] PowerPivot∧TrendTmpl fired=432 prec=12.27%
+[signal 13/15] Mom12-1>0 fired=147517 prec=6.06%
+[signal 14/15] Close>SMA200 fired=143065 prec=6.00%
+[signal 15/15] Mom12-1∧SMA200 fired=119247 prec=5.78%
+Trend Template         57582  6.94%  1.03  6.73%       n   0.0368     n    n    no  1.01  1.12  1.06   2.9%
+VCP 收縮                 12051  5.57%  0.82  5.17%       n   1.0000     n    n    no  0.83  0.89  0.74   2.5%
+Pocket pivot           22154  6.92%  1.02  6.59%       n   0.1602     n    n    no  1.04  1.08  0.96   2.8%
+Power pivot(放量突破)        684 10.09%  1.50  8.05%       Y   0.0003     Y    Y   YES  1.44  1.64  2.14   2.6%
+首次新高(久盤後)                614  6.35%  0.94  4.68%       n   0.6822     n    n    no  0.72  1.25  1.75   0.7%
+VDU→Thrust(量縮噴出)        1260 11.59%  1.72  9.94%       Y   0.0000     Y    Y   YES  1.51  2.12  1.72   2.2%
+U/D量比吸籌                46647 10.56%  1.56 10.29%       Y   0.0000     Y    Y   YES  1.51  1.74  1.72   2.6%
+A/D吸籌A/B級              95494  6.49%  0.96  6.33%       n   0.9994     n    n    no  0.97  1.03  0.98   2.5%
+RS線新高(純)               16181  6.19%  0.92  5.83%       n   0.9978     n    n    no  0.84  0.98  1.02   3.2%
+VCP∧TrendTemplate       3583  6.48%  0.96  5.71%       n   0.7547     n    n    no  0.95  1.07  0.77   2.6%
+RS純∧TrendTemplate       8405  6.92%  1.03  6.40%       n   0.2690     n    n    no  0.96  1.11  1.32   3.3%
+PowerPivot∧TrendTmpl     432 12.27%  1.82  9.50%       Y   0.0000     Y    Y   YES  1.66  2.18  2.14   2.7%
+Mom12-1>0             147517  6.06%  0.90  5.94%       n   1.0000     n    n    no  0.91  0.92  0.92   2.9%
+Close>SMA200          143065  6.00%  0.89  5.88%       n   1.0000     n    n    no  0.88  0.94  0.95   2.9%
+Mom12-1∧SMA200        119247  5.78%  0.86  5.65%       n   1.0000     n    n    no  0.86  0.92  0.93   2.7%
+
+base rate=6.75%  horizon=60  explosive=+25%
+coverage: 654 names (16 busted-peer stress names) · net-of-cost (slip 15.0bps + fee 30.0bps) · next-open fill
+survivorship: partial — busted peers still trade; true delisted names are absent (yfinance survivors). Lift remains an optimistic upper bound.
+
+KEEP (CI>base AND Bonferroni α/m AND BH q=0.10) — multiple-testing-corrected — eligible for live weight:
+  PowerPivot∧TrendTmpl   lift 1.82 (flat-regime 2.18)
+  VDU→Thrust(量縮噴出)       lift 1.72 (flat-regime 2.12)
+  U/D量比吸籌                lift 1.56 (flat-regime 1.74)
+  Power pivot(放量突破)      lift 1.50 (flat-regime 1.64)
+
+ARRIVAL TIME (bars-to-+25%, capped 120) — the honest 'when':
+  Trend Template         median 67 bars (IQR 41-93), never-hit 73%
+  Pocket pivot           median 67 bars (IQR 40-93), never-hit 73%
+  Power pivot(放量突破)      median 58 bars (IQR 26-90), never-hit 69%
+  RS純∧TrendTemplate      median 68 bars (IQR 39-93), never-hit 72%
