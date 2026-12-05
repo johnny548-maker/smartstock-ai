@@ -1,17 +1,9 @@
 {
  "stock": "CTS",
  "name": "CTS Corp",
- "price": 62.28,
- "change_pct": 3.27,
+ "price": 60.97,
+ "change_pct": -2.1,
  "ohlc": [
-  {
-   "time": "2026-09-10",
-   "o": 56.19,
-   "h": 56.55,
-   "l": 55.0,
-   "c": 56.26,
-   "v": 165600
-  },
   {
    "time": "2026-09-11",
    "o": 57.18,
@@ -483,22 +475,29 @@
    "l": 60.48,
    "c": 62.28,
    "v": 139100
+  },
+  {
+   "time": "2026-12-04",
+   "o": 61.49,
+   "h": 62.01,
+   "l": 60.77,
+   "c": 60.97,
+   "v": 118809
   }
  ],
  "sr": {
-  "price": 62.28,
+  "price": 60.97,
   "resistance": [
-   63.02,
-   63.1
+   61.66,
+   61.94
   ],
   "support": [
-   61.94,
-   61.67
+   58.52,
+   58.21
   ],
   "strong_support": 33.85
  },
  "spark": [
-  56.26,
   57.81,
   56.98,
   56.79,
@@ -557,11 +556,144 @@
   59.03,
   60.92,
   60.31,
-  62.28
+  62.28,
+  60.97
  ],
- "spark_start": "2026-09-10",
- "spark_end": "2026-12-03",
+ "spark_start": "2026-09-11",
+ "spark_end": "2026-12-04",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "CTS (CTS) Stock Could Be 17% Overvalued Despite Fresh Wireless Network News",
+   "value": {
+    "headline": "CTS (CTS) Stock Could Be 17% Overvalued Despite Fresh Wireless Network News",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796188693,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cts-cts-stock-could-17-051813155.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/cts-cts-stock-could-17-051813155.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-05",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "CTS or WEGZY: Which Is the Better Value Stock Right Now?",
+   "value": {
+    "headline": "CTS or WEGZY: Which Is the Better Value Stock Right Now?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795621203,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cts-wegzy-better-value-stock-154003347.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/cts-wegzy-better-value-stock-154003347.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-05",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "CTS (CTS) Is Down 5.8% What's Changed After Wireless Partnership Launch",
+   "value": {
+    "headline": "CTS (CTS) Is Down 5.8% What's Changed After Wireless Partnership Launch",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795223633,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cts-cts-down-5-8-011353464.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/cts-cts-down-5-8-011353464.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-05",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Is Dropbox (DBX) Stock Outpacing Its Computer and Technology Peers This Year?",
+   "value": {
+    "headline": "Is Dropbox (DBX) Stock Outpacing Its Computer and Technology Peers This Year?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795095603,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dropbox-dbx-stock-outpacing-computer-134003883.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/dropbox-dbx-stock-outpacing-computer-134003883.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-05",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "CTS vs. WEGZY: Which Stock Is the Better Value Option?",
+   "value": {
+    "headline": "CTS vs. WEGZY: Which Stock Is the Better Value Option?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1794238802,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cts-vs-wegzy-stock-better-154002512.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/cts-vs-wegzy-stock-better-154002512.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-05",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 19,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-05",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 2 個交割日）",
+   "value": {
+    "total_shares": 471,
+    "days": 2,
+    "max_shares": 430,
+    "persistent": true,
+    "elevated": false
+   },
+   "severity": "warn",
+   "as_of": "2026-12-05",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }

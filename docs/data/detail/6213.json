@@ -482,7 +482,7 @@
    "h": 623.0,
    "l": 585.0,
    "c": 586.0,
-   "v": 50087342
+   "v": 49347074
   }
  ],
  "sr": {
@@ -571,84 +571,17 @@
  "generated_for": "detail",
  "overlays": [
   {
-   "source": "twse_notice",
-   "kind": "risk",
-   "label": "⚠️ 注意股：最近六個營業日累積收盤價漲幅達32.52%。且六個營業日起迄兩個營業日收盤價價差達170.00元﹝第一款﹞。且12月04日之週轉率為13.79%﹝第四款﹞。",
-   "value": {
-    "reason": "最近六個營業日累積收盤價漲幅達32.52%。且六個營業日起迄兩個營業日收盤價價差達170.00元﹝第一款﹞。且12月04日之週轉率為13.79%﹝第四款﹞。",
-    "count": 1
-   },
-   "severity": "warn",
-   "as_of": "2026-12-04",
-   "note": "注意交易資訊 overlay（投機過熱警示）— 資訊性 badge，不進評分；需回測驗證後才加權"
-  },
-  {
    "source": "twse_short",
    "kind": "chip",
    "label": "融券佔流通股 0.00%",
    "value": {
-    "short_today": 849,
+    "short_today": 677,
     "outstanding": 363617218,
-    "short_pct": 0.00023348729322273182
+    "short_pct": 0.00018618480272295578
    },
    "severity": "info",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-05",
    "note": "融券餘額佔已發行股數比率，資訊性籌碼 overlay；需回測驗證後才加權"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "營收速報 - 聯茂(6213)11月營收63.90億元年增率高達113.24%",
-   "value": {
-    "headline": "營收速報 - 聯茂(6213)11月營收63.90億元年增率高達113.24%",
-    "sources": [
-     "cnyes"
-    ],
-    "source_count": 1,
-    "ts": 1796377846,
-    "url": "cnyes:6680566",
-    "urls": [
-     "cnyes:6680566"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-04",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "資安股狂飆!別讓恐懼阻礙你財富的成長、12月起漲主力飆股名單?限量免費領",
-   "value": {
-    "headline": "資安股狂飆!別讓恐懼阻礙你財富的成長、12月起漲主力飆股名單?限量免費領",
-    "sources": [
-     "cnyes"
-    ],
-    "source_count": 1,
-    "ts": 1796377280,
-    "url": "cnyes:6680508",
-    "urls": [
-     "cnyes:6680508"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-04",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "sentiment",
-   "label": "新聞聲量 2 則（最高 1 來源確認）",
-   "value": {
-    "headline_count": 2,
-    "max_source_count": 1,
-    "distinct_sources": [
-     "cnyes"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-04",
-   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   }
  ],
  "trends": {
@@ -1180,6 +1113,10 @@
    {
     "t": "2026-12-04",
     "v": 5746
+   },
+   {
+    "t": "2026-12-05",
+    "v": 9440
    }
   ],
   "holder_pct": [
