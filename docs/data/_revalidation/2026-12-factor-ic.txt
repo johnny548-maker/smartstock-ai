@@ -1,0 +1,54 @@
+[A5 重查] FULL universe universe_15y_draft.csv x 15y (streaming, cache-first, PIT) ...
+[PIT] 652/653 dated
+universe=669  IC_MIN=0.05
+
+[scan] 50/669 used=47
+[scan] 100/669 used=95
+[scan] 150/669 used=144
+[scan] 200/669 used=193
+[scan] 250/669 used=241
+[scan] 300/669 used=291
+[scan] 350/669 used=337
+[scan] 400/669 used=387
+[scan] 450/669 used=436
+[scan] 500/669 used=486
+[scan] 550/669 used=535
+[scan] 600/669 used=585
+[scan] 650/669 used=634
+
+scored 637 names
+
+factor family   dates  topDecileFwd   uniFwd    edge   rankIC    gate
+------------------------------------------------------------------------
+trend            2339         7.32%    5.57%   1.75%   0.0064 demote?
+momentum         2339         6.96%    5.57%   1.39%   0.0069 demote?
+volume           2339         7.08%    5.57%   1.51%   0.0029 demote?
+vol_stable       2339         7.58%    5.57%   2.01%  -0.0093 demote?
+rs               2339         9.43%    5.57%   3.86%   0.0249 demote?
+high52           2339         6.16%    5.57%   0.59%  -0.0129 demote?
+rsi              2339         7.66%    5.57%   2.09%  -0.0088 demote?
+obv              2339         7.56%    5.57%   1.99%   0.0002 demote?
+
+IC_MIN floor = 0.05. Families below floor (A5 demotion CANDIDATES — REPORTED ONLY, need user sign-off; flipping a base weight changes every pick):
+  trend          rank-IC 0.0064 < 0.05
+  momentum       rank-IC 0.0069 < 0.05
+  volume         rank-IC 0.0029 < 0.05
+  vol_stable     rank-IC -0.0093 < 0.05
+  rs             rank-IC 0.0249 < 0.05
+  high52         rank-IC -0.0129 < 0.05
+  rsi            rank-IC -0.0088 < 0.05
+  obv            rank-IC 0.0002 < 0.05
+
+DRY-RUN demotion override (strategy.ic_gate_factor_pts) — NOT written to config:
+  FACTOR_PTS['trend']: 25 -> 0
+  FACTOR_PTS['momentum']: 25 -> 0
+  FACTOR_PTS['volume']: 20 -> 0
+  FACTOR_PTS['rs_strong']: 20 -> 0
+  FACTOR_PTS['rs_mild']: 15 -> 0
+  FACTOR_PTS['near_mid']: 10 -> 0
+  FACTOR_PTS['rsi_oversold']: 5 -> 0
+  ⚠ Applying these flips changes EVERY daily pick + breaks test_golden_overlays — needs explicit user sign-off, then a golden re-baseline.
+
+NOTE: full opportunity universe (small/mid-caps included; survivorship still a partial upper bound). NOT applied — strategy.ic_gate_factor_pts is the lever once a family is user-approved for demotion.
+
+[out] docs/data/_factor_ic_state.json

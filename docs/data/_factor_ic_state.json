@@ -1,71 +1,71 @@
 {
-  "asof": "2026-11-06",
+  "asof": "2026-12-06",
   "universe": "full",
   "n_universe": 669,
-  "n_used": 638,
+  "n_used": 637,
   "ic_min": 0.05,
   "families": {
     "trend": {
-      "n_dates": 2197,
-      "top_decile_fwd": 7.77,
-      "universe_fwd": 5.97,
-      "edge": 1.81,
-      "rank_ic": 0.0096
+      "n_dates": 2339,
+      "top_decile_fwd": 7.32,
+      "universe_fwd": 5.57,
+      "edge": 1.75,
+      "rank_ic": 0.0064
     },
     "momentum": {
-      "n_dates": 2197,
-      "top_decile_fwd": 7.58,
-      "universe_fwd": 5.97,
-      "edge": 1.61,
+      "n_dates": 2339,
+      "top_decile_fwd": 6.96,
+      "universe_fwd": 5.57,
+      "edge": 1.39,
       "rank_ic": 0.0069
     },
     "volume": {
-      "n_dates": 2197,
-      "top_decile_fwd": 7.64,
-      "universe_fwd": 5.97,
-      "edge": 1.67,
-      "rank_ic": 0.0044
+      "n_dates": 2339,
+      "top_decile_fwd": 7.08,
+      "universe_fwd": 5.57,
+      "edge": 1.51,
+      "rank_ic": 0.0029
     },
     "vol_stable": {
-      "n_dates": 2197,
-      "top_decile_fwd": 8.13,
-      "universe_fwd": 5.97,
-      "edge": 2.16,
-      "rank_ic": -0.0091
+      "n_dates": 2339,
+      "top_decile_fwd": 7.58,
+      "universe_fwd": 5.57,
+      "edge": 2.01,
+      "rank_ic": -0.0093
     },
     "rs": {
-      "n_dates": 2197,
-      "top_decile_fwd": 9.92,
-      "universe_fwd": 5.97,
-      "edge": 3.95,
-      "rank_ic": 0.0266
+      "n_dates": 2339,
+      "top_decile_fwd": 9.43,
+      "universe_fwd": 5.57,
+      "edge": 3.86,
+      "rank_ic": 0.0249
     },
     "high52": {
-      "n_dates": 2197,
-      "top_decile_fwd": 6.44,
-      "universe_fwd": 5.97,
-      "edge": 0.47,
-      "rank_ic": -0.0136
+      "n_dates": 2339,
+      "top_decile_fwd": 6.16,
+      "universe_fwd": 5.57,
+      "edge": 0.59,
+      "rank_ic": -0.0129
     },
     "rsi": {
-      "n_dates": 2197,
-      "top_decile_fwd": 8.29,
-      "universe_fwd": 5.97,
-      "edge": 2.33,
-      "rank_ic": -0.0143
+      "n_dates": 2339,
+      "top_decile_fwd": 7.66,
+      "universe_fwd": 5.57,
+      "edge": 2.09,
+      "rank_ic": -0.0088
     },
     "obv": {
-      "n_dates": 2197,
-      "top_decile_fwd": 8.15,
-      "universe_fwd": 5.97,
-      "edge": 2.19,
-      "rank_ic": -0.0008
+      "n_dates": 2339,
+      "top_decile_fwd": 7.56,
+      "universe_fwd": 5.57,
+      "edge": 1.99,
+      "rank_ic": 0.0002
     }
   },
   "demote_candidates": [
     {
       "family": "trend",
-      "rank_ic": 0.0096
+      "rank_ic": 0.0064
     },
     {
       "family": "momentum",
@@ -73,27 +73,27 @@
     },
     {
       "family": "volume",
-      "rank_ic": 0.0044
+      "rank_ic": 0.0029
     },
     {
       "family": "vol_stable",
-      "rank_ic": -0.0091
+      "rank_ic": -0.0093
     },
     {
       "family": "rs",
-      "rank_ic": 0.0266
+      "rank_ic": 0.0249
     },
     {
       "family": "high52",
-      "rank_ic": -0.0136
+      "rank_ic": -0.0129
     },
     {
       "family": "rsi",
-      "rank_ic": -0.0143
+      "rank_ic": -0.0088
     },
     {
       "family": "obv",
-      "rank_ic": -0.0008
+      "rank_ic": 0.0002
     }
   ],
   "dry_run_override": {
