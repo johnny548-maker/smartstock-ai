@@ -1,0 +1,29 @@
+OPTIMIZE — sleeve=tw  objective=calmar  grid=96 configs
+gate: DSR=0.997 (PASS, >0.95 req) | PBO=0.001 (PASS, <0.5 req)
+
+rank  cfg(vol/σ/topN/rebal/lookback/trend)      CAGR   Sharpe   MaxDD  Calmar  OOS-Calmar
+ 1   vt/0.15/10/m/126/t-                     26.28%   1.43   -25.6%   1.03     0.86
+ 2   vt/0.2/10/m/126/t-                      32.11%   1.40   -32.1%   1.00     0.78
+ 3   vt/0.2/20/m/126/t-                      32.71%   1.42   -35.4%   0.92     0.88
+ 4   vt/0.15/20/m/126/t-                     25.32%   1.44   -27.6%   0.92     0.98
+ 5   off/-/10/q/126/t-                       45.18%   1.38   -49.4%   0.92     1.16
+ 6   vt/0.12/10/m/126/t-                     23.22%   1.40   -25.5%   0.91     0.85
+ 7   vt/0.12/20/m/126/t-                     21.79%   1.44   -24.1%   0.91     0.98
+ 8   vt/0.15/10/m/252/t-                     24.55%   1.35   -27.4%   0.90     1.16
+ 9   off/-/30/m/126/t-                       32.82%   1.35   -37.1%   0.89     1.29
+10   vt/0.2/30/m/126/t-                      31.71%   1.38   -35.9%   0.88     0.74
+11   vt/0.2/30/m/252/t-                      30.46%   1.35   -34.8%   0.88     1.04
+12   vt/0.12/30/m/126/t-                     21.29%   1.45   -24.3%   0.87     1.20
+
+WINNER: {"vol_target": true, "sigma_target": 0.15, "top_n": 10, "rebalance": "monthly", "lookback": 126, "trend_ma": null} → CAGR 26.28% / Sharpe 1.43 / MaxDD -25.6% / Calmar 1.03 / OOS-Calmar 0.86
+CAUTION: a winner that FAILS the DSR/PBO gate is likely an in-sample mirage — do NOT promote it to live weights without an OOS-stable, gate-passing result.
+
+WALK-FORWARD (winner across 5 disjoint regime blocks; never re-tuned per block):
+block  window                 champ_rank  champ_Calmar  block_winner
+ 0     2011-12-07..2014-11-25   #2/96       2.75         vt/0.2/10/monthly/126/t-
+ 1     2014-11-25..2017-11-22   #80/96      1.62         off/-/20/quarterly/252/t-
+ 2     2017-11-22..2020-11-24   #25/96      0.77         off/-/10/quarterly/252/t-
+ 3     2020-11-24..2023-11-28   #59/96      0.64         vt/0.2/20/monthly/252/t200
+ 4     2023-11-28..2026-12-04   #81/96      0.70         vt/0.12/10/quarterly/252/t-
+verdict: REGIME-FRAGILE — winner does not hold every block (min block Calmar 0.638113770269137, worst block rank 81) | LOCKBOX[2023-11-28..2026-12-04] champ Calmar 0.70
+CAVEAT (audit 2026-06-21): this is NOT a true terminal holdout. The champion was selected — and DSR/PBO computed — on the FULL history, which INCLUDES the 'LOCKBOX' block; the walk-forward only re-MEASURES the already-chosen winner per block, it never re-SELECTS out-of-sample, so it cannot detect selection-stage overfit. A real 80/20 would select on data up to lockbox_start and score the frozen config once on the held-out tail (with a >=lookback embargo). Treat the block ranks as a regime-robustness check, not an out-of-sample proof.
