@@ -1,25 +1,9 @@
 {
  "stock": "GOOGL",
  "name": "Alphabet",
- "price": 291.71,
- "change_pct": 0.03,
+ "price": null,
+ "change_pct": null,
  "ohlc": [
-  {
-   "time": "2026-09-10",
-   "o": 328.23,
-   "h": 333.23,
-   "l": 327.74,
-   "c": 332.6,
-   "v": 23557600
-  },
-  {
-   "time": "2026-09-11",
-   "o": 335.03,
-   "h": 342.98,
-   "l": 335.03,
-   "c": 338.5,
-   "v": 24708300
-  },
   {
    "time": "2026-09-14",
    "o": 343.12,
@@ -482,24 +466,32 @@
    "h": 292.15,
    "l": 288.77,
    "c": 291.71,
-   "v": 27683700
+   "v": 27739300
+  },
+  {
+   "time": "2026-12-04",
+   "o": 289.53,
+   "h": 294.42,
+   "l": 283.34,
+   "c": 285.39,
+   "v": 28694100
+  },
+  {
+   "time": "2026-12-07",
+   "o": null,
+   "h": null,
+   "l": null,
+   "c": null,
+   "v": 24460166
   }
  ],
  "sr": {
-  "price": 291.71,
-  "resistance": [
-   295.43,
-   296.49
-  ],
-  "support": [
-   277.07,
-   276.92
-  ],
+  "price": null,
+  "resistance": [],
+  "support": [],
   "strong_support": 262.73
  },
  "spark": [
-  332.6,
-  338.5,
   349.39,
   344.98,
   342.87,
@@ -557,16 +549,18 @@
   295.16,
   299.98,
   291.63,
-  291.71
+  291.71,
+  285.39,
+  null
  ],
- "spark_start": "2026-09-10",
- "spark_end": "2026-12-03",
+ "spark_start": "2026-09-14",
+ "spark_end": "2026-12-07",
  "fundamental": {
-  "pe_trailing": 15.126037,
-  "pe_forward": 18.928175,
-  "eps_trailing": 19.28,
-  "eps_forward": 15.40719,
-  "stale": true,
+  "pe_trailing": 15.02611,
+  "pe_forward": 18.81041,
+  "eps_trailing": 19.15,
+  "eps_forward": 15.29738,
+  "stale": false,
   "source": "yfinance"
  },
  "levels": null,
@@ -575,131 +569,131 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
+   "label": "The Most Powerful AI Models Are Now Free for Gen Z Jobseekers on dearCC",
    "value": {
-    "headline": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
+    "headline": "The Most Powerful AI Models Are Now Free for Gen Z Jobseekers on dearCC",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796378904,
-    "url": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html?.tsrc=rss",
+    "ts": 1796694060,
+    "url": "https://finance.yahoo.com/technology/ai/articles/most-powerful-ai-models-now-014100527.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html?.tsrc=rss"
+     "https://finance.yahoo.com/technology/ai/articles/most-powerful-ai-models-now-014100527.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-08",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "1 Stat That Makes Apple Hard to Ignore This December",
+   "label": "Amazon favored to build UK’s biggest data center in Teesside- ITV",
    "value": {
-    "headline": "1 Stat That Makes Apple Hard to Ignore This December",
+    "headline": "Amazon favored to build UK’s biggest data center in Teesside- ITV",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796378702,
-    "url": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/?.tsrc=rss",
+    "ts": 1796688129,
+    "url": "https://finance.yahoo.com/technology/articles/amazon-favored-build-uk-biggest-000209506.html?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/?.tsrc=rss"
+     "https://finance.yahoo.com/technology/articles/amazon-favored-build-uk-biggest-000209506.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-08",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Market Chatter: Alphabet's Saudi Data Centers Secure Political Violence Insurance Ahead of Refinancing",
+   "label": "Tesla’s $29,990 Cybercab “Only Moves With a $299-a-Month Subscription,” per Electrek. Problem for Consumers, Recurring R",
    "value": {
-    "headline": "Market Chatter: Alphabet's Saudi Data Centers Secure Political Violence Insurance Ahead of Refinancing",
+    "headline": "Tesla’s $29,990 Cybercab “Only Moves With a $299-a-Month Subscription,” per Electrek. Problem for Consumers, Recurring Revenue for Tesla",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796378120,
-    "url": "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-saudi-095520518.html?.tsrc=rss",
+    "ts": 1796686791,
+    "url": "https://www.tikr.com/blog/teslas-29990-cybercab-only-moves-with-a-299-a-month-subscription-per-electrek-problem-for-consumers-recurring-revenue-for-tesla?ref=yahoofinance&tlnk=yf-261207-5f8856vq&.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-saudi-095520518.html?.tsrc=rss"
+     "https://www.tikr.com/blog/teslas-29990-cybercab-only-moves-with-a-299-a-month-subscription-per-electrek-problem-for-consumers-recurring-revenue-for-tesla?ref=yahoofinance&tlnk=yf-261207-5f8856vq&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-08",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
+   "label": "Waymo’s Sensor Stack Is “an Albatross,” Says Top VC Steve Jurvetson. That’s a Warning for Alphabet",
    "value": {
-    "headline": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
+    "headline": "Waymo’s Sensor Stack Is “an Albatross,” Says Top VC Steve Jurvetson. That’s a Warning for Alphabet",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796370602,
-    "url": "https://www.fool.com/investing/2026/12/04/elon-musk-just-delivered-some-very-good-news-for-spacex-stock-but-there-s-a-catch/?.tsrc=rss",
+    "ts": 1796683387,
+    "url": "https://www.tikr.com/blog/waymos-sensor-stack-is-an-albatross-says-top-vc-steve-jurvetson-thats-a-warning-for-alphabet?ref=yahoofinance&tlnk=yf-261207-rcgcm9pp&.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/12/04/elon-musk-just-delivered-some-very-good-news-for-spacex-stock-but-there-s-a-catch/?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-04",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds",
-   "value": {
-    "headline": "WULF Stock Slumps 4% Overnight: Anthropic Partner TeraWulf Reportedly Looks To Raise $5B In Bonds",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1796364588,
-    "url": "https://stocktwits.com/news-articles/markets/equity/wulf-stock-slumps-4-overnight-anthropic-partner-tera-wulf-reportedly-looks-to-raise-5-b-in-bonds/cN54V0CR9rg?.tsrc=rss",
-    "urls": [
-     "https://stocktwits.com/news-articles/markets/equity/wulf-stock-slumps-4-overnight-anthropic-partner-tera-wulf-reportedly-looks-to-raise-5-b-in-bonds/cN54V0CR9rg?.tsrc=rss"
+     "https://www.tikr.com/blog/waymos-sensor-stack-is-an-albatross-says-top-vc-steve-jurvetson-thats-a-warning-for-alphabet?ref=yahoofinance&tlnk=yf-261207-rcgcm9pp&.tsrc=rss"
     ]
    },
    "severity": "warn",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-08",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Wall Street is sorting the AI trade by who can pay for it",
+   "value": {
+    "headline": "Wall Street is sorting the AI trade by who can pay for it",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796682130,
+    "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-08",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 15 則（最高 1 來源確認）",
+   "label": "新聞聲量 20 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 15,
+    "headline_count": 20,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-08",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 432 分 / 194 留言",
+   "label": "HN 討論熱度 20 篇 / 158 分 / 91 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 432,
-    "comments": 194,
+    "points": 158,
+    "comments": 91,
     "n": 20,
     "window_hours": 72
    },
-   "severity": "warn",
-   "as_of": "2026-12-04",
+   "severity": "info",
+   "as_of": "2026-12-08",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -714,7 +708,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-08",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

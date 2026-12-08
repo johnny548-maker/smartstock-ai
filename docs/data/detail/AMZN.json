@@ -1,17 +1,9 @@
 {
  "stock": "AMZN",
  "name": "亞馬遜",
- "price": 254.52,
- "change_pct": -1.65,
+ "price": null,
+ "change_pct": null,
  "ohlc": [
-  {
-   "time": "2026-09-11",
-   "o": 254.09,
-   "h": 257.59,
-   "l": 253.14,
-   "c": 256.78,
-   "v": 26724100
-  },
   {
    "time": "2026-09-14",
    "o": 253.15,
@@ -478,27 +470,28 @@
   },
   {
    "time": "2026-12-04",
-   "o": 255.74,
-   "h": 259.42,
+   "o": 255.93,
+   "h": 259.43,
    "l": 252.33,
    "c": 254.52,
-   "v": 37485399
+   "v": 37632700
+  },
+  {
+   "time": "2026-12-07",
+   "o": null,
+   "h": null,
+   "l": null,
+   "c": null,
+   "v": 28862864
   }
  ],
  "sr": {
-  "price": 254.52,
-  "resistance": [
-   255.36,
-   256.18
-  ],
-  "support": [
-   251.93,
-   248.6
-  ],
+  "price": null,
+  "resistance": [],
+  "support": [],
   "strong_support": 196.0
  },
  "spark": [
-  256.78,
   253.54,
   248.42,
   245.96,
@@ -557,13 +550,14 @@
   262.48,
   262.47,
   258.78,
-  254.52
+  254.52,
+  null
  ],
- "spark_start": "2026-09-11",
- "spark_end": "2026-12-04",
+ "spark_start": "2026-09-14",
+ "spark_end": "2026-12-07",
  "fundamental": {
-  "pe_trailing": 20.575586,
-  "pe_forward": 23.294724,
+  "pe_trailing": 20.635408,
+  "pe_forward": 23.36245,
   "eps_trailing": 12.37,
   "eps_forward": 10.92608,
   "stale": false,
@@ -575,116 +569,116 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Standard Chartered revises Bitcoin price targets on AI threats",
+   "label": "Amazon favored to build UK’s biggest data center in Teesside- ITV",
    "value": {
-    "headline": "Standard Chartered revises Bitcoin price targets on AI threats",
+    "headline": "Amazon favored to build UK’s biggest data center in Teesside- ITV",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796429211,
-    "url": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats?.tsrc=rss",
+    "ts": 1796688129,
+    "url": "https://finance.yahoo.com/technology/articles/amazon-favored-build-uk-biggest-000209506.html?.tsrc=rss",
     "urls": [
-     "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats?.tsrc=rss"
+     "https://finance.yahoo.com/technology/articles/amazon-favored-build-uk-biggest-000209506.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-08",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "We Found a Use for AI: SEC Filings",
+   "label": "Marubeni Acquires Majority Interest in Kitsch as Founders Continue to Lead One of the Fastest-Growing Brands in Haircare",
    "value": {
-    "headline": "We Found a Use for AI: SEC Filings",
+    "headline": "Marubeni Acquires Majority Interest in Kitsch as Founders Continue to Lead One of the Fastest-Growing Brands in Haircare",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796424600,
-    "url": "https://finance.yahoo.com/m/765dedca-3249-3335-81c4-66dc2101f9b6/we-found-a-use-for-ai%3A-sec.html?.tsrc=rss",
+    "ts": 1796685120,
+    "url": "https://finance.yahoo.com/small-business/articles/marubeni-acquires-majority-interest-kitsch-231200357.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/m/765dedca-3249-3335-81c4-66dc2101f9b6/we-found-a-use-for-ai%3A-sec.html?.tsrc=rss"
+     "https://finance.yahoo.com/small-business/articles/marubeni-acquires-majority-interest-kitsch-231200357.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-08",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
+   "label": "Wall Street is sorting the AI trade by who can pay for it",
    "value": {
-    "headline": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
+    "headline": "Wall Street is sorting the AI trade by who can pay for it",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796423700,
-    "url": "https://finance.yahoo.com/technology/ai/articles/post-ai-encryption-federal-warning-223500857.html?.tsrc=rss",
+    "ts": 1796682130,
+    "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/post-ai-encryption-federal-warning-223500857.html?.tsrc=rss"
-    ]
-   },
-   "severity": "warn",
-   "as_of": "2026-12-05",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "OpenAI's miss exposes the AI trade's concentration problem",
-   "value": {
-    "headline": "OpenAI's miss exposes the AI trade's concentration problem",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1796422308,
-    "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html?.tsrc=rss"
-    ]
-   },
-   "severity": "warn",
-   "as_of": "2026-12-05",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "If AI Slows, Trump’s Top Economist Says US Growth “Would Be Slightly Negative.” Nvidia Carries That Weight",
-   "value": {
-    "headline": "If AI Slows, Trump’s Top Economist Says US Growth “Would Be Slightly Negative.” Nvidia Carries That Weight",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1796421230,
-    "url": "https://www.tikr.com/blog/if-ai-slows-trumps-top-economist-says-us-growth-would-be-slightly-negative-nvidia-carries-that-weight?ref=yahoofinance&tlnk=yf-261204-j92mhr5h&.tsrc=rss",
-    "urls": [
-     "https://www.tikr.com/blog/if-ai-slows-trumps-top-economist-says-us-growth-would-be-slightly-negative-nvidia-carries-that-weight?ref=yahoofinance&tlnk=yf-261204-j92mhr5h&.tsrc=rss"
+     "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-08",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Ora CEO: Travel websites must be 'completely changed' for AI agents",
+   "value": {
+    "headline": "Ora CEO: Travel websites must be 'completely changed' for AI agents",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796681459,
+    "url": "https://finance.yahoo.com/video/ora-ceo-travel-websites-must-be-completely-changed-for-ai-agents-221059938.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/video/ora-ceo-travel-websites-must-be-completely-changed-for-ai-agents-221059938.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-08",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Amazon's Profit Got An Anthropic Boost. Its Stock Didn't.",
+   "value": {
+    "headline": "Amazon's Profit Got An Anthropic Boost. Its Stock Didn't.",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796679984,
+    "url": "https://www.trefis.com/stock/amzn/articles/631897/amazon-s-profit-got-an-anthropic-boost-its-stock-didn-t/2026-12-07?.tsrc=rss",
+    "urls": [
+     "https://www.trefis.com/stock/amzn/articles/631897/amazon-s-profit-got-an-anthropic-boost-its-stock-didn-t/2026-12-07?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-08",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 19,
+    "headline_count": 18,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-08",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
@@ -699,7 +693,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-08",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

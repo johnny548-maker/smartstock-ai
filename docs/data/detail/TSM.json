@@ -1,25 +1,9 @@
 {
  "stock": "TSM",
- "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
- "price": 376.05,
- "change_pct": 1.47,
+ "name": "台積電 ADR",
+ "price": null,
+ "change_pct": null,
  "ohlc": [
-  {
-   "time": "2026-09-10",
-   "o": 425.3,
-   "h": 431.37,
-   "l": 422.92,
-   "c": 426.88,
-   "v": 8368100
-  },
-  {
-   "time": "2026-09-11",
-   "o": 430.4,
-   "h": 434.21,
-   "l": 427.75,
-   "c": 432.08,
-   "v": 10629200
-  },
   {
    "time": "2026-09-14",
    "o": 414.9,
@@ -482,24 +466,32 @@
    "h": 381.87,
    "l": 372.13,
    "c": 376.05,
-   "v": 9638900
+   "v": 9660200
+  },
+  {
+   "time": "2026-12-04",
+   "o": 360.42,
+   "h": 363.93,
+   "l": 356.34,
+   "c": 358.41,
+   "v": 13904500
+  },
+  {
+   "time": "2026-12-07",
+   "o": null,
+   "h": null,
+   "l": null,
+   "c": null,
+   "v": 20327377
   }
  ],
  "sr": {
-  "price": 376.05,
-  "resistance": [
-   386.9,
-   416.8
-  ],
-  "support": [
-   351.19,
-   318.48
-  ],
-  "strong_support": 318.48
+  "price": null,
+  "resistance": [],
+  "support": [],
+  "strong_support": 272.93
  },
  "spark": [
-  426.88,
-  432.08,
   416.89,
   412.64,
   417.72,
@@ -557,11 +549,185 @@
   365.37,
   378.32,
   370.61,
-  376.05
+  376.05,
+  358.41,
+  null
  ],
- "spark_start": "2026-09-10",
- "spark_end": "2026-12-03",
- "fundamental": null,
- "levels": null,
- "generated_for": "detail"
+ "spark_start": "2026-09-14",
+ "spark_end": "2026-12-07",
+ "fundamental": {
+  "pe_trailing": 22.086843,
+  "pe_forward": 14.554591,
+  "eps_trailing": 15.43,
+  "eps_forward": 23.41529,
+  "stale": false,
+  "source": "yfinance"
+ },
+ "levels": {
+  "entry": null,
+  "stop": null,
+  "target": null,
+  "atr_bracket": null,
+  "measured_move": null,
+  "target_band": [],
+  "stop_pct": null,
+  "target_pct": null,
+  "rr": 2.5,
+  "atr_pct": null,
+  "swing_stop": null,
+  "chandelier": null,
+  "fib_targets": [
+   408.13,
+   431.8,
+   457.94
+  ]
+ },
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "9 Big Funds Bought SLB Last Quarter, While 7 Sold. Who’s Right?",
+   "value": {
+    "headline": "9 Big Funds Bought SLB Last Quarter, While 7 Sold. Who’s Right?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796691019,
+    "url": "https://www.tikr.com/blog/9-big-funds-bought-slb-last-quarter-while-7-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-xm46wmgg&.tsrc=rss",
+    "urls": [
+     "https://www.tikr.com/blog/9-big-funds-bought-slb-last-quarter-while-7-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-xm46wmgg&.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-08",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside",
+   "value": {
+    "headline": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796683531,
+    "url": "https://www.tikr.com/blog/citi-just-cut-its-nvidia-target-to-190-from-240-it-still-sees-45-upside?ref=yahoofinance&tlnk=yf-261207-w867vgr4&.tsrc=rss",
+    "urls": [
+     "https://www.tikr.com/blog/citi-just-cut-its-nvidia-target-to-190-from-240-it-still-sees-45-upside?ref=yahoofinance&tlnk=yf-261207-w867vgr4&.tsrc=rss"
+    ]
+   },
+   "severity": "warn",
+   "as_of": "2026-12-08",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
+   "value": {
+    "headline": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796682002,
+    "url": "https://www.fool.com/investing/2026/12/07/not-nvidia-not-broadcom-this-is-the-artificial-intelligence-ai-chip-stock-wall-street-is-underestimating-for-2027/?.tsrc=rss",
+    "urls": [
+     "https://www.fool.com/investing/2026/12/07/not-nvidia-not-broadcom-this-is-the-artificial-intelligence-ai-chip-stock-wall-street-is-underestimating-for-2027/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-08",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Semiconductor Stocks in Focus: Keep an Eye on How Far This ETF Could Drop",
+   "value": {
+    "headline": "Semiconductor Stocks in Focus: Keep an Eye on How Far This ETF Could Drop",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796677800,
+    "url": "https://finance.yahoo.com/m/7fc976cc-c8a6-3716-a532-ecac1b03bd8a/semiconductor-stocks-in.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/m/7fc976cc-c8a6-3716-a532-ecac1b03bd8a/semiconductor-stocks-in.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-08",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "TSMC announces $265B investment plan, breaks ground on fifth Arizona fab",
+   "value": {
+    "headline": "TSMC announces $265B investment plan, breaks ground on fifth Arizona fab",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796677727,
+    "url": "https://www.constructiondive.com/news/tsmc-265b-investment-fifth-arizona-fab-plant/876609/?.tsrc=rss",
+    "urls": [
+     "https://www.constructiondive.com/news/tsmc-265b-investment-fifth-arizona-fab-plant/876609/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-08",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 17 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 17,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-08",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "hackernews",
+   "kind": "sentiment",
+   "label": "HN 討論熱度 20 篇 / 98 分 / 23 留言",
+   "value": {
+    "metric": "hn_buzz",
+    "points": 98,
+    "comments": 23,
+    "n": 20,
+    "window_hours": 72
+   },
+   "severity": "info",
+   "as_of": "2026-12-08",
+   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 4 個交割日）",
+   "value": {
+    "total_shares": 20332,
+    "days": 4,
+    "max_shares": 11245,
+    "persistent": true,
+    "elevated": false
+   },
+   "severity": "warn",
+   "as_of": "2026-12-08",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }
