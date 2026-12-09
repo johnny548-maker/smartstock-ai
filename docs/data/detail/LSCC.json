@@ -1,25 +1,9 @@
 {
  "stock": "LSCC",
  "name": "Lattice Semiconductor",
- "price": 144.03,
- "change_pct": 0.04,
+ "price": 138.87,
+ "change_pct": -0.76,
  "ohlc": [
-  {
-   "time": "2026-09-11",
-   "o": 116.95,
-   "h": 120.28,
-   "l": 115.45,
-   "c": 119.76,
-   "v": 1499500
-  },
-  {
-   "time": "2026-09-14",
-   "o": 111.83,
-   "h": 113.51,
-   "l": 106.04,
-   "c": 106.5,
-   "v": 2252100
-  },
   {
    "time": "2026-09-15",
    "o": 108.05,
@@ -483,23 +467,37 @@
    "l": 135.21,
    "c": 144.03,
    "v": 7832500
+  },
+  {
+   "time": "2026-12-07",
+   "o": 144.65,
+   "h": 147.34,
+   "l": 135.1,
+   "c": 139.93,
+   "v": 6376700
+  },
+  {
+   "time": "2026-12-08",
+   "o": 142.97,
+   "h": 143.5,
+   "l": 136.62,
+   "c": 138.87,
+   "v": 3957300
   }
  ],
  "sr": {
-  "price": 144.03,
+  "price": 138.87,
   "resistance": [
-   152.07,
-   155.0
+   139.37,
+   139.98
   ],
   "support": [
-   140.21,
-   129.68
+   129.68,
+   126.79
   ],
   "strong_support": 34.69
  },
  "spark": [
-  119.76,
-  106.5,
   106.49,
   106.32,
   108.53,
@@ -557,34 +555,16 @@
   121.81,
   121.92,
   143.97,
-  144.03
+  144.03,
+  139.93,
+  138.87
  ],
- "spark_start": "2026-09-11",
- "spark_end": "2026-12-04",
+ "spark_start": "2026-09-15",
+ "spark_end": "2026-12-08",
  "fundamental": null,
  "levels": null,
  "generated_for": "detail",
  "overlays": [
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "力旺、信驊布局後量子密碼學(PQC)搶攻伺服器晶片商機",
-   "value": {
-    "headline": "力旺、信驊布局後量子密碼學(PQC)搶攻伺服器晶片商機",
-    "sources": [
-     "cnyes"
-    ],
-    "source_count": 1,
-    "ts": 1796691737,
-    "url": "cnyes:6683912",
-    "urls": [
-     "cnyes:6683912"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-08",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
   {
    "source": "news",
    "kind": "catalyst",
@@ -602,7 +582,7 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -622,7 +602,7 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -642,7 +622,7 @@
     ]
    },
    "severity": "warn",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -662,23 +642,42 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
+   "value": {
+    "headline": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796315340,
+    "url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?.tsrc=rss",
+    "urls": [
+     "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?.tsrc=rss"
+    ]
+   },
+   "severity": "warn",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 20 則（最高 1 來源確認）",
+   "label": "新聞聲量 19 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 20,
+    "headline_count": 19,
     "max_source_count": 1,
     "distinct_sources": [
-     "cnyes",
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
@@ -693,7 +692,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

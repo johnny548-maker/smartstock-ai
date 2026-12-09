@@ -1,25 +1,9 @@
 {
  "stock": "EXTR",
  "name": "Extreme Networks",
- "price": 28.7,
- "change_pct": 1.59,
+ "price": 30.59,
+ "change_pct": 9.45,
  "ohlc": [
-  {
-   "time": "2026-09-11",
-   "o": 21.51,
-   "h": 22.49,
-   "l": 21.51,
-   "c": 22.2,
-   "v": 1127500
-  },
-  {
-   "time": "2026-09-14",
-   "o": 21.27,
-   "h": 22.13,
-   "l": 21.07,
-   "c": 21.63,
-   "v": 1650800
-  },
   {
    "time": "2026-09-15",
    "o": 21.76,
@@ -483,23 +467,37 @@
    "l": 27.5,
    "c": 28.7,
    "v": 1394400
+  },
+  {
+   "time": "2026-12-07",
+   "o": 28.04,
+   "h": 29.46,
+   "l": 27.88,
+   "c": 27.95,
+   "v": 1065300
+  },
+  {
+   "time": "2026-12-08",
+   "o": 28.26,
+   "h": 31.24,
+   "l": 27.86,
+   "c": 30.59,
+   "v": 3824900
   }
  ],
  "sr": {
-  "price": 28.7,
+  "price": 30.59,
   "resistance": [
    31.03,
    32.29
   ],
   "support": [
-   28.41,
-   27.59
+   29.7,
+   29.36
   ],
   "strong_support": 10.1
  },
  "spark": [
-  22.2,
-  21.63,
   22.05,
   21.89,
   22.31,
@@ -557,11 +555,130 @@
   27.6,
   27.61,
   28.25,
-  28.7
+  28.7,
+  27.95,
+  30.59
  ],
- "spark_start": "2026-09-11",
- "spark_end": "2026-12-04",
+ "spark_start": "2026-09-15",
+ "spark_end": "2026-12-08",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Earnings Outlook Upgrade Might Change The Case For Investing In Extreme Networks (EXTR)",
+   "value": {
+    "headline": "Earnings Outlook Upgrade Might Change The Case For Investing In Extreme Networks (EXTR)",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796307121,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-outlook-upgrade-might-change-141201108.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/earnings-outlook-upgrade-might-change-141201108.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-09",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Are Computer and Technology Stocks Lagging Extreme Networks (EXTR) This Year?",
+   "value": {
+    "headline": "Are Computer and Technology Stocks Lagging Extreme Networks (EXTR) This Year?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796218804,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/computer-technology-stocks-lagging-extreme-134004853.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/computer-technology-stocks-lagging-extreme-134004853.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-09",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Wall Street Analysts See a 38.51% Upside in Extreme Networks (EXTR): Can the Stock Really Move This High?",
+   "value": {
+    "headline": "Wall Street Analysts See a 38.51% Upside in Extreme Networks (EXTR): Can the Stock Really Move This High?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795787702,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-38-135502014.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-38-135502014.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-09",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Why Is Extreme Networks (EXTR) Getting Fresh Attention?",
+   "value": {
+    "headline": "Why Is Extreme Networks (EXTR) Getting Fresh Attention?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795691578,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-extreme-networks-extr-getting-111258642.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/why-extreme-networks-extr-getting-111258642.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-09",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Extreme Networks (EXTR) Stock Looks Cheap Based On Cash Flow",
+   "value": {
+    "headline": "Extreme Networks (EXTR) Stock Looks Cheap Based On Cash Flow",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795687936,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/extreme-networks-extr-stock-looks-101216142.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/extreme-networks-extr-stock-looks-101216142.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-09",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 20 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 20,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-09",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  }
+ ]
 }

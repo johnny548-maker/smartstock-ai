@@ -1,17 +1,9 @@
 {
  "stock": "MSFT",
  "name": "微軟",
- "price": null,
- "change_pct": null,
+ "price": 476.88,
+ "change_pct": 3.99,
  "ohlc": [
-  {
-   "time": "2026-09-14",
-   "o": 496.1,
-   "h": 508.97,
-   "l": 494.38,
-   "c": 504.44,
-   "v": 23091900
-  },
   {
    "time": "2026-09-15",
    "o": 499.1,
@@ -474,25 +466,38 @@
    "h": 459.16,
    "l": 446.13,
    "c": 450.0,
-   "v": 28161900
+   "v": 28213200
   },
   {
    "time": "2026-12-07",
-   "o": null,
-   "h": null,
-   "l": null,
-   "c": null,
-   "v": 21706517
+   "o": 457.3,
+   "h": 460.17,
+   "l": 450.52,
+   "c": 458.57,
+   "v": 22044700
+  },
+  {
+   "time": "2026-12-08",
+   "o": 461.89,
+   "h": 477.83,
+   "l": 460.69,
+   "c": 476.88,
+   "v": 27281700
   }
  ],
  "sr": {
-  "price": null,
-  "resistance": [],
-  "support": [],
+  "price": 476.88,
+  "resistance": [
+   479.76,
+   485.58
+  ],
+  "support": [
+   475.34,
+   467.01
+  ],
   "strong_support": 347.87
  },
  "spark": [
-  504.44,
   496.16,
   489.35,
   496.79,
@@ -551,13 +556,14 @@
   476.54,
   467.11,
   450.0,
-  null
+  458.57,
+  476.88
  ],
- "spark_start": "2026-09-14",
- "spark_end": "2026-12-07",
+ "spark_start": "2026-09-15",
+ "spark_end": "2026-12-08",
  "fundamental": {
-  "pe_trailing": 23.933716,
-  "pe_forward": 18.927423,
+  "pe_trailing": 24.889353,
+  "pe_forward": 19.683167,
   "eps_trailing": 19.16,
   "eps_forward": 24.22781,
   "stale": false,
@@ -569,116 +575,116 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "How OpenAI Growth Concerns Will Impact Microsoft (MSFT) Investors",
+   "label": "Morningstar (MORN) Could Be 4% Undervalued Following Its AI Push",
    "value": {
-    "headline": "How OpenAI Growth Concerns Will Impact Microsoft (MSFT) Investors",
+    "headline": "Morningstar (MORN) Could Be 4% Undervalued Following Its AI Push",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796692307,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/openai-growth-concerns-impact-microsoft-011147040.html?.tsrc=rss",
+    "ts": 1796786078,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/morningstar-morn-could-4-undervalued-031438604.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/openai-growth-concerns-impact-microsoft-011147040.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/morningstar-morn-could-4-undervalued-031438604.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus",
+   "label": "Microsoft Security Chief Warns AI Attacks Demand AI Defenses",
    "value": {
-    "headline": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus",
+    "headline": "Microsoft Security Chief Warns AI Attacks Demand AI Defenses",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796689034,
-    "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-pulled-down-by-weakness-in-nvidia-tesla-nvda-tsla-spcx-msft-in-focus/cN503npR9uc?.tsrc=rss",
+    "ts": 1796782330,
+    "url": "https://www.marketbeat.com/instant-alerts/event-microsoft-security-chief-warns-ai-attacks-demand-ai-defenses-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
     "urls": [
-     "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-pulled-down-by-weakness-in-nvidia-tesla-nvda-tsla-spcx-msft-in-focus/cN503npR9uc?.tsrc=rss"
+     "https://www.marketbeat.com/instant-alerts/event-microsoft-security-chief-warns-ai-attacks-demand-ai-defenses-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
+   "label": "Top 3 AI Stocks With Revenue Growth Up To 21%",
    "value": {
-    "headline": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
+    "headline": "Top 3 AI Stocks With Revenue Growth Up To 21%",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796686525,
-    "url": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss",
+    "ts": 1796780498,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-ai-stocks-revenue-014138525.html?.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/top-3-ai-stocks-revenue-014138525.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Accenture vs. Microsoft: Which Stock Is a Better Buy for 2027?",
+   "label": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need t",
    "value": {
-    "headline": "Accenture vs. Microsoft: Which Stock Is a Better Buy for 2027?",
+    "headline": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796683292,
-    "url": "https://www.fool.com/coverage/better-buy/2026/12/07/accenture-vs-microsoft-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+    "ts": 1796779502,
+    "url": "https://www.fool.com/investing/2026/12/08/apple-is-still-hovering-within-3-of-an-all-time-high-despite-the-nasdaq-correction-heres-how-many-shares-youd-need-to-earn-1000-a-year-in-dividends/?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/coverage/better-buy/2026/12/07/accenture-vs-microsoft-which-stock-is-a-better-buy-for-2027/?.tsrc=rss"
+     "https://www.fool.com/investing/2026/12/08/apple-is-still-hovering-within-3-of-an-all-time-high-despite-the-nasdaq-correction-heres-how-many-shares-youd-need-to-earn-1000-a-year-in-dividends/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Claude Swapped Microsoft for Zeta Global (ZETA) and It Worked",
+   "label": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
    "value": {
-    "headline": "Claude Swapped Microsoft for Zeta Global (ZETA) and It Worked",
+    "headline": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796682389,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/claude-swapped-microsoft-zeta-global-222629590.html?.tsrc=rss",
+    "ts": 1796778193,
+    "url": "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/claude-swapped-microsoft-zeta-global-222629590.html?.tsrc=rss"
+     "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 19,
+    "headline_count": 18,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
@@ -693,7 +699,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

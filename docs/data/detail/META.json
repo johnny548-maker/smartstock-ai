@@ -1,17 +1,9 @@
 {
  "stock": "META",
  "name": "Meta",
- "price": null,
- "change_pct": null,
+ "price": 660.62,
+ "change_pct": 1.54,
  "ohlc": [
-  {
-   "time": "2026-09-14",
-   "o": 657.31,
-   "h": 668.07,
-   "l": 648.71,
-   "c": 665.08,
-   "v": 19332300
-  },
   {
    "time": "2026-09-15",
    "o": 658.78,
@@ -474,25 +466,38 @@
    "h": 651.29,
    "l": 622.45,
    "c": 625.7,
-   "v": 13591400
+   "v": 13634100
   },
   {
    "time": "2026-12-07",
-   "o": null,
-   "h": null,
-   "l": null,
-   "c": null,
-   "v": 15720058
+   "o": 638.06,
+   "h": 659.18,
+   "l": 637.32,
+   "c": 650.6,
+   "v": 15804100
+  },
+  {
+   "time": "2026-12-08",
+   "o": 659.97,
+   "h": 669.3,
+   "l": 655.2,
+   "c": 660.62,
+   "v": 16818800
   }
  ],
  "sr": {
-  "price": null,
-  "resistance": [],
-  "support": [],
+  "price": 660.62,
+  "resistance": [
+   661.65,
+   663.81
+  ],
+  "support": [
+   651.93,
+   644.84
+  ],
   "strong_support": 519.37
  },
  "spark": [
-  665.08,
   669.71,
   672.78,
   681.77,
@@ -551,135 +556,173 @@
   646.3,
   627.51,
   625.7,
-  null
+  650.6,
+  660.62
  ],
- "spark_start": "2026-09-14",
- "spark_end": "2026-12-07",
+ "spark_start": "2026-09-15",
+ "spark_end": "2026-12-08",
  "fundamental": {
-  "pe_trailing": 21.464863,
-  "pe_forward": 18.296877,
+  "pe_trailing": 21.795446,
+  "pe_forward": 18.57867,
   "eps_trailing": 30.31,
   "eps_forward": 35.55798,
   "stale": false,
   "source": "yfinance"
  },
- "levels": null,
+ "levels": {
+  "entry": 660.62,
+  "stop": 614.38,
+  "target": 776.23,
+  "atr_bracket": 776.23,
+  "measured_move": 743.75,
+  "target_band": [
+   743.75,
+   764.83,
+   776.23
+  ],
+  "stop_pct": -7.0,
+  "target_pct": 17.5,
+  "rr": 2.5,
+  "atr_pct": 4.0,
+  "swing_stop": 614.5,
+  "chandelier": 597.26,
+  "fib_targets": [
+   734.39,
+   764.83,
+   798.45
+  ]
+ },
  "generated_for": "detail",
  "overlays": [
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "The Most Powerful AI Models Are Now Free for Gen Z Jobseekers on dearCC",
+   "label": "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
    "value": {
-    "headline": "The Most Powerful AI Models Are Now Free for Gen Z Jobseekers on dearCC",
+    "headline": "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796694060,
-    "url": "https://finance.yahoo.com/technology/ai/articles/most-powerful-ai-models-now-014100527.html?.tsrc=rss",
+    "ts": 1796771520,
+    "url": "https://finance.yahoo.com/m/c7b02441-fb7c-33ff-9ab9-b32d885760c8/synopsys-reports-strong.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/most-powerful-ai-models-now-014100527.html?.tsrc=rss"
+     "https://finance.yahoo.com/m/c7b02441-fb7c-33ff-9ab9-b32d885760c8/synopsys-reports-strong.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
+   "label": "How Meta's Muse Ember 1.1 compares to Anthropic's Haiku & OpenAI's GPT-6",
    "value": {
-    "headline": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
+    "headline": "How Meta's Muse Ember 1.1 compares to Anthropic's Haiku & OpenAI's GPT-6",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796686525,
-    "url": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss",
+    "ts": 1796766651,
+    "url": "https://finance.yahoo.com/video/how-metas-muse-ember-11-compares-to-anthropics-haiku--openais-gpt-6-215051870.html?.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss"
+     "https://finance.yahoo.com/video/how-metas-muse-ember-11-compares-to-anthropics-haiku--openais-gpt-6-215051870.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall S",
+   "label": "Nebius Eyes Q4 2027 Breakeven, Luxor Estimates 25% Haircut to BTC Hashrate, and ERCOT OKs Batch Zero’s First 5 GW",
    "value": {
-    "headline": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
+    "headline": "Nebius Eyes Q4 2027 Breakeven, Luxor Estimates 25% Haircut to BTC Hashrate, and ERCOT OKs Batch Zero’s First 5 GW",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796682733,
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/?.tsrc=rss",
+    "ts": 1796766237,
+    "url": "https://blockspace.media/podcast/nebius-eyes-q4-2027-breakeven-luxor-estimates-25-haircut-to-btc-hashrate-and-ercot-oks-batch-zeros-first-5-gw/?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/?.tsrc=rss"
+     "https://blockspace.media/podcast/nebius-eyes-q4-2027-breakeven-luxor-estimates-25-haircut-to-btc-hashrate-and-ercot-oks-batch-zeros-first-5-gw/?.tsrc=rss"
     ]
    },
    "severity": "warn",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Wall Street is sorting the AI trade by who can pay for it",
+   "label": "Amdocs Limited Files Fiscal 2026 Annual Report",
    "value": {
-    "headline": "Wall Street is sorting the AI trade by who can pay for it",
+    "headline": "Amdocs Limited Files Fiscal 2026 Annual Report",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796682130,
-    "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html?.tsrc=rss",
+    "ts": 1796764500,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/amdocs-limited-files-fiscal-2026-211500071.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/amdocs-limited-files-fiscal-2026-211500071.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Meta Fights Bid To Revive Suit Over Ads For Pump-And-Dump Scams",
+   "label": "“Do You Really Need an iPhone Anymore?” Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
    "value": {
-    "headline": "Meta Fights Bid To Revive Suit Over Ads For Pump-And-Dump Scams",
+    "headline": "“Do You Really Need an iPhone Anymore?” Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796681571,
-    "url": "https://www.mediapost.com/publications/article/419940/meta-fights-bid-to-revive-suit-over-ads-for-pump-a.html?.tsrc=rss",
+    "ts": 1796763937,
+    "url": "https://www.tikr.com/blog/do-you-really-need-an-iphone-anymore-asks-m-g-siegler-apple-is-weighing-an-app-store-for-ai-agents?ref=yahoofinance&tlnk=yf-261208-mqm64mvg&.tsrc=rss",
     "urls": [
-     "https://www.mediapost.com/publications/article/419940/meta-fights-bid-to-revive-suit-over-ads-for-pump-a.html?.tsrc=rss"
+     "https://www.tikr.com/blog/do-you-really-need-an-iphone-anymore-asks-m-g-siegler-apple-is-weighing-an-app-store-for-ai-agents?ref=yahoofinance&tlnk=yf-261208-mqm64mvg&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 19,
+    "headline_count": 18,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "hackernews",
+   "kind": "sentiment",
+   "label": "HN 討論熱度 20 篇 / 221 分 / 105 留言",
+   "value": {
+    "metric": "hn_buzz",
+    "points": 221,
+    "comments": 105,
+    "n": 20,
+    "window_hours": 72
+   },
+   "severity": "info",
+   "as_of": "2026-12-09",
+   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
    "source": "sec_ftd",
@@ -693,7 +736,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

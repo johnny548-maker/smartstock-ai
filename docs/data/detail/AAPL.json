@@ -1,25 +1,9 @@
 {
  "stock": "AAPL",
  "name": "蘋果",
- "price": 345.87,
- "change_pct": -0.28,
+ "price": 354.05,
+ "change_pct": 1.31,
  "ohlc": [
-  {
-   "time": "2026-09-11",
-   "o": 327.2,
-   "h": 335.96,
-   "l": 326.05,
-   "c": 332.02,
-   "v": 50716900
-  },
-  {
-   "time": "2026-09-14",
-   "o": 334.54,
-   "h": 335.25,
-   "l": 331.09,
-   "c": 332.83,
-   "v": 39269100
-  },
   {
    "time": "2026-09-15",
    "o": 329.89,
@@ -478,28 +462,42 @@
   },
   {
    "time": "2026-12-04",
-   "o": 349.68,
+   "o": 349.76,
    "h": 350.92,
    "l": 344.27,
    "c": 345.87,
-   "v": 33524654
+   "v": 34402400
+  },
+  {
+   "time": "2026-12-07",
+   "o": 348.84,
+   "h": 352.16,
+   "l": 345.33,
+   "c": 349.46,
+   "v": 30014900
+  },
+  {
+   "time": "2026-12-08",
+   "o": 350.63,
+   "h": 354.7,
+   "l": 348.16,
+   "c": 354.05,
+   "v": 38035600
   }
  ],
  "sr": {
-  "price": 345.87,
+  "price": 354.05,
   "resistance": [
-   347.89,
-   351.16
+   355.11,
+   359.5
   ],
   "support": [
-   340.56,
-   338.44
+   343.72,
+   340.56
   ],
   "strong_support": 242.57
  },
  "spark": [
-  332.02,
-  332.83,
   331.09,
   332.16,
   336.74,
@@ -557,149 +555,168 @@
   351.19,
   350.95,
   346.85,
-  345.87
+  345.87,
+  349.46,
+  354.05
  ],
- "spark_start": "2026-09-11",
- "spark_end": "2026-12-04",
+ "spark_start": "2026-09-15",
+ "spark_end": "2026-12-08",
  "fundamental": {
-  "pe_trailing": 38.51559,
-  "pe_forward": 32.713406,
-  "eps_trailing": 8.98,
-  "eps_forward": 10.57273,
+  "pe_trailing": 38.90659,
+  "pe_forward": 33.478035,
+  "eps_trailing": 9.1,
+  "eps_forward": 10.57559,
   "stale": false,
   "source": "yfinance"
  },
- "levels": null,
+ "levels": {
+  "entry": 354.05,
+  "stop": 339.1,
+  "target": 391.41,
+  "atr_bracket": 391.41,
+  "measured_move": 373.87,
+  "target_band": [
+   373.87,
+   391.41
+  ],
+  "stop_pct": -4.2,
+  "target_pct": 10.6,
+  "rr": 2.5,
+  "atr_pct": 2.1,
+  "swing_stop": 341.48,
+  "chandelier": 339.11,
+  "fib_targets": []
+ },
  "generated_for": "detail",
  "overlays": [
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
+   "label": "Cloudflare Denies Major Disruption Even As Apple Flags Outage - NET Stock Dips",
    "value": {
-    "headline": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
+    "headline": "Cloudflare Denies Major Disruption Even As Apple Flags Outage - NET Stock Dips",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796431321,
-    "url": "https://www.fool.com/investing/2026/12/04/warren-buffett-said-he-didn-t-understand-tech-here-s-how-apple-became-berkshire-hathaway-s-biggest-winner-of-all-time/?.tsrc=rss",
+    "ts": 1796783026,
+    "url": "https://stocktwits.com/news-articles/markets/equity/cloudflare-denies-major-disruption-even-as-apple-flags-outage-net-stock-dips/cN5ji3jR9v5?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/12/04/warren-buffett-said-he-didn-t-understand-tech-here-s-how-apple-became-berkshire-hathaway-s-biggest-winner-of-all-time/?.tsrc=rss"
+     "https://stocktwits.com/news-articles/markets/equity/cloudflare-denies-major-disruption-even-as-apple-flags-outage-net-stock-dips/cN5ji3jR9v5?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Standard Chartered revises Bitcoin price targets on AI threats",
+   "label": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need t",
    "value": {
-    "headline": "Standard Chartered revises Bitcoin price targets on AI threats",
+    "headline": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796429211,
-    "url": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats?.tsrc=rss",
+    "ts": 1796779502,
+    "url": "https://www.fool.com/investing/2026/12/08/apple-is-still-hovering-within-3-of-an-all-time-high-despite-the-nasdaq-correction-heres-how-many-shares-youd-need-to-earn-1000-a-year-in-dividends/?.tsrc=rss",
     "urls": [
-     "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats?.tsrc=rss"
+     "https://www.fool.com/investing/2026/12/08/apple-is-still-hovering-within-3-of-an-all-time-high-despite-the-nasdaq-correction-heres-how-many-shares-youd-need-to-earn-1000-a-year-in-dividends/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Warren Buffett: How He Did It",
+   "label": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
    "value": {
-    "headline": "Warren Buffett: How He Did It",
+    "headline": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796424840,
-    "url": "https://finance.yahoo.com/m/77cb51a3-c2dc-3788-b534-0006350f94b0/warren-buffett%3A-how-he-did-it.html?.tsrc=rss",
+    "ts": 1796778193,
+    "url": "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/m/77cb51a3-c2dc-3788-b534-0006350f94b0/warren-buffett%3A-how-he-did-it.html?.tsrc=rss"
+     "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
+   "label": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock.",
    "value": {
-    "headline": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
+    "headline": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock.",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796423700,
-    "url": "https://finance.yahoo.com/technology/ai/articles/post-ai-encryption-federal-warning-223500857.html?.tsrc=rss",
+    "ts": 1796774768,
+    "url": "https://finance.yahoo.com/m/2e0bb157-3334-3194-9163-8a306820527a/a-historically-bad-month-for.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/post-ai-encryption-federal-warning-223500857.html?.tsrc=rss"
+     "https://finance.yahoo.com/m/2e0bb157-3334-3194-9163-8a306820527a/a-historically-bad-month-for.html?.tsrc=rss"
     ]
    },
-   "severity": "warn",
-   "as_of": "2026-12-05",
+   "severity": "info",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Trump Says TSMC Has “Close to 100% of the Market.” Its $265 Billion U.S. Investment Has a Price",
+   "label": "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
    "value": {
-    "headline": "Trump Says TSMC Has “Close to 100% of the Market.” Its $265 Billion U.S. Investment Has a Price",
+    "headline": "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796421558,
-    "url": "https://www.tikr.com/blog/trump-says-tsmc-has-close-to-100-of-the-market-its-265-billion-u-s-investment-has-a-price?ref=yahoofinance&tlnk=yf-261204-gxc934gm&.tsrc=rss",
+    "ts": 1796771963,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-behind-fresh-attention-231923640.html?.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/trump-says-tsmc-has-close-to-100-of-the-market-its-265-billion-u-s-investment-has-a-price?ref=yahoofinance&tlnk=yf-261204-gxc934gm&.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-behind-fresh-attention-231923640.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-09",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 20 則（最高 1 來源確認）",
+   "label": "新聞聲量 19 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 20,
+    "headline_count": 19,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-09",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 258 分 / 107 留言",
+   "label": "HN 討論熱度 20 篇 / 75 分 / 20 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 258,
-    "comments": 107,
+    "points": 75,
+    "comments": 20,
     "n": 20,
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-09",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -714,7 +731,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-09",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

@@ -1,25 +1,9 @@
 {
  "stock": "RMBS",
  "name": "Rambus",
- "price": 77.62,
- "change_pct": -7.67,
+ "price": 78.53,
+ "change_pct": 0.08,
  "ohlc": [
-  {
-   "time": "2026-09-11",
-   "o": 86.63,
-   "h": 88.15,
-   "l": 85.81,
-   "c": 86.97,
-   "v": 1203000
-  },
-  {
-   "time": "2026-09-14",
-   "o": 81.32,
-   "h": 82.4,
-   "l": 80.0,
-   "c": 80.39,
-   "v": 3001500
-  },
   {
    "time": "2026-09-15",
    "o": 81.68,
@@ -483,23 +467,37 @@
    "l": 75.96,
    "c": 77.62,
    "v": 1486100
+  },
+  {
+   "time": "2026-12-07",
+   "o": 77.57,
+   "h": 79.43,
+   "l": 75.01,
+   "c": 78.47,
+   "v": 2044500
+  },
+  {
+   "time": "2026-12-08",
+   "o": 80.13,
+   "h": 80.21,
+   "l": 77.97,
+   "c": 78.53,
+   "v": 1265700
   }
  ],
  "sr": {
-  "price": 77.62,
+  "price": 78.53,
   "resistance": [
-   78.16,
-   78.47
+   81.89,
+   82.6
   ],
   "support": [
-   72.45,
-   70.9
+   77.89,
+   72.45
   ],
   "strong_support": 40.12
  },
  "spark": [
-  86.97,
-  80.39,
   83.11,
   81.41,
   85.87,
@@ -557,48 +555,13 @@
   79.14,
   78.31,
   84.07,
-  77.62
+  77.62,
+  78.47,
+  78.53
  ],
- "spark_start": "2026-09-11",
- "spark_end": "2026-12-04",
+ "spark_start": "2026-09-15",
+ "spark_end": "2026-12-08",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail",
- "overlays": [
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "力旺、信驊布局後量子密碼學(PQC)搶攻伺服器晶片商機",
-   "value": {
-    "headline": "力旺、信驊布局後量子密碼學(PQC)搶攻伺服器晶片商機",
-    "sources": [
-     "cnyes"
-    ],
-    "source_count": 1,
-    "ts": 1796691737,
-    "url": "cnyes:6683912",
-    "urls": [
-     "cnyes:6683912"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-08",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "sentiment",
-   "label": "新聞聲量 1 則（最高 1 來源確認）",
-   "value": {
-    "headline_count": 1,
-    "max_source_count": 1,
-    "distinct_sources": [
-     "cnyes"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-08",
-   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  }
- ]
+ "generated_for": "detail"
 }
