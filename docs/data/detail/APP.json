@@ -1,17 +1,9 @@
 {
  "stock": "APP",
  "name": "AppLovin",
- "price": 433.38,
- "change_pct": 11.4,
+ "price": 437.0,
+ "change_pct": 0.84,
  "ohlc": [
-  {
-   "time": "2026-09-15",
-   "o": 328.33,
-   "h": 334.46,
-   "l": 323.8,
-   "c": 331.46,
-   "v": 6604900
-  },
   {
    "time": "2026-09-16",
    "o": 333.58,
@@ -482,14 +474,22 @@
    "h": 436.3,
    "l": 386.5,
    "c": 433.38,
-   "v": 10685400
+   "v": 10710500
+  },
+  {
+   "time": "2026-12-09",
+   "o": 437.95,
+   "h": 444.53,
+   "l": 428.58,
+   "c": 437.0,
+   "v": 4813383
   }
  ],
  "sr": {
-  "price": 433.38,
+  "price": 437.0,
   "resistance": [
-   435.0,
-   437.79
+   437.79,
+   438.21
   ],
   "support": [
    430.25,
@@ -498,7 +498,6 @@
   "strong_support": 200.5
  },
  "spark": [
-  331.46,
   326.56,
   321.6,
   308.06,
@@ -557,11 +556,144 @@
   400.83,
   387.49,
   389.04,
-  433.38
+  433.38,
+  437.0
  ],
- "spark_start": "2026-09-15",
- "spark_end": "2026-12-08",
+ "spark_start": "2026-09-16",
+ "spark_end": "2026-12-09",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Wall Street Shrugs Off Short Seller Report on AppLovin as Stock Surges 11%",
+   "value": {
+    "headline": "Wall Street Shrugs Off Short Seller Report on AppLovin as Stock Surges 11%",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796827941,
+    "url": "https://247wallst.com/investing/2026/12/09/wall-street-shrugs-off-short-seller-report-on-applovin-as-stock-surges-11/?.tsrc=rss",
+    "urls": [
+     "https://247wallst.com/investing/2026/12/09/wall-street-shrugs-off-short-seller-report-on-applovin-as-stock-surges-11/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-10",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "What Just Happened To AppLovin Stock?",
+   "value": {
+    "headline": "What Just Happened To AppLovin Stock?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796826949,
+    "url": "https://www.trefis.com/stock/app/articles/632570/what-just-happened-to-applovin-stock-2/2026-12-09?.tsrc=rss",
+    "urls": [
+     "https://www.trefis.com/stock/app/articles/632570/what-just-happened-to-applovin-stock-2/2026-12-09?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-10",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "US Stock Market Today: S&P 500 Futures Slip As Traders Brace For Fed Hike",
+   "value": {
+    "headline": "US Stock Market Today: S&P 500 Futures Slip As Traders Brace For Fed Hike",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796822015,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131335723.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131335723.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-10",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Should AppLovin Stock's Jump Change Your View?",
+   "value": {
+    "headline": "Should AppLovin Stock's Jump Change Your View?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796814696,
+    "url": "https://www.trefis.com/stock/app/articles/632377/should-applovin-stock-s-jump-change-your-view/2026-12-09?.tsrc=rss",
+    "urls": [
+     "https://www.trefis.com/stock/app/articles/632377/should-applovin-stock-s-jump-change-your-view/2026-12-09?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-10",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "AppLovin Jumped 11% Despite Culper’s Short Report. Is It Time to Sell, or Load Up?",
+   "value": {
+    "headline": "AppLovin Jumped 11% Despite Culper’s Short Report. Is It Time to Sell, or Load Up?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796812457,
+    "url": "https://www.tikr.com/blog/applovin-jumped-11-despite-culpers-short-report-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261209-pp5g2677&.tsrc=rss",
+    "urls": [
+     "https://www.tikr.com/blog/applovin-jumped-11-despite-culpers-short-report-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261209-pp5g2677&.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-10",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 19,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-10",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 6 個交割日）",
+   "value": {
+    "total_shares": 48754,
+    "days": 6,
+    "max_shares": 29470,
+    "persistent": true,
+    "elevated": false
+   },
+   "severity": "warn",
+   "as_of": "2026-12-10",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }

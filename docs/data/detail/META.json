@@ -1,17 +1,9 @@
 {
  "stock": "META",
  "name": "Meta",
- "price": 660.62,
- "change_pct": 1.54,
+ "price": 651.17,
+ "change_pct": -1.43,
  "ohlc": [
-  {
-   "time": "2026-09-15",
-   "o": 658.78,
-   "h": 678.33,
-   "l": 655.68,
-   "c": 669.71,
-   "v": 19502800
-  },
   {
    "time": "2026-09-16",
    "o": 679.37,
@@ -482,23 +474,30 @@
    "h": 669.3,
    "l": 655.2,
    "c": 660.62,
-   "v": 16818800
+   "v": 16845500
+  },
+  {
+   "time": "2026-12-09",
+   "o": 661.95,
+   "h": 662.64,
+   "l": 639.75,
+   "c": 651.17,
+   "v": 12221872
   }
  ],
  "sr": {
-  "price": 660.62,
+  "price": 651.17,
   "resistance": [
-   661.65,
-   663.81
+   659.3,
+   661.65
   ],
   "support": [
-   651.93,
-   644.84
+   644.84,
+   641.85
   ],
   "strong_support": 519.37
  },
  "spark": [
-  669.71,
   672.78,
   681.77,
   665.23,
@@ -557,35 +556,36 @@
   627.51,
   625.7,
   650.6,
-  660.62
+  660.62,
+  651.17
  ],
- "spark_start": "2026-09-15",
- "spark_end": "2026-12-08",
+ "spark_start": "2026-09-16",
+ "spark_end": "2026-12-09",
  "fundamental": {
   "pe_trailing": 21.795446,
   "pe_forward": 18.57867,
   "eps_trailing": 30.31,
   "eps_forward": 35.55798,
-  "stale": false,
+  "stale": true,
   "source": "yfinance"
  },
  "levels": {
-  "entry": 660.62,
-  "stop": 614.38,
-  "target": 776.23,
-  "atr_bracket": 776.23,
+  "entry": 651.17,
+  "stop": 605.59,
+  "target": 765.12,
+  "atr_bracket": 765.12,
   "measured_move": 743.75,
   "target_band": [
    743.75,
    764.83,
-   776.23
+   765.12
   ],
   "stop_pct": -7.0,
   "target_pct": 17.5,
   "rr": 2.5,
-  "atr_pct": 4.0,
-  "swing_stop": 614.5,
-  "chandelier": 597.26,
+  "atr_pct": 4.2,
+  "swing_stop": 614.23,
+  "chandelier": 596.93,
   "fib_targets": [
    734.39,
    764.83,
@@ -597,131 +597,131 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
+   "label": "Trackbill Turns WhatsApp Into a Finance Manager for One-Person Companies and Users (OPCs)",
    "value": {
-    "headline": "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
+    "headline": "Trackbill Turns WhatsApp Into a Finance Manager for One-Person Companies and Users (OPCs)",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796771520,
-    "url": "https://finance.yahoo.com/m/c7b02441-fb7c-33ff-9ab9-b32d885760c8/synopsys-reports-strong.html?.tsrc=rss",
+    "ts": 1796861640,
+    "url": "https://finance.yahoo.com/small-business/articles/trackbill-turns-whatsapp-finance-manager-001400882.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/m/c7b02441-fb7c-33ff-9ab9-b32d885760c8/synopsys-reports-strong.html?.tsrc=rss"
+     "https://finance.yahoo.com/small-business/articles/trackbill-turns-whatsapp-finance-manager-001400882.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "How Meta's Muse Ember 1.1 compares to Anthropic's Haiku & OpenAI's GPT-6",
+   "label": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why",
    "value": {
-    "headline": "How Meta's Muse Ember 1.1 compares to Anthropic's Haiku & OpenAI's GPT-6",
+    "headline": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796766651,
-    "url": "https://finance.yahoo.com/video/how-metas-muse-ember-11-compares-to-anthropics-haiku--openais-gpt-6-215051870.html?.tsrc=rss",
+    "ts": 1796852705,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-stock-sinks-214505599.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/video/how-metas-muse-ember-11-compares-to-anthropics-haiku--openais-gpt-6-215051870.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-09",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Nebius Eyes Q4 2027 Breakeven, Luxor Estimates 25% Haircut to BTC Hashrate, and ERCOT OKs Batch Zero’s First 5 GW",
-   "value": {
-    "headline": "Nebius Eyes Q4 2027 Breakeven, Luxor Estimates 25% Haircut to BTC Hashrate, and ERCOT OKs Batch Zero’s First 5 GW",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1796766237,
-    "url": "https://blockspace.media/podcast/nebius-eyes-q4-2027-breakeven-luxor-estimates-25-haircut-to-btc-hashrate-and-ercot-oks-batch-zeros-first-5-gw/?.tsrc=rss",
-    "urls": [
-     "https://blockspace.media/podcast/nebius-eyes-q4-2027-breakeven-luxor-estimates-25-haircut-to-btc-hashrate-and-ercot-oks-batch-zeros-first-5-gw/?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-stock-sinks-214505599.html?.tsrc=rss"
     ]
    },
    "severity": "warn",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Amdocs Limited Files Fiscal 2026 Annual Report",
+   "label": "Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks",
    "value": {
-    "headline": "Amdocs Limited Files Fiscal 2026 Annual Report",
+    "headline": "Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796764500,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/amdocs-limited-files-fiscal-2026-211500071.html?.tsrc=rss",
+    "ts": 1796851443,
+    "url": "https://finance.yahoo.com/video/deirdre-bosa-on-what-the-feds-25-bps-hike-means-for-ai-stocks-212403622.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/amdocs-limited-files-fiscal-2026-211500071.html?.tsrc=rss"
+     "https://finance.yahoo.com/video/deirdre-bosa-on-what-the-feds-25-bps-hike-means-for-ai-stocks-212403622.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "“Do You Really Need an iPhone Anymore?” Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
+   "label": "Meta Platforms (META) Moves Deeper Into AI Coding Tools",
    "value": {
-    "headline": "“Do You Really Need an iPhone Anymore?” Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
+    "headline": "Meta Platforms (META) Moves Deeper Into AI Coding Tools",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796763937,
-    "url": "https://www.tikr.com/blog/do-you-really-need-an-iphone-anymore-asks-m-g-siegler-apple-is-weighing-an-app-store-for-ai-agents?ref=yahoofinance&tlnk=yf-261208-mqm64mvg&.tsrc=rss",
+    "ts": 1796850810,
+    "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-moves-deeper-211330219.html?.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/do-you-really-need-an-iphone-anymore-asks-m-g-siegler-apple-is-weighing-an-app-store-for-ai-agents?ref=yahoofinance&tlnk=yf-261208-mqm64mvg&.tsrc=rss"
+     "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-moves-deeper-211330219.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
+   "value": {
+    "headline": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796848553,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-10",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 18 則（最高 1 來源確認）",
+   "label": "新聞聲量 17 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 18,
+    "headline_count": 17,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 221 分 / 105 留言",
+   "label": "HN 討論熱度 20 篇 / 58 分 / 4 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 221,
-    "comments": 105,
+    "points": 58,
+    "comments": 4,
     "n": 20,
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -736,7 +736,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

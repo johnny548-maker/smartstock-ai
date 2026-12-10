@@ -1,17 +1,9 @@
 {
  "stock": "AAPL",
  "name": "蘋果",
- "price": 354.05,
- "change_pct": 1.31,
+ "price": 352.27,
+ "change_pct": -0.5,
  "ohlc": [
-  {
-   "time": "2026-09-15",
-   "o": 329.89,
-   "h": 331.53,
-   "l": 328.1,
-   "c": 331.09,
-   "v": 31748200
-  },
   {
    "time": "2026-09-16",
    "o": 332.28,
@@ -482,11 +474,19 @@
    "h": 354.7,
    "l": 348.16,
    "c": 354.05,
-   "v": 38035600
+   "v": 38081400
+  },
+  {
+   "time": "2026-12-09",
+   "o": 353.56,
+   "h": 353.84,
+   "l": 348.14,
+   "c": 352.27,
+   "v": 30576722
   }
  ],
  "sr": {
-  "price": 354.05,
+  "price": 352.27,
   "resistance": [
    355.11,
    359.5
@@ -498,7 +498,6 @@
   "strong_support": 242.57
  },
  "spark": [
-  331.09,
   332.16,
   336.74,
   335.87,
@@ -557,34 +556,35 @@
   346.85,
   345.87,
   349.46,
-  354.05
+  354.05,
+  352.27
  ],
- "spark_start": "2026-09-15",
- "spark_end": "2026-12-08",
+ "spark_start": "2026-09-16",
+ "spark_end": "2026-12-09",
  "fundamental": {
   "pe_trailing": 38.90659,
   "pe_forward": 33.478035,
   "eps_trailing": 9.1,
   "eps_forward": 10.57559,
-  "stale": false,
+  "stale": true,
   "source": "yfinance"
  },
  "levels": {
-  "entry": 354.05,
-  "stop": 339.1,
-  "target": 391.41,
-  "atr_bracket": 391.41,
+  "entry": 352.27,
+  "stop": 337.19,
+  "target": 389.98,
+  "atr_bracket": 389.98,
   "measured_move": 373.87,
   "target_band": [
    373.87,
-   391.41
+   389.98
   ],
-  "stop_pct": -4.2,
-  "target_pct": 10.6,
+  "stop_pct": -4.3,
+  "target_pct": 10.7,
   "rr": 2.5,
   "atr_pct": 2.1,
-  "swing_stop": 341.48,
-  "chandelier": 339.11,
+  "swing_stop": 341.46,
+  "chandelier": 339.33,
   "fib_targets": []
  },
  "generated_for": "detail",
@@ -592,131 +592,131 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Cloudflare Denies Major Disruption Even As Apple Flags Outage - NET Stock Dips",
+   "label": "Why Is Billionaire Richard Chilton Betting $127 Million on Cintas Corporation (CTAS) Stock?",
    "value": {
-    "headline": "Cloudflare Denies Major Disruption Even As Apple Flags Outage - NET Stock Dips",
+    "headline": "Why Is Billionaire Richard Chilton Betting $127 Million on Cintas Corporation (CTAS) Stock?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796783026,
-    "url": "https://stocktwits.com/news-articles/markets/equity/cloudflare-denies-major-disruption-even-as-apple-flags-outage-net-stock-dips/cN5ji3jR9v5?.tsrc=rss",
+    "ts": 1796856708,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-billionaire-richard-chilton-betting-225148825.html?.tsrc=rss",
     "urls": [
-     "https://stocktwits.com/news-articles/markets/equity/cloudflare-denies-major-disruption-even-as-apple-flags-outage-net-stock-dips/cN5ji3jR9v5?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/why-billionaire-richard-chilton-betting-225148825.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need t",
+   "label": "Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027?",
    "value": {
-    "headline": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.",
+    "headline": "Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796779502,
-    "url": "https://www.fool.com/investing/2026/12/08/apple-is-still-hovering-within-3-of-an-all-time-high-despite-the-nasdaq-correction-heres-how-many-shares-youd-need-to-earn-1000-a-year-in-dividends/?.tsrc=rss",
+    "ts": 1796856651,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-incorporated-ma-one-best-225051509.html?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/12/08/apple-is-still-hovering-within-3-of-an-all-time-high-despite-the-nasdaq-correction-heres-how-many-shares-youd-need-to-earn-1000-a-year-in-dividends/?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/mastercard-incorporated-ma-one-best-225051509.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
+   "label": "Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation?",
    "value": {
-    "headline": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
+    "headline": "Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796778193,
-    "url": "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/?.tsrc=rss",
+    "ts": 1796856598,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-inc-aapl-attracting-224958601.html?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/why-apple-inc-aapl-attracting-224958601.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock.",
+   "label": "Is Alphabet Inc. (GOOGL) One of the Best AI Investments to Buy for 2027?",
    "value": {
-    "headline": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock.",
+    "headline": "Is Alphabet Inc. (GOOGL) One of the Best AI Investments to Buy for 2027?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796774768,
-    "url": "https://finance.yahoo.com/m/2e0bb157-3334-3194-9163-8a306820527a/a-historically-bad-month-for.html?.tsrc=rss",
+    "ts": 1796856532,
+    "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-inc-googl-one-best-224852642.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/m/2e0bb157-3334-3194-9163-8a306820527a/a-historically-bad-month-for.html?.tsrc=rss"
+     "https://finance.yahoo.com/technology/ai/articles/alphabet-inc-googl-one-best-224852642.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
+   "label": "Why Is Billionaire Richard Chilton Betting Nearly $168 Million on Amphenol Corporation (APH)?",
    "value": {
-    "headline": "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
+    "headline": "Why Is Billionaire Richard Chilton Betting Nearly $168 Million on Amphenol Corporation (APH)?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796771963,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-behind-fresh-attention-231923640.html?.tsrc=rss",
+    "ts": 1796856489,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-billionaire-richard-chilton-betting-224809852.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-behind-fresh-attention-231923640.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/why-billionaire-richard-chilton-betting-224809852.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "label": "新聞聲量 15 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 19,
+    "headline_count": 15,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 75 分 / 20 留言",
+   "label": "HN 討論熱度 20 篇 / 109 分 / 89 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 75,
-    "comments": 20,
+    "points": 109,
+    "comments": 89,
     "n": 20,
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -731,7 +731,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

@@ -1,17 +1,9 @@
 {
  "stock": "AMZN",
  "name": "亞馬遜",
- "price": 259.43,
- "change_pct": 1.63,
+ "price": 257.55,
+ "change_pct": -0.72,
  "ohlc": [
-  {
-   "time": "2026-09-15",
-   "o": 252.24,
-   "h": 253.27,
-   "l": 247.22,
-   "c": 248.42,
-   "v": 36275400
-  },
   {
    "time": "2026-09-16",
    "o": 248.1,
@@ -482,14 +474,22 @@
    "h": 261.56,
    "l": 255.66,
    "c": 259.43,
-   "v": 30928700
+   "v": 30973200
+  },
+  {
+   "time": "2026-12-09",
+   "o": 259.88,
+   "h": 260.8,
+   "l": 254.09,
+   "c": 257.55,
+   "v": 27985571
   }
  ],
  "sr": {
-  "price": 259.43,
+  "price": 257.55,
   "resistance": [
-   259.49,
-   261.12
+   258.08,
+   259.49
   ],
   "support": [
    257.04,
@@ -498,7 +498,6 @@
   "strong_support": 196.0
  },
  "spark": [
-  248.42,
   245.96,
   251.19,
   253.71,
@@ -557,16 +556,17 @@
   258.78,
   254.52,
   255.26,
-  259.43
+  259.43,
+  257.55
  ],
- "spark_start": "2026-09-15",
- "spark_end": "2026-12-08",
+ "spark_start": "2026-09-16",
+ "spark_end": "2026-12-09",
  "fundamental": {
   "pe_trailing": 20.972513,
   "pe_forward": 23.744106,
   "eps_trailing": 12.37,
   "eps_forward": 10.92608,
-  "stale": false,
+  "stale": true,
   "source": "yfinance"
  },
  "levels": null,
@@ -575,131 +575,131 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Amazon joins a $10 billion bet on Elon Musk's biggest rival",
+   "label": "77% Conviction: The 5 Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
    "value": {
-    "headline": "Amazon joins a $10 billion bet on Elon Musk's biggest rival",
+    "headline": "77% Conviction: The 5 Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796787180,
-    "url": "https://www.thestreet.com/investing/amazon-joins-a-10-billion-bet-on-elon-musks-biggest-rival?.tsrc=rss",
+    "ts": 1796856965,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/77-conviction-5-stocks-billionaire-225605428.html?.tsrc=rss",
     "urls": [
-     "https://www.thestreet.com/investing/amazon-joins-a-10-billion-bet-on-elon-musks-biggest-rival?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/77-conviction-5-stocks-billionaire-225605428.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Stagwell CEO on How Trust in Companies Has Changed Since the Pandemic",
+   "label": "Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks",
    "value": {
-    "headline": "Stagwell CEO on How Trust in Companies Has Changed Since the Pandemic",
+    "headline": "Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796781360,
-    "url": "https://finance.yahoo.com/video/stagwell-ceo-trust-companies-changed-015600586.html?.tsrc=rss",
+    "ts": 1796851443,
+    "url": "https://finance.yahoo.com/video/deirdre-bosa-on-what-the-feds-25-bps-hike-means-for-ai-stocks-212403622.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/video/stagwell-ceo-trust-companies-changed-015600586.html?.tsrc=rss"
+     "https://finance.yahoo.com/video/deirdre-bosa-on-what-the-feds-25-bps-hike-means-for-ai-stocks-212403622.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
+   "label": "$1,000 in Amazon 10 Years Ago Is Worth $6,984 Today. $1,000 in the S&P 500? Just $3,324",
    "value": {
-    "headline": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
+    "headline": "$1,000 in Amazon 10 Years Ago Is Worth $6,984 Today. $1,000 in the S&P 500? Just $3,324",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796775902,
-    "url": "https://www.fool.com/investing/2026/12/08/amazon-tried-to-stop-spacexs-1-million-ai-satellites-the-fcc-said-yes-anyway/?.tsrc=rss",
+    "ts": 1796849427,
+    "url": "https://www.tikr.com/blog/1000-in-amazon-10-years-ago-is-worth-6859-today-1000-in-the-sp-500-just-3324?ref=yahoofinance&tlnk=yf-261209-5wv2wpfg&.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/12/08/amazon-tried-to-stop-spacexs-1-million-ai-satellites-the-fcc-said-yes-anyway/?.tsrc=rss"
+     "https://www.tikr.com/blog/1000-in-amazon-10-years-ago-is-worth-6859-today-1000-in-the-sp-500-just-3324?ref=yahoofinance&tlnk=yf-261209-5wv2wpfg&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027",
+   "label": "What Just Happened To Target Stock This Year?",
    "value": {
-    "headline": "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027",
+    "headline": "What Just Happened To Target Stock This Year?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796775733,
-    "url": "https://finance.yahoo.com/technology/ai/articles/5-most-popular-robotics-automation-002213988.html?.tsrc=rss",
+    "ts": 1796848788,
+    "url": "https://www.trefis.com/stock/tgt/articles/632374/what-just-happened-to-target-stock-this-year/2026-12-09?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/5-most-popular-robotics-automation-002213988.html?.tsrc=rss"
+     "https://www.trefis.com/stock/tgt/articles/632374/what-just-happened-to-target-stock-this-year/2026-12-09?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
+   "label": "What Check Point Software Technologies (CHKP)'s Board Appointment Means For Shareholders",
    "value": {
-    "headline": "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
+    "headline": "What Check Point Software Technologies (CHKP)'s Board Appointment Means For Shareholders",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796771520,
-    "url": "https://finance.yahoo.com/m/c7b02441-fb7c-33ff-9ab9-b32d885760c8/synopsys-reports-strong.html?.tsrc=rss",
+    "ts": 1796847096,
+    "url": "https://finance.yahoo.com/technology/ai/articles/check-point-software-technologies-chkp-201136383.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/m/c7b02441-fb7c-33ff-9ab9-b32d885760c8/synopsys-reports-strong.html?.tsrc=rss"
+     "https://finance.yahoo.com/technology/ai/articles/check-point-software-technologies-chkp-201136383.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 19,
+    "headline_count": 18,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 11 篇 / 194 分 / 109 留言",
+   "label": "HN 討論熱度 11 篇 / 247 分 / 131 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 194,
-    "comments": 109,
+    "points": 247,
+    "comments": 131,
     "n": 11,
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -714,7 +714,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

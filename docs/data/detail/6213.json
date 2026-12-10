@@ -1,8 +1,8 @@
 {
  "stock": "6213",
  "name": "聯茂",
- "price": 502.0,
- "change_pct": -2.33,
+ "price": 524.0,
+ "change_pct": 1.95,
  "ohlc": [
   {
    "time": "2026-09-11",
@@ -481,12 +481,12 @@
    "o": 499.0,
    "h": 530.0,
    "l": 491.0,
-   "c": 502.0,
-   "v": 1986747
+   "c": 524.0,
+   "v": 3165135
   }
  ],
  "sr": {
-  "price": 502.0,
+  "price": 524.0,
   "resistance": [
    555.0,
    599.0
@@ -557,7 +557,7 @@
   586.0,
   528.0,
   514.0,
-  502.0
+  524.0
  ],
  "spark_start": "2026-09-11",
  "spark_end": "2026-12-09",
@@ -580,7 +580,7 @@
     "period": "115/12/08～115/12/16"
    },
    "severity": "risk",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "處置交易資訊 overlay（交易限制警示）— 資訊性 badge，不進評分；需回測驗證後才加權"
   },
   {
@@ -588,48 +588,13 @@
    "kind": "chip",
    "label": "融券佔流通股 0.00%",
    "value": {
-    "short_today": 489,
+    "short_today": 363,
     "outstanding": 363617218,
-    "short_pct": 0.00013448208054878195
+    "short_pct": 9.983025611289948e-05
    },
    "severity": "info",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "note": "融券餘額佔已發行股數比率，資訊性籌碼 overlay；需回測驗證後才加權"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "【股價大跌、營收卻創高!】揭密2027年六大主流、14檔成長潛力股!",
-   "value": {
-    "headline": "【股價大跌、營收卻創高!】揭密2027年六大主流、14檔成長潛力股!",
-    "sources": [
-     "cnyes"
-    ],
-    "source_count": 1,
-    "ts": 1796780427,
-    "url": "cnyes:6685495",
-    "urls": [
-     "cnyes:6685495"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-09",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "sentiment",
-   "label": "新聞聲量 1 則（最高 1 來源確認）",
-   "value": {
-    "headline_count": 1,
-    "max_source_count": 1,
-    "distinct_sources": [
-     "cnyes"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-09",
-   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   }
  ],
  "trends": {
