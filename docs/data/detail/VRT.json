@@ -1,17 +1,9 @@
 {
  "stock": "VRT",
  "name": "Vertiv Holdings",
- "price": 185.03,
- "change_pct": 3.46,
+ "price": 170.46,
+ "change_pct": -7.87,
  "ohlc": [
-  {
-   "time": "2026-09-16",
-   "o": 239.87,
-   "h": 244.63,
-   "l": 237.51,
-   "c": 239.28,
-   "v": 5514600
-  },
   {
    "time": "2026-09-17",
    "o": 249.62,
@@ -479,26 +471,33 @@
   {
    "time": "2026-12-09",
    "o": 178.32,
-   "h": 185.52,
+   "h": 185.59,
    "l": 177.68,
    "c": 185.03,
-   "v": 4076604
+   "v": 4127200
+  },
+  {
+   "time": "2026-12-10",
+   "o": 180.4,
+   "h": 185.05,
+   "l": 170.1,
+   "c": 170.46,
+   "v": 6015300
   }
  ],
  "sr": {
-  "price": 185.03,
+  "price": 170.46,
   "resistance": [
-   189.43,
-   189.67
+   180.59,
+   183.03
   ],
   "support": [
-   172.14,
-   170.71
+   169.34,
+   162.42
   ],
   "strong_support": 53.48
  },
  "spark": [
-  239.28,
   241.36,
   249.26,
   250.73,
@@ -557,11 +556,49 @@
   191.54,
   174.77,
   178.85,
-  185.03
+  185.03,
+  170.46
  ],
- "spark_start": "2026-09-16",
- "spark_end": "2026-12-09",
+ "spark_start": "2026-09-17",
+ "spark_end": "2026-12-10",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "台股盤前/美股重挫約3%Nscale停工引爆AI融資疑慮",
+   "value": {
+    "headline": "台股盤前/美股重挫約3%Nscale停工引爆AI融資疑慮",
+    "sources": [
+     "cnyes"
+    ],
+    "source_count": 1,
+    "ts": 1796950836,
+    "url": "cnyes:6690011",
+    "urls": [
+     "cnyes:6690011"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-11",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 1 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 1,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "cnyes"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-11",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  }
+ ]
 }

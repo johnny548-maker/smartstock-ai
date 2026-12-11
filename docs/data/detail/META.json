@@ -1,17 +1,9 @@
 {
  "stock": "META",
  "name": "Meta",
- "price": 651.17,
- "change_pct": -1.43,
+ "price": 649.34,
+ "change_pct": -0.28,
  "ohlc": [
-  {
-   "time": "2026-09-16",
-   "o": 679.37,
-   "h": 684.77,
-   "l": 671.38,
-   "c": 672.78,
-   "v": 17217800
-  },
   {
    "time": "2026-09-17",
    "o": 681.9,
@@ -479,14 +471,22 @@
   {
    "time": "2026-12-09",
    "o": 661.95,
-   "h": 662.64,
+   "h": 662.75,
    "l": 639.75,
    "c": 651.17,
-   "v": 12221872
+   "v": 12454800
+  },
+  {
+   "time": "2026-12-10",
+   "o": 656.61,
+   "h": 673.42,
+   "l": 642.8,
+   "c": 649.34,
+   "v": 14842900
   }
  ],
  "sr": {
-  "price": 651.17,
+  "price": 649.34,
   "resistance": [
    659.3,
    661.65
@@ -498,7 +498,6 @@
   "strong_support": 519.37
  },
  "spark": [
-  672.78,
   681.77,
   665.23,
   741.25,
@@ -557,35 +556,36 @@
   625.7,
   650.6,
   660.62,
-  651.17
+  651.17,
+  649.34
  ],
- "spark_start": "2026-09-16",
- "spark_end": "2026-12-09",
+ "spark_start": "2026-09-17",
+ "spark_end": "2026-12-10",
  "fundamental": {
-  "pe_trailing": 21.795446,
-  "pe_forward": 18.57867,
+  "pe_trailing": 21.423294,
+  "pe_forward": 18.261444,
   "eps_trailing": 30.31,
   "eps_forward": 35.55798,
-  "stale": true,
+  "stale": false,
   "source": "yfinance"
  },
  "levels": {
-  "entry": 651.17,
-  "stop": 605.59,
-  "target": 765.12,
-  "atr_bracket": 765.12,
+  "entry": 649.34,
+  "stop": 603.89,
+  "target": 762.97,
+  "atr_bracket": 762.97,
   "measured_move": 743.75,
   "target_band": [
    743.75,
-   764.83,
-   765.12
+   762.97,
+   764.83
   ],
   "stop_pct": -7.0,
   "target_pct": 17.5,
   "rr": 2.5,
   "atr_pct": 4.2,
-  "swing_stop": 614.23,
-  "chandelier": 596.93,
+  "swing_stop": 614.31,
+  "chandelier": 601.92,
   "fib_targets": [
    734.39,
    764.83,
@@ -597,131 +597,131 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Trackbill Turns WhatsApp Into a Finance Manager for One-Person Companies and Users (OPCs)",
+   "label": "Meta Platforms (META) is Amongst the Most Promising Names Within the Trillion Dollar Club",
    "value": {
-    "headline": "Trackbill Turns WhatsApp Into a Finance Manager for One-Person Companies and Users (OPCs)",
+    "headline": "Meta Platforms (META) is Amongst the Most Promising Names Within the Trillion Dollar Club",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796861640,
-    "url": "https://finance.yahoo.com/small-business/articles/trackbill-turns-whatsapp-finance-manager-001400882.html?.tsrc=rss",
+    "ts": 1796957522,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-amongst-most-025202760.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/small-business/articles/trackbill-turns-whatsapp-finance-manager-001400882.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-amongst-most-025202760.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why",
+   "label": "Activists invoke new U.S. law to challenge Meta’s Louisiana data centre",
    "value": {
-    "headline": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why",
+    "headline": "Activists invoke new U.S. law to challenge Meta’s Louisiana data centre",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796852705,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-stock-sinks-214505599.html?.tsrc=rss",
+    "ts": 1796955549,
+    "url": "https://finance.yahoo.com/economy/policy/articles/activists-invoke-u-law-challenge-021909356.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-stock-sinks-214505599.html?.tsrc=rss"
+     "https://finance.yahoo.com/economy/policy/articles/activists-invoke-u-law-challenge-021909356.html?.tsrc=rss"
     ]
    },
-   "severity": "warn",
-   "as_of": "2026-12-10",
+   "severity": "info",
+   "as_of": "2026-12-11",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks",
+   "label": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
    "value": {
-    "headline": "Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks",
+    "headline": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796851443,
-    "url": "https://finance.yahoo.com/video/deirdre-bosa-on-what-the-feds-25-bps-hike-means-for-ai-stocks-212403622.html?.tsrc=rss",
+    "ts": 1796950472,
+    "url": "https://www.fool.com/coverage/better-buy/2026/12/10/constellation-energy-vs-ge-vernova-which-energy-stock-comes-out-ahead/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/video/deirdre-bosa-on-what-the-feds-25-bps-hike-means-for-ai-stocks-212403622.html?.tsrc=rss"
+     "https://www.fool.com/coverage/better-buy/2026/12/10/constellation-energy-vs-ge-vernova-which-energy-stock-comes-out-ahead/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Meta Platforms (META) Moves Deeper Into AI Coding Tools",
+   "label": "Nvidia as a Board Issue: Vinson & Elkins Partner Zach Swartz, Live at Nasdaq",
    "value": {
-    "headline": "Meta Platforms (META) Moves Deeper Into AI Coding Tools",
+    "headline": "Nvidia as a Board Issue: Vinson & Elkins Partner Zach Swartz, Live at Nasdaq",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796850810,
-    "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-moves-deeper-211330219.html?.tsrc=rss",
+    "ts": 1796939804,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-issue-vinson-elkins-215644294.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-moves-deeper-211330219.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-issue-vinson-elkins-215644294.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
+   "label": "Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over?",
    "value": {
-    "headline": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
+    "headline": "Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796848553,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html?.tsrc=rss",
+    "ts": 1796939401,
+    "url": "https://www.fool.com/investing/2026/12/10/meta-s-2-for-1-stock-split-arrives-in-january-is-it-a-buy-before-2026-is-over/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html?.tsrc=rss"
+     "https://www.fool.com/investing/2026/12/10/meta-s-2-for-1-stock-split-arrives-in-january-is-it-a-buy-before-2026-is-over/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 17 則（最高 1 來源確認）",
+   "label": "新聞聲量 19 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 17,
+    "headline_count": 19,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 58 分 / 4 留言",
+   "label": "HN 討論熱度 20 篇 / 76 分 / 10 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 58,
-    "comments": 4,
+    "points": 76,
+    "comments": 10,
     "n": 20,
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -736,7 +736,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

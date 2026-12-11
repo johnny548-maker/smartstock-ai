@@ -1,17 +1,9 @@
 {
  "stock": "AVGO",
  "name": "博通",
- "price": 316.37,
- "change_pct": 1.39,
+ "price": 322.66,
+ "change_pct": 1.99,
  "ohlc": [
-  {
-   "time": "2026-09-16",
-   "o": 341.75,
-   "h": 343.52,
-   "l": 335.2,
-   "c": 338.89,
-   "v": 23152500
-  },
   {
    "time": "2026-09-17",
    "o": 345.99,
@@ -478,27 +470,34 @@
   },
   {
    "time": "2026-12-09",
-   "o": 311.21,
+   "o": 311.56,
    "h": 318.05,
    "l": 306.69,
    "c": 316.37,
-   "v": 34105660
+   "v": 37570100
+  },
+  {
+   "time": "2026-12-10",
+   "o": 323.92,
+   "h": 345.7,
+   "l": 322.03,
+   "c": 322.66,
+   "v": 56953700
   }
  ],
  "sr": {
-  "price": 316.37,
+  "price": 322.66,
   "resistance": [
    325.37,
    337.04
   ],
   "support": [
-   314.58,
-   312.39
+   320.23,
+   319.3
   ],
   "strong_support": 278.0
  },
  "spark": [
-  338.89,
   346.67,
   356.96,
   362.66,
@@ -557,149 +556,172 @@
   317.18,
   310.22,
   312.04,
-  316.37
+  316.37,
+  322.66
  ],
- "spark_start": "2026-09-16",
- "spark_end": "2026-12-09",
+ "spark_start": "2026-09-17",
+ "spark_end": "2026-12-10",
  "fundamental": {
-  "pe_trailing": 40.148476,
-  "pe_forward": 16.405046,
+  "pe_trailing": 40.9467,
+  "pe_forward": 16.731209,
   "eps_trailing": 7.88,
   "eps_forward": 19.28492,
   "stale": false,
   "source": "yfinance"
  },
- "levels": null,
+ "levels": {
+  "entry": 322.66,
+  "stop": 300.07,
+  "target": 379.13,
+  "atr_bracket": 379.13,
+  "measured_move": 414.12,
+  "target_band": [
+   379.13,
+   410.87,
+   414.12
+  ],
+  "stop_pct": -7.0,
+  "target_pct": 17.5,
+  "rr": 2.5,
+  "atr_pct": 6.0,
+  "swing_stop": 294.94,
+  "chandelier": 309.95,
+  "fib_targets": [
+   387.32,
+   410.87,
+   436.87
+  ]
+ },
  "generated_for": "detail",
  "overlays": [
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+   "label": "What Lies Ahead in 2027 for Broadcom (AVGO)?",
    "value": {
-    "headline": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+    "headline": "What Lies Ahead in 2027 for Broadcom (AVGO)?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796863798,
-    "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss",
+    "ts": 1796957441,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lies-ahead-2027-broadcom-avgo-025041062.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures%3A-nvidia.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/lies-ahead-2027-broadcom-avgo-025041062.html?.tsrc=rss"
     ]
    },
-   "severity": "warn",
-   "as_of": "2026-12-10",
+   "severity": "info",
+   "as_of": "2026-12-11",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Broadcom Inc (AVGO) Q4 2026 Earnings Call Highlights: Record $35. ...",
+   "label": "Broadcom (AVGO) Stock Can Q4 Earnings Justify Its AI Valuation",
    "value": {
-    "headline": "Broadcom Inc (AVGO) Q4 2026 Earnings Call Highlights: Record $35. ...",
+    "headline": "Broadcom (AVGO) Stock Can Q4 Earnings Justify Its AI Valuation",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796862025,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-avgo-q4-2026-002025492.html?.tsrc=rss",
+    "ts": 1796944980,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-stock-q4-earnings-232300809.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-avgo-q4-2026-002025492.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-stock-q4-earnings-232300809.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "What Is Broadcom (AVGO) Telling Investors With Its AI Infrastructure Push?",
+   "label": "Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance",
    "value": {
-    "headline": "What Is Broadcom (AVGO) Telling Investors With Its AI Infrastructure Push?",
+    "headline": "Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796861758,
-    "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-telling-investors-ai-001558709.html?.tsrc=rss",
+    "ts": 1796943758,
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-broadcom-jumps-on-strong-fiscal-q4-results-and-ai-revenue-guidance/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-telling-investors-ai-001558709.html?.tsrc=rss"
+     "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-broadcom-jumps-on-strong-fiscal-q4-results-and-ai-revenue-guidance/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "AVGO Stock Gains After-Hours: Broadcom Tops Q4 Estimates As AI Silicon Surge Fuels Record Quarter",
+   "label": "Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong?",
    "value": {
-    "headline": "AVGO Stock Gains After-Hours: Broadcom Tops Q4 Estimates As AI Silicon Surge Fuels Record Quarter",
+    "headline": "Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796861152,
-    "url": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-gains-after-hours-broadcom-tops-q4-estimates-as-ai-silicon-surge-fuels-record-quarter/cN5ZknRR9D7?.tsrc=rss",
+    "ts": 1796943204,
+    "url": "https://www.tikr.com/blog/could-broadcom-actually-climb-114-or-is-baird-totally-wrong?ref=yahoofinance&tlnk=yf-261210-pvqwm76w&.tsrc=rss",
     "urls": [
-     "https://stocktwits.com/news-articles/markets/equity/avgo-stock-gains-after-hours-broadcom-tops-q4-estimates-as-ai-silicon-surge-fuels-record-quarter/cN5ZknRR9D7?.tsrc=rss"
+     "https://www.tikr.com/blog/could-broadcom-actually-climb-114-or-is-baird-totally-wrong?ref=yahoofinance&tlnk=yf-261210-pvqwm76w&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast",
+   "label": "Is Broadcom Stock a Buy After It Raised Its 2027 AI Forecast to $125 Billion?",
    "value": {
-    "headline": "Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast",
+    "headline": "Is Broadcom Stock a Buy After It Raised Its 2027 AI Forecast to $125 Billion?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796858980,
-    "url": "https://www.thestreet.com/latest-news/broadcom-inc-avgo-q4-2026-earnings-call-stock-updates?.tsrc=rss",
+    "ts": 1796942461,
+    "url": "https://www.fool.com/investing/2026/12/10/is-broadcom-stock-a-buy-after-it-raised-its-2027-ai-forecast-to-usd125-billion/?.tsrc=rss",
     "urls": [
-     "https://www.thestreet.com/latest-news/broadcom-inc-avgo-q4-2026-earnings-call-stock-updates?.tsrc=rss"
+     "https://www.fool.com/investing/2026/12/10/is-broadcom-stock-a-buy-after-it-raised-its-2027-ai-forecast-to-usd125-billion/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 19,
+    "headline_count": 18,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 214 分 / 46 留言",
+   "label": "HN 討論熱度 20 篇 / 84 分 / 61 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 214,
-    "comments": 46,
+    "points": 84,
+    "comments": 61,
     "n": 20,
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -714,7 +736,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-10",
+   "as_of": "2026-12-11",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]
