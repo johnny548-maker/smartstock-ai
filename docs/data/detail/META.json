@@ -1,17 +1,9 @@
 {
  "stock": "META",
  "name": "Meta",
- "price": 649.34,
- "change_pct": -0.28,
+ "price": 687.34,
+ "change_pct": 5.85,
  "ohlc": [
-  {
-   "time": "2026-09-17",
-   "o": 681.9,
-   "h": 682.66,
-   "l": 666.52,
-   "c": 681.77,
-   "v": 15928000
-  },
   {
    "time": "2026-09-18",
    "o": 688.08,
@@ -482,23 +474,30 @@
    "h": 673.42,
    "l": 642.8,
    "c": 649.34,
-   "v": 14842900
+   "v": 14893100
+  },
+  {
+   "time": "2026-12-11",
+   "o": 668.05,
+   "h": 688.0,
+   "l": 660.53,
+   "c": 687.34,
+   "v": 22256400
   }
  ],
  "sr": {
-  "price": 649.34,
+  "price": 687.34,
   "resistance": [
-   659.3,
-   661.65
+   690.33,
+   742.09
   ],
   "support": [
-   644.84,
-   641.85
+   651.93,
+   644.84
   ],
   "strong_support": 519.37
  },
  "spark": [
-  681.77,
   665.23,
   741.25,
   736.6,
@@ -557,35 +556,36 @@
   650.6,
   660.62,
   651.17,
-  649.34
+  649.34,
+  687.34
  ],
- "spark_start": "2026-09-17",
- "spark_end": "2026-12-10",
+ "spark_start": "2026-09-18",
+ "spark_end": "2026-12-11",
  "fundamental": {
   "pe_trailing": 21.423294,
   "pe_forward": 18.261444,
   "eps_trailing": 30.31,
   "eps_forward": 35.55798,
-  "stale": false,
+  "stale": true,
   "source": "yfinance"
  },
  "levels": {
-  "entry": 649.34,
-  "stop": 603.89,
-  "target": 762.97,
-  "atr_bracket": 762.97,
+  "entry": 687.34,
+  "stop": 639.23,
+  "target": 807.62,
+  "atr_bracket": 807.62,
   "measured_move": 743.75,
   "target_band": [
    743.75,
-   762.97,
-   764.83
+   764.83,
+   807.62
   ],
   "stop_pct": -7.0,
   "target_pct": 17.5,
   "rr": 2.5,
-  "atr_pct": 4.2,
-  "swing_stop": 614.31,
-  "chandelier": 601.92,
+  "atr_pct": 4.0,
+  "swing_stop": 614.28,
+  "chandelier": 612.84,
   "fib_targets": [
    734.39,
    764.83,
@@ -597,131 +597,131 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Meta Platforms (META) is Amongst the Most Promising Names Within the Trillion Dollar Club",
+   "label": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
    "value": {
-    "headline": "Meta Platforms (META) is Amongst the Most Promising Names Within the Trillion Dollar Club",
+    "headline": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796957522,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-amongst-most-025202760.html?.tsrc=rss",
+    "ts": 1797041949,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-amongst-most-025202760.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Activists invoke new U.S. law to challenge Meta’s Louisiana data centre",
+   "label": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
    "value": {
-    "headline": "Activists invoke new U.S. law to challenge Meta’s Louisiana data centre",
+    "headline": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796955549,
-    "url": "https://finance.yahoo.com/economy/policy/articles/activists-invoke-u-law-challenge-021909356.html?.tsrc=rss",
+    "ts": 1797033152,
+    "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/economy/policy/articles/activists-invoke-u-law-challenge-021909356.html?.tsrc=rss"
+     "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
+   "label": "Opinion: 21x Earnings Would Put Alphabet Stock Back at $399. Its 5-Year Average Is 22x",
    "value": {
-    "headline": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
+    "headline": "Opinion: 21x Earnings Would Put Alphabet Stock Back at $399. Its 5-Year Average Is 22x",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796950472,
-    "url": "https://www.fool.com/coverage/better-buy/2026/12/10/constellation-energy-vs-ge-vernova-which-energy-stock-comes-out-ahead/?.tsrc=rss",
+    "ts": 1797033033,
+    "url": "https://www.tikr.com/blog/opinion-21x-earnings-would-put-alphabet-stock-back-at-399-its-5-year-average-is-22x?ref=yahoofinance&tlnk=yf-261211-29p3jvq5&.tsrc=rss",
     "urls": [
-     "https://www.fool.com/coverage/better-buy/2026/12/10/constellation-energy-vs-ge-vernova-which-energy-stock-comes-out-ahead/?.tsrc=rss"
+     "https://www.tikr.com/blog/opinion-21x-earnings-would-put-alphabet-stock-back-at-399-its-5-year-average-is-22x?ref=yahoofinance&tlnk=yf-261211-29p3jvq5&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Nvidia as a Board Issue: Vinson & Elkins Partner Zach Swartz, Live at Nasdaq",
+   "label": "Is Google's Pain Meta's Gain?",
    "value": {
-    "headline": "Nvidia as a Board Issue: Vinson & Elkins Partner Zach Swartz, Live at Nasdaq",
+    "headline": "Is Google's Pain Meta's Gain?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796939804,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-issue-vinson-elkins-215644294.html?.tsrc=rss",
+    "ts": 1797033002,
+    "url": "https://www.fool.com/investing/2026/12/11/is-google-s-pain-meta-s-gain/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-issue-vinson-elkins-215644294.html?.tsrc=rss"
+     "https://www.fool.com/investing/2026/12/11/is-google-s-pain-meta-s-gain/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over?",
+   "label": "Anthropic is winning as cracks emerge in the AI boom",
    "value": {
-    "headline": "Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over?",
+    "headline": "Anthropic is winning as cracks emerge in the AI boom",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796939401,
-    "url": "https://www.fool.com/investing/2026/12/10/meta-s-2-for-1-stock-split-arrives-in-january-is-it-a-buy-before-2026-is-over/?.tsrc=rss",
+    "ts": 1797027190,
+    "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/12/10/meta-s-2-for-1-stock-split-arrives-in-january-is-it-a-buy-before-2026-is-over/?.tsrc=rss"
+     "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "label": "新聞聲量 20 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 19,
+    "headline_count": 20,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 76 分 / 10 留言",
+   "label": "HN 討論熱度 20 篇 / 239 分 / 108 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 76,
-    "comments": 10,
+    "points": 239,
+    "comments": 108,
     "n": 20,
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -736,7 +736,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

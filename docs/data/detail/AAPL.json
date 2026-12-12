@@ -1,17 +1,9 @@
 {
  "stock": "AAPL",
  "name": "蘋果",
- "price": 341.43,
- "change_pct": -3.08,
+ "price": 338.65,
+ "change_pct": -0.81,
  "ohlc": [
-  {
-   "time": "2026-09-17",
-   "o": 334.52,
-   "h": 338.08,
-   "l": 329.93,
-   "c": 336.74,
-   "v": 36700200
-  },
   {
    "time": "2026-09-18",
    "o": 337.65,
@@ -482,23 +474,30 @@
    "h": 351.78,
    "l": 340.87,
    "c": 341.43,
-   "v": 40205300
+   "v": 40286200
+  },
+  {
+   "time": "2026-12-11",
+   "o": 341.42,
+   "h": 342.35,
+   "l": 338.15,
+   "c": 338.65,
+   "v": 41301200
   }
  ],
  "sr": {
-  "price": 341.43,
+  "price": 338.65,
   "resistance": [
    342.73,
    344.01
   ],
   "support": [
-   340.56,
-   338.44
+   338.44,
+   325.56
   ],
   "strong_support": 242.57
  },
  "spark": [
-  336.74,
   335.87,
   338.72,
   339.49,
@@ -557,16 +556,17 @@
   349.46,
   354.05,
   352.27,
-  341.43
+  341.43,
+  338.65
  ],
- "spark_start": "2026-09-17",
- "spark_end": "2026-12-10",
+ "spark_start": "2026-09-18",
+ "spark_end": "2026-12-11",
  "fundamental": {
   "pe_trailing": 38.23404,
   "pe_forward": 32.292816,
   "eps_trailing": 8.93,
   "eps_forward": 10.57294,
-  "stale": false,
+  "stale": true,
   "source": "yfinance"
  },
  "levels": null,
@@ -575,132 +575,117 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "5 Biggest Companies in the World by Market Cap Heading into 2027",
+   "label": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
    "value": {
-    "headline": "5 Biggest Companies in the World by Market Cap Heading into 2027",
+    "headline": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796957157,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/5-biggest-companies-world-market-024557662.html?.tsrc=rss",
+    "ts": 1797030000,
+    "url": "https://finance.yahoo.com/video/why-hair-dryers-were-key-230000830.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/5-biggest-companies-world-market-024557662.html?.tsrc=rss"
+     "https://finance.yahoo.com/video/why-hair-dryers-were-key-230000830.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing",
+   "label": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
    "value": {
-    "headline": "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing",
+    "headline": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796952230,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-silicon-labs-012350733.html?.tsrc=rss",
+    "ts": 1797027420,
+    "url": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoins-struggles-continue-as-stock-market-sinks-8359?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-silicon-labs-012350733.html?.tsrc=rss"
+     "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoins-struggles-continue-as-stock-market-sinks-8359?.tsrc=rss"
     ]
    },
-   "severity": "info",
-   "as_of": "2026-12-11",
+   "severity": "warn",
+   "as_of": "2026-12-12",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.",
+   "label": "Anthropic is winning as cracks emerge in the AI boom",
    "value": {
-    "headline": "Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.",
+    "headline": "Anthropic is winning as cracks emerge in the AI boom",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796948402,
-    "url": "https://www.fool.com/investing/2026/12/10/warren-buffett-s-favorite-tech-stock-was-apple-here-s-what-berkshire-s-usd76-billion-stake-says-heading-into-2027/?.tsrc=rss",
+    "ts": 1797027190,
+    "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/12/10/warren-buffett-s-favorite-tech-stock-was-apple-here-s-what-berkshire-s-usd76-billion-stake-says-heading-into-2027/?.tsrc=rss"
+     "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "The Walton Family’s Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From ",
+   "label": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
    "value": {
-    "headline": "The Walton Family’s Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From the Prior Quarter",
+    "headline": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796934787,
-    "url": "https://247wallst.com/investing/2026/12/10/the-walton-familys-walton-investment-team-reported-a-6-5-billion-13f-portfolio-across-just-23-positions-up-4-6-from-the-prior-quarter/?.tsrc=rss",
+    "ts": 1797023520,
+    "url": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/2026/12/10/the-walton-familys-walton-investment-team-reported-a-6-5-billion-13f-portfolio-across-just-23-positions-up-4-6-from-the-prior-quarter/?.tsrc=rss"
+     "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "How the Fed just crushed the stock market",
+   "label": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
    "value": {
-    "headline": "How the Fed just crushed the stock market",
+    "headline": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796934570,
-    "url": "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html?.tsrc=rss",
+    "ts": 1797021565,
+    "url": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html?.tsrc=rss"
+     "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 17 則（最高 1 來源確認）",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 17,
+    "headline_count": 18,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  },
-  {
-   "source": "hackernews",
-   "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 205 分 / 175 留言",
-   "value": {
-    "metric": "hn_buzz",
-    "points": 205,
-    "comments": 175,
-    "n": 20,
-    "window_hours": 72
-   },
-   "severity": "info",
-   "as_of": "2026-12-11",
-   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
    "source": "sec_ftd",
@@ -714,7 +699,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

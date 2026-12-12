@@ -1,17 +1,9 @@
 {
  "stock": "MSFT",
- "name": "微軟",
- "price": 441.6,
- "change_pct": -3.56,
+ "name": "Microsoft Corporation - Common Stock",
+ "price": 439.91,
+ "change_pct": -0.38,
  "ohlc": [
-  {
-   "time": "2026-09-17",
-   "o": 496.84,
-   "h": 500.5,
-   "l": 492.22,
-   "c": 496.79,
-   "v": 17841600
-  },
   {
    "time": "2026-09-18",
    "o": 497.01,
@@ -482,23 +474,27 @@
    "h": 463.36,
    "l": 440.65,
    "c": 441.6,
-   "v": 25791000
+   "v": 25867600
+  },
+  {
+   "time": "2026-12-11",
+   "o": 436.99,
+   "h": 443.25,
+   "l": 435.7,
+   "c": 439.91,
+   "v": 26923300
   }
  ],
  "sr": {
-  "price": 441.6,
+  "price": 439.91,
   "resistance": [
-   464.55,
-   479.76
+   477.83,
+   540.25
   ],
-  "support": [
-   435.07,
-   408.96
-  ],
-  "strong_support": 347.87
+  "support": [],
+  "strong_support": 446.13
  },
  "spark": [
-  496.79,
   492.83,
   500.64,
   497.04,
@@ -557,150 +553,12 @@
   458.57,
   476.88,
   457.89,
-  441.6
+  441.6,
+  439.91
  ],
- "spark_start": "2026-09-17",
- "spark_end": "2026-12-10",
- "fundamental": {
-  "pe_trailing": 23.048018,
-  "pe_forward": 18.226988,
-  "eps_trailing": 19.16,
-  "eps_forward": 24.22781,
-  "stale": false,
-  "source": "yfinance"
- },
+ "spark_start": "2026-09-18",
+ "spark_end": "2026-12-11",
+ "fundamental": null,
  "levels": null,
- "generated_for": "detail",
- "overlays": [
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "5 Biggest Companies in the World by Market Cap Heading into 2027",
-   "value": {
-    "headline": "5 Biggest Companies in the World by Market Cap Heading into 2027",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1796957157,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/5-biggest-companies-world-market-024557662.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/5-biggest-companies-world-market-024557662.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-11",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Tech leads fresh rout across Asian markets as AI fears grow",
-   "value": {
-    "headline": "Tech leads fresh rout across Asian markets as AI fears grow",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1796956852,
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-11",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
-   "value": {
-    "headline": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1796950472,
-    "url": "https://www.fool.com/coverage/better-buy/2026/12/10/constellation-energy-vs-ge-vernova-which-energy-stock-comes-out-ahead/?.tsrc=rss",
-    "urls": [
-     "https://www.fool.com/coverage/better-buy/2026/12/10/constellation-energy-vs-ge-vernova-which-energy-stock-comes-out-ahead/?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-11",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Recession Chances for 2027 Are “Now 30%,” Double Normal, per Diane Swonk. An AI Unwind Would Hit Nvidia First",
-   "value": {
-    "headline": "Recession Chances for 2027 Are “Now 30%,” Double Normal, per Diane Swonk. An AI Unwind Would Hit Nvidia First",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1796942760,
-    "url": "https://www.tikr.com/blog/recession-chances-for-2027-are-now-30-double-normal-per-diane-swonk-an-ai-unwind-would-hit-nvidia-first?ref=yahoofinance&tlnk=yf-261210-cm9w3q84&.tsrc=rss",
-    "urls": [
-     "https://www.tikr.com/blog/recession-chances-for-2027-are-now-30-double-normal-per-diane-swonk-an-ai-unwind-would-hit-nvidia-first?ref=yahoofinance&tlnk=yf-261210-cm9w3q84&.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-11",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-   "value": {
-    "headline": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1796941575,
-    "url": "https://finance.yahoo.com/technology/ai/articles/runlayer-nabs-90m-iconiq-satya-222615548.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/runlayer-nabs-90m-iconiq-satya-222615548.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-11",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
-   "value": {
-    "headline_count": 19,
-    "max_source_count": 1,
-    "distinct_sources": [
-     "yahoo_us"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-11",
-   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  },
-  {
-   "source": "sec_ftd",
-   "kind": "chip",
-   "label": "FTD 交割失敗偏高（連續 7 個交割日）",
-   "value": {
-    "total_shares": 85918,
-    "days": 7,
-    "max_shares": 34013,
-    "persistent": true,
-    "elevated": false
-   },
-   "severity": "warn",
-   "as_of": "2026-12-11",
-   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
-  }
- ]
+ "generated_for": "detail"
 }

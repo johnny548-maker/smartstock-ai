@@ -1,17 +1,9 @@
 {
  "stock": "LSCC",
  "name": "Lattice Semiconductor",
- "price": 136.75,
- "change_pct": -1.92,
+ "price": 149.03,
+ "change_pct": 8.98,
  "ohlc": [
-  {
-   "time": "2026-09-17",
-   "o": 110.33,
-   "h": 111.99,
-   "l": 108.18,
-   "c": 108.53,
-   "v": 1218800
-  },
   {
    "time": "2026-09-18",
    "o": 110.58,
@@ -483,22 +475,29 @@
    "l": 135.87,
    "c": 136.75,
    "v": 3581500
+  },
+  {
+   "time": "2026-12-11",
+   "o": 138.5,
+   "h": 151.66,
+   "l": 136.01,
+   "c": 149.03,
+   "v": 6085300
   }
  ],
  "sr": {
-  "price": 136.75,
+  "price": 149.03,
   "resistance": [
-   137.0,
-   137.03
+   152.07,
+   155.0
   ],
   "support": [
-   129.68,
-   126.79
+   140.21,
+   129.68
   ],
   "strong_support": 34.69
  },
  "spark": [
-  108.53,
   110.96,
   117.24,
   122.53,
@@ -557,11 +556,144 @@
   139.93,
   138.87,
   139.43,
-  136.75
+  136.75,
+  149.03
  ],
- "spark_start": "2026-09-17",
- "spark_end": "2026-12-10",
+ "spark_start": "2026-09-18",
+ "spark_end": "2026-12-11",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Lattice Semiconductor (LSCC) Is Leaving the Market Behind",
+   "value": {
+    "headline": "Lattice Semiconductor (LSCC) Is Leaving the Market Behind",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797042622,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-leaving-market-023022429.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-leaving-market-023022429.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-12",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Lattice Wins 2026 Global Semiconductor Alliance Award",
+   "value": {
+    "headline": "Lattice Wins 2026 Global Semiconductor Alliance Award",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797034980,
+    "url": "https://finance.yahoo.com/technology/articles/lattice-wins-2026-global-semiconductor-002300822.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/technology/articles/lattice-wins-2026-global-semiconductor-002300822.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-12",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+   "value": {
+    "headline": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797033152,
+    "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-12",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Lattice Semiconductor Called 'Top Pick' For 2027",
+   "value": {
+    "headline": "Lattice Semiconductor Called 'Top Pick' For 2027",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797024264,
+    "url": "https://finance.yahoo.com/m/15faa098-bddd-3baf-a838-a83cab3ba086/lattice-semiconductor-called.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/m/15faa098-bddd-3baf-a838-a83cab3ba086/lattice-semiconductor-called.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-12",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Dow Jones Futures: What To Do After Nvidia Leads Market Sell-Off; Oil Prices Dive",
+   "value": {
+    "headline": "Dow Jones Futures: What To Do After Nvidia Leads Market Sell-Off; Oil Prices Dive",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796994695,
+    "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures%3A-what-to-do.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures%3A-what-to-do.html?.tsrc=rss"
+    ]
+   },
+   "severity": "warn",
+   "as_of": "2026-12-12",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 19,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-12",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 4 個交割日、累計 842,201 股交割失敗）",
+   "value": {
+    "total_shares": 842201,
+    "days": 4,
+    "max_shares": 839711,
+    "persistent": true,
+    "elevated": true
+   },
+   "severity": "warn",
+   "as_of": "2026-12-12",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }

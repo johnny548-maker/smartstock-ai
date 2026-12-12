@@ -1,17 +1,9 @@
 {
  "stock": "VRT",
  "name": "Vertiv Holdings",
- "price": 170.46,
- "change_pct": -7.87,
+ "price": 172.29,
+ "change_pct": 1.07,
  "ohlc": [
-  {
-   "time": "2026-09-17",
-   "o": 249.62,
-   "h": 252.2,
-   "l": 241.12,
-   "c": 241.36,
-   "v": 4967200
-  },
   {
    "time": "2026-09-18",
    "o": 246.06,
@@ -482,23 +474,30 @@
    "h": 185.05,
    "l": 170.1,
    "c": 170.46,
-   "v": 6015300
+   "v": 6042100
+  },
+  {
+   "time": "2026-12-11",
+   "o": 171.22,
+   "h": 173.51,
+   "l": 166.16,
+   "c": 172.29,
+   "v": 4842800
   }
  ],
  "sr": {
-  "price": 170.46,
+  "price": 172.29,
   "resistance": [
    180.59,
    183.03
   ],
   "support": [
-   169.34,
-   162.42
+   172.14,
+   170.71
   ],
   "strong_support": 53.48
  },
  "spark": [
-  241.36,
   249.26,
   250.73,
   253.32,
@@ -557,48 +556,12 @@
   174.77,
   178.85,
   185.03,
-  170.46
+  170.46,
+  172.29
  ],
- "spark_start": "2026-09-17",
- "spark_end": "2026-12-10",
+ "spark_start": "2026-09-18",
+ "spark_end": "2026-12-11",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail",
- "overlays": [
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "台股盤前/美股重挫約3%Nscale停工引爆AI融資疑慮",
-   "value": {
-    "headline": "台股盤前/美股重挫約3%Nscale停工引爆AI融資疑慮",
-    "sources": [
-     "cnyes"
-    ],
-    "source_count": 1,
-    "ts": 1796950836,
-    "url": "cnyes:6690011",
-    "urls": [
-     "cnyes:6690011"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-11",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "sentiment",
-   "label": "新聞聲量 1 則（最高 1 來源確認）",
-   "value": {
-    "headline_count": 1,
-    "max_source_count": 1,
-    "distinct_sources": [
-     "cnyes"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-11",
-   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  }
- ]
+ "generated_for": "detail"
 }
