@@ -1,17 +1,9 @@
 {
  "stock": "AMZN",
  "name": "亞馬遜",
- "price": 252.39,
- "change_pct": 1.0,
+ "price": 253.28,
+ "change_pct": 0.35,
  "ohlc": [
-  {
-   "time": "2026-09-18",
-   "o": 252.92,
-   "h": 255.43,
-   "l": 251.88,
-   "c": 253.71,
-   "v": 52274700
-  },
   {
    "time": "2026-09-21",
    "o": 256.4,
@@ -482,11 +474,19 @@
    "h": 255.9,
    "l": 250.6,
    "c": 252.39,
-   "v": 36189700
+   "v": 36229300
+  },
+  {
+   "time": "2026-12-14",
+   "o": 253.02,
+   "h": 256.49,
+   "l": 250.69,
+   "c": 253.28,
+   "v": 38298400
   }
  ],
  "sr": {
-  "price": 252.39,
+  "price": 253.28,
   "resistance": [
    255.36,
    256.18
@@ -498,7 +498,6 @@
   "strong_support": 196.0
  },
  "spark": [
-  253.71,
   258.45,
   254.98,
   249.27,
@@ -557,16 +556,17 @@
   259.43,
   257.55,
   249.89,
-  252.39
+  252.39,
+  253.28
  ],
- "spark_start": "2026-09-18",
- "spark_end": "2026-12-11",
+ "spark_start": "2026-09-21",
+ "spark_end": "2026-12-14",
  "fundamental": {
-  "pe_trailing": 19.879873,
-  "pe_forward": 22.85994,
+  "pe_trailing": 20.149563,
+  "pe_forward": 23.170057,
   "eps_trailing": 12.57,
   "eps_forward": 10.93135,
-  "stale": true,
+  "stale": false,
   "source": "yfinance"
  },
  "levels": null,
@@ -575,117 +575,132 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "MacKenzie Scott Vowed to Give ‘Until the Safe Is Empty’ as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 ",
+   "label": "Nvidia offers Amazon one-year payment window for AI chips, FT reports",
    "value": {
-    "headline": "MacKenzie Scott Vowed to Give ‘Until the Safe Is Empty’ as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here’s What Her Pace Would Have Done to a 67-Year-Old’s $1 Million",
+    "headline": "Nvidia offers Amazon one-year payment window for AI chips, FT reports",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797043620,
-    "url": "https://247wallst.com/investing/2026/12/11/mackenzie-scott-vowed-to-give-until-the-safe-is-empty-as-she-divorced-jeff-bezos-26-billion-later-she-still-has-27-billion-heres-what-her-pace-would-have-done-to-a-67-ye/?.tsrc=rss",
+    "ts": 1797316059,
+    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-offers-amazon-one-payment-062739572.html?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/2026/12/11/mackenzie-scott-vowed-to-give-until-the-safe-is-empty-as-she-divorced-jeff-bezos-26-billion-later-she-still-has-27-billion-heres-what-her-pace-would-have-done-to-a-67-ye/?.tsrc=rss"
+     "https://finance.yahoo.com/technology/ai/articles/nvidia-offers-amazon-one-payment-062739572.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-15",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
+   "label": "SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal",
    "value": {
-    "headline": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
+    "headline": "SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797041949,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html?.tsrc=rss",
+    "ts": 1797309006,
+    "url": "https://finance.yahoo.com/technology/articles/spacex-faces-fresh-competition-ex-043006534.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html?.tsrc=rss"
+     "https://finance.yahoo.com/technology/articles/spacex-faces-fresh-competition-ex-043006534.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-15",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Amazon's $5 delivery warning puts shoppers on alert",
+   "label": "5 Best Blue Chip Stocks to Buy for Next 5 Years",
    "value": {
-    "headline": "Amazon's $5 delivery warning puts shoppers on alert",
+    "headline": "5 Best Blue Chip Stocks to Buy for Next 5 Years",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797039420,
-    "url": "https://www.thestreet.com/investing/amazons-5-dollar-delivery-warning?.tsrc=rss",
+    "ts": 1797297431,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-blue-chip-stocks-011711414.html?.tsrc=rss",
     "urls": [
-     "https://www.thestreet.com/investing/amazons-5-dollar-delivery-warning?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/5-best-blue-chip-stocks-011711414.html?.tsrc=rss"
     ]
    },
-   "severity": "warn",
-   "as_of": "2026-12-12",
+   "severity": "info",
+   "as_of": "2026-12-15",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "C3.ai vs. UiPath: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+   "label": "Jim Cramer reveals painful Amazon stock mistake and 1-in-100 rule",
    "value": {
-    "headline": "C3.ai vs. UiPath: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+    "headline": "Jim Cramer reveals painful Amazon stock mistake and 1-in-100 rule",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797035383,
-    "url": "https://www.fool.com/coverage/better-buy/2026/12/11/c3-ai-vs-uipath-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+    "ts": 1797296580,
+    "url": "https://www.thestreet.com/investing/stocks/jim-cramer-reveals-painful-amazon-stock-mistake-and-1-in-100-rule?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/coverage/better-buy/2026/12/11/c3-ai-vs-uipath-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?.tsrc=rss"
+     "https://www.thestreet.com/investing/stocks/jim-cramer-reveals-painful-amazon-stock-mistake-and-1-in-100-rule?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-15",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Should Same Day Grocery Expansion Require Action From Amazon (AMZN) Investors?",
+   "label": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
    "value": {
-    "headline": "Should Same Day Grocery Expansion Require Action From Amazon (AMZN) Investors?",
+    "headline": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797030631,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/same-day-grocery-expansion-require-231031023.html?.tsrc=rss",
+    "ts": 1797293248,
+    "url": "https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/same-day-grocery-expansion-require-231031023.html?.tsrc=rss"
+     "https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-15",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "label": "新聞聲量 20 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 19,
+    "headline_count": 20,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-15",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "hackernews",
+   "kind": "sentiment",
+   "label": "HN 討論熱度 7 篇 / 64 分 / 14 留言",
+   "value": {
+    "metric": "hn_buzz",
+    "points": 64,
+    "comments": 14,
+    "n": 7,
+    "window_hours": 72
+   },
+   "severity": "info",
+   "as_of": "2026-12-15",
+   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
    "source": "sec_ftd",
@@ -699,7 +714,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-15",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

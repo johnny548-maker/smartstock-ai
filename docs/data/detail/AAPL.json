@@ -1,17 +1,9 @@
 {
  "stock": "AAPL",
  "name": "蘋果",
- "price": 338.65,
- "change_pct": -0.81,
+ "price": 332.67,
+ "change_pct": -1.77,
  "ohlc": [
-  {
-   "time": "2026-09-18",
-   "o": 337.65,
-   "h": 338.23,
-   "l": 332.28,
-   "c": 335.87,
-   "v": 86588200
-  },
   {
    "time": "2026-09-21",
    "o": 335.03,
@@ -482,23 +474,30 @@
    "h": 342.35,
    "l": 338.15,
    "c": 338.65,
-   "v": 41301200
+   "v": 41327100
+  },
+  {
+   "time": "2026-12-14",
+   "o": 339.73,
+   "h": 340.46,
+   "l": 331.28,
+   "c": 332.67,
+   "v": 46720200
   }
  ],
  "sr": {
-  "price": 338.65,
+  "price": 332.67,
   "resistance": [
-   342.73,
-   344.01
+   334.45,
+   335.96
   ],
   "support": [
-   338.44,
-   325.56
+   325.56,
+   325.08
   ],
   "strong_support": 242.57
  },
  "spark": [
-  335.87,
   338.72,
   339.49,
   336.76,
@@ -557,16 +556,17 @@
   354.05,
   352.27,
   341.43,
-  338.65
+  338.65,
+  332.67
  ],
- "spark_start": "2026-09-18",
- "spark_end": "2026-12-11",
+ "spark_start": "2026-09-21",
+ "spark_end": "2026-12-14",
  "fundamental": {
-  "pe_trailing": 38.23404,
-  "pe_forward": 32.292816,
-  "eps_trailing": 8.93,
+  "pe_trailing": 37.045662,
+  "pe_forward": 31.464287,
+  "eps_trailing": 8.98,
   "eps_forward": 10.57294,
-  "stale": true,
+  "stale": false,
   "source": "yfinance"
  },
  "levels": null,
@@ -575,101 +575,101 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
+   "label": "Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund",
    "value": {
-    "headline": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
+    "headline": "Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797030000,
-    "url": "https://finance.yahoo.com/video/why-hair-dryers-were-key-230000830.html?.tsrc=rss",
+    "ts": 1797317101,
+    "url": "https://stocktwits.com/news-articles/markets/equity/warren-buffett-will-wife-nvidia-apple-microsoft-17-million/cN5Us6nRaGk?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/video/why-hair-dryers-were-key-230000830.html?.tsrc=rss"
+     "https://stocktwits.com/news-articles/markets/equity/warren-buffett-will-wife-nvidia-apple-microsoft-17-million/cN5Us6nRaGk?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-15",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
+   "label": "蘋果衝刺服務營收 iCloud+訂閱在台納入影音與遊戲",
    "value": {
-    "headline": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
+    "headline": "蘋果衝刺服務營收 iCloud+訂閱在台納入影音與遊戲",
+    "sources": [
+     "udn"
+    ],
+    "source_count": 1,
+    "ts": 1797305833,
+    "url": "https://money.udn.com/money/story/5612/9940892",
+    "urls": [
+     "https://money.udn.com/money/story/5612/9940892"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-15",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value",
+   "value": {
+    "headline": "$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797027420,
-    "url": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoins-struggles-continue-as-stock-market-sinks-8359?.tsrc=rss",
+    "ts": 1797298411,
+    "url": "https://247wallst.com/investing/etf/2026/12/14/500000-put-into-qyld-in-2014-has-paid-out-583357-in-monthly-checks-the-shares-have-lost-a-third-of-their-value/?.tsrc=rss",
     "urls": [
-     "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoins-struggles-continue-as-stock-market-sinks-8359?.tsrc=rss"
+     "https://247wallst.com/investing/etf/2026/12/14/500000-put-into-qyld-in-2014-has-paid-out-583357-in-monthly-checks-the-shares-have-lost-a-third-of-their-value/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-15",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Ex",
+   "value": {
+    "headline": "Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797288293,
+    "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-says-us-firms-very-much-in-bed-with-china-but-pay-no-valuation-penalty-shorts-crbg-on-ai-data-center-exposure/cN5wB0KR966?.tsrc=rss",
+    "urls": [
+     "https://stocktwits.com/news-articles/markets/equity/michael-burry-says-us-firms-very-much-in-bed-with-china-but-pay-no-valuation-penalty-shorts-crbg-on-ai-data-center-exposure/cN5wB0KR966?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-15",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Dow's Rebound Fails as JPMorgan, Goldman Sachs Slump: Stock Market Today",
+   "value": {
+    "headline": "Dow's Rebound Fails as JPMorgan, Goldman Sachs Slump: Stock Market Today",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797282564,
+    "url": "https://www.kiplinger.com/investing/stocks/dows-rebound-fails-as-jpmorgan-goldman-sachs-slump-stock-market-today?.tsrc=rss",
+    "urls": [
+     "https://www.kiplinger.com/investing/stocks/dows-rebound-fails-as-jpmorgan-goldman-sachs-slump-stock-market-today?.tsrc=rss"
     ]
    },
    "severity": "warn",
-   "as_of": "2026-12-12",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Anthropic is winning as cracks emerge in the AI boom",
-   "value": {
-    "headline": "Anthropic is winning as cracks emerge in the AI boom",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797027190,
-    "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-12",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
-   "value": {
-    "headline": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797023520,
-    "url": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-12",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
-   "value": {
-    "headline": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797021565,
-    "url": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-15",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -680,12 +680,28 @@
     "headline_count": 18,
     "max_source_count": 1,
     "distinct_sources": [
+     "udn",
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-15",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "hackernews",
+   "kind": "sentiment",
+   "label": "HN 討論熱度 20 篇 / 206 分 / 94 留言",
+   "value": {
+    "metric": "hn_buzz",
+    "points": 206,
+    "comments": 94,
+    "n": 20,
+    "window_hours": 72
+   },
+   "severity": "info",
+   "as_of": "2026-12-15",
+   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
    "source": "sec_ftd",
@@ -699,7 +715,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-15",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]
