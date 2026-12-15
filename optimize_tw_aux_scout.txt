@@ -1,4 +1,6 @@
-SmartStock iteration-2 aux combo — 2026-06-22
+SmartStock iteration-2 aux combo — asof 2026-12-15
+backfill coverage (per raw panel [min..max] cached date): {'instflow': ['2012-05-02', '2026-12-11'], 'pb': ['2017-04-13', '2026-12-11'], 'yield': ['2017-04-13', '2026-12-11'], 'margin': ['2012-01-02', '2026-12-11']}
 excluded (no keyless multi-year history): margincontra, revmom, quality, size
-IC screen (search-span, floor 0.05, next-bar fill): {"instflow": 0.00022027932397480026, "value": 0.014102906752534835}
-survivors: []  | n_trials=3
+IC screen (search-span, floor 0.05, next-bar fill): {"instflow": -0.010612767794486921, "value": 0.06581130166695047}
+survivors: ['value']  | n_trials=3
+GATE pass=False dsr=0.969835458141975 spa_p=None flat_lift=None lockbox={'calmar': 0.025, 'cagr': 0.0051, 'max_dd': -0.2024}

@@ -1,10 +1,30 @@
 {
-  "asof": "2026-06-22",
-  "ic": {
-    "instflow": 0.00022027932397480026,
-    "value": 0.014102906752534835
+  "asof": "2026-12-15",
+  "backfill_coverage": {
+    "instflow": [
+      "2012-05-02",
+      "2026-12-11"
+    ],
+    "pb": [
+      "2017-04-13",
+      "2026-12-11"
+    ],
+    "yield": [
+      "2017-04-13",
+      "2026-12-11"
+    ],
+    "margin": [
+      "2012-01-02",
+      "2026-12-11"
+    ]
   },
-  "survivors": [],
+  "ic": {
+    "instflow": -0.010612767794486921,
+    "value": 0.06581130166695047
+  },
+  "survivors": [
+    "value"
+  ],
   "ic_min": 0.05,
   "n_trials": 3,
   "excluded": [
@@ -13,5 +33,152 @@
     "quality",
     "size"
   ],
-  "gate": null
+  "gate": {
+    "pass": false,
+    "n_trials": 3,
+    "dsr": 0.969835458141975,
+    "dsr_pass": true,
+    "pbo": 0.53993783993784,
+    "pbo_pass": false,
+    "pbo_status": "FAIL",
+    "spa_p": null,
+    "spa_pass": false,
+    "lockbox": {
+      "calmar": 0.025,
+      "cagr": 0.0051,
+      "max_dd": -0.2024
+    },
+    "lockbox_pass": true,
+    "flat_lift": null,
+    "flat_pass": false,
+    "n_search": 1849,
+    "n_lock": 462,
+    "sr_daily": 0.06590671102229084,
+    "skew": -1.4011269308868504,
+    "kurt": 18.96574925887991,
+    "dsr_sensitivity": {
+      "trials": [
+        {
+          "n_trials": 1,
+          "dsr": 0.9963944345578416,
+          "pass": true
+        },
+        {
+          "n_trials": 3,
+          "dsr": 0.969835458141975,
+          "pass": true
+        },
+        {
+          "n_trials": 5,
+          "dsr": 0.9401724569164923,
+          "pass": false
+        },
+        {
+          "n_trials": 10,
+          "dsr": 0.8837689902546455,
+          "pass": false
+        },
+        {
+          "n_trials": 45,
+          "dsr": 0.7147448866399997,
+          "pass": false
+        },
+        {
+          "n_trials": 100,
+          "dsr": 0.6131900096207197,
+          "pass": false
+        }
+      ],
+      "n_star": 5,
+      "threshold": 0.95,
+      "sharpe": 0.06590671102229084,
+      "n_obs": 1849,
+      "skew": -1.4011269308868504,
+      "kurt": 18.96574925887991,
+      "source": "combo"
+    },
+    "lockbox_ledger": {
+      "key": "765b4788c09b01b8eec764d48533f0826574854cb9e43142ed6c4db50cae89a4",
+      "prior_evals": 0,
+      "lockbox_reused": false,
+      "window": [
+        "2025-01-16",
+        "2026-12-14"
+      ],
+      "universe_id": "47459f657d2395d5",
+      "sleeves": [
+        "lowvol",
+        "mom",
+        "strev",
+        "value"
+      ],
+      "context": "combo",
+      "recorded": true,
+      "ledger_path": "/home/runner/work/smartstock-ai/smartstock-ai/.lockbox_ledger.json"
+    },
+    "sleeves": [
+      "lowvol",
+      "mom",
+      "strev",
+      "value"
+    ],
+    "combo_configs": {
+      "lowvol": {
+        "family": "lowvol",
+        "vol_target": false,
+        "sigma_target": null,
+        "top_n": 20,
+        "rebalance": "monthly",
+        "lookback": 60,
+        "trend_ma": null
+      },
+      "strev": {
+        "family": "strev",
+        "vol_target": false,
+        "sigma_target": null,
+        "top_n": 20,
+        "rebalance": "monthly",
+        "lookback": 21,
+        "trend_ma": null
+      },
+      "mom": {
+        "family": "mom",
+        "vol_target": true,
+        "sigma_target": 0.2,
+        "top_n": 20,
+        "rebalance": "quarterly",
+        "lookback": 126,
+        "trend_ma": null
+      },
+      "value": {
+        "family": "value",
+        "vol_target": false,
+        "sigma_target": null,
+        "top_n": 20,
+        "rebalance": "monthly",
+        "lookback": 20,
+        "trend_ma": null
+      }
+    }
+  },
+  "lockbox_ledger": {
+    "key": "765b4788c09b01b8eec764d48533f0826574854cb9e43142ed6c4db50cae89a4",
+    "prior_evals": 0,
+    "lockbox_reused": false,
+    "window": [
+      "2025-01-16",
+      "2026-12-14"
+    ],
+    "universe_id": "47459f657d2395d5",
+    "sleeves": [
+      "lowvol",
+      "mom",
+      "strev",
+      "value"
+    ],
+    "context": "combo",
+    "recorded": true,
+    "ledger_path": "/home/runner/work/smartstock-ai/smartstock-ai/.lockbox_ledger.json"
+  },
+  "lockbox_contaminated": false
 }
