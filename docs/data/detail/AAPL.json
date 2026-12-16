@@ -1,17 +1,9 @@
 {
  "stock": "AAPL",
  "name": "蘋果",
- "price": 332.67,
- "change_pct": -1.77,
+ "price": null,
+ "change_pct": null,
  "ohlc": [
-  {
-   "time": "2026-09-21",
-   "o": 335.03,
-   "h": 339.38,
-   "l": 332.8,
-   "c": 338.72,
-   "v": 34999200
-  },
   {
    "time": "2026-09-22",
    "o": 339.88,
@@ -482,23 +474,24 @@
    "h": 340.46,
    "l": 331.28,
    "c": 332.67,
-   "v": 46720200
+   "v": 46795800
+  },
+  {
+   "time": "2026-12-15",
+   "o": null,
+   "h": null,
+   "l": null,
+   "c": null,
+   "v": 39657586
   }
  ],
  "sr": {
-  "price": 332.67,
-  "resistance": [
-   334.45,
-   335.96
-  ],
-  "support": [
-   325.56,
-   325.08
-  ],
+  "price": null,
+  "resistance": [],
+  "support": [],
   "strong_support": 242.57
  },
  "spark": [
-  338.72,
   339.49,
   336.76,
   335.66,
@@ -557,16 +550,17 @@
   352.27,
   341.43,
   338.65,
-  332.67
+  332.67,
+  null
  ],
- "spark_start": "2026-09-21",
- "spark_end": "2026-12-14",
+ "spark_start": "2026-09-22",
+ "spark_end": "2026-12-15",
  "fundamental": {
   "pe_trailing": 37.045662,
   "pe_forward": 31.464287,
   "eps_trailing": 8.98,
   "eps_forward": 10.57294,
-  "stale": false,
+  "stale": true,
   "source": "yfinance"
  },
  "levels": null,
@@ -575,101 +569,101 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund",
+   "label": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
    "value": {
-    "headline": "Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund",
+    "headline": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797317101,
-    "url": "https://stocktwits.com/news-articles/markets/equity/warren-buffett-will-wife-nvidia-apple-microsoft-17-million/cN5Us6nRaGk?.tsrc=rss",
+    "ts": 1797384604,
+    "url": "https://finance.yahoo.com/technology/articles/ai-boom-unexpected-casualty-affordable-013004652.html?.tsrc=rss",
     "urls": [
-     "https://stocktwits.com/news-articles/markets/equity/warren-buffett-will-wife-nvidia-apple-microsoft-17-million/cN5Us6nRaGk?.tsrc=rss"
+     "https://finance.yahoo.com/technology/articles/ai-boom-unexpected-casualty-affordable-013004652.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "蘋果衝刺服務營收 iCloud+訂閱在台納入影音與遊戲",
+   "label": "Apple CEO John Ternus meets Kevin Sinfield, the man pushing his products to their extremes",
    "value": {
-    "headline": "蘋果衝刺服務營收 iCloud+訂閱在台納入影音與遊戲",
+    "headline": "Apple CEO John Ternus meets Kevin Sinfield, the man pushing his products to their extremes",
     "sources": [
-     "udn"
+     "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797305833,
-    "url": "https://money.udn.com/money/story/5612/9940892",
+    "ts": 1797382661,
+    "url": "https://www.independent.co.uk/tech/apple-john-ternus-ceo-kevin-sinfield-watch-b3103413.html?.tsrc=rss",
     "urls": [
-     "https://money.udn.com/money/story/5612/9940892"
+     "https://www.independent.co.uk/tech/apple-john-ternus-ceo-kevin-sinfield-watch-b3103413.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value",
+   "label": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
    "value": {
-    "headline": "$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value",
+    "headline": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797298411,
-    "url": "https://247wallst.com/investing/etf/2026/12/14/500000-put-into-qyld-in-2014-has-paid-out-583357-in-monthly-checks-the-shares-have-lost-a-third-of-their-value/?.tsrc=rss",
+    "ts": 1797375600,
+    "url": "https://finance.yahoo.com/media-advertising/articles/world-brand-lab-releases-2026-230000405.html?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/etf/2026/12/14/500000-put-into-qyld-in-2014-has-paid-out-583357-in-monthly-checks-the-shares-have-lost-a-third-of-their-value/?.tsrc=rss"
+     "https://finance.yahoo.com/media-advertising/articles/world-brand-lab-releases-2026-230000405.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Ex",
+   "label": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
    "value": {
-    "headline": "Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
+    "headline": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797288293,
-    "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-says-us-firms-very-much-in-bed-with-china-but-pay-no-valuation-penalty-shorts-crbg-on-ai-data-center-exposure/cN5wB0KR966?.tsrc=rss",
+    "ts": 1797372735,
+    "url": "https://finance.yahoo.com/video/openai-impresses-with-release-of-skydive-ai-build-out-spending-not-over-for-oracle-221215985.html?.tsrc=rss",
     "urls": [
-     "https://stocktwits.com/news-articles/markets/equity/michael-burry-says-us-firms-very-much-in-bed-with-china-but-pay-no-valuation-penalty-shorts-crbg-on-ai-data-center-exposure/cN5wB0KR966?.tsrc=rss"
+     "https://finance.yahoo.com/video/openai-impresses-with-release-of-skydive-ai-build-out-spending-not-over-for-oracle-221215985.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Dow's Rebound Fails as JPMorgan, Goldman Sachs Slump: Stock Market Today",
+   "label": "Why Apple Stock Is Set to Deliver Solid Gains in 2027",
    "value": {
-    "headline": "Dow's Rebound Fails as JPMorgan, Goldman Sachs Slump: Stock Market Today",
+    "headline": "Why Apple Stock Is Set to Deliver Solid Gains in 2027",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797282564,
-    "url": "https://www.kiplinger.com/investing/stocks/dows-rebound-fails-as-jpmorgan-goldman-sachs-slump-stock-market-today?.tsrc=rss",
+    "ts": 1797372324,
+    "url": "https://www.barchart.com/story/news/9299629/why-apple-stock-is-set-to-deliver-solid-gains-in-2027?.tsrc=rss",
     "urls": [
-     "https://www.kiplinger.com/investing/stocks/dows-rebound-fails-as-jpmorgan-goldman-sachs-slump-stock-market-today?.tsrc=rss"
+     "https://www.barchart.com/story/news/9299629/why-apple-stock-is-set-to-deliver-solid-gains-in-2027?.tsrc=rss"
     ]
    },
-   "severity": "warn",
-   "as_of": "2026-12-15",
+   "severity": "info",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -680,27 +674,26 @@
     "headline_count": 18,
     "max_source_count": 1,
     "distinct_sources": [
-     "udn",
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 206 分 / 94 留言",
+   "label": "HN 討論熱度 20 篇 / 2253 分 / 1155 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 206,
-    "comments": 94,
+    "points": 2253,
+    "comments": 1155,
     "n": 20,
     "window_hours": 72
    },
-   "severity": "info",
-   "as_of": "2026-12-15",
+   "severity": "warn",
+   "as_of": "2026-12-16",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -715,7 +708,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

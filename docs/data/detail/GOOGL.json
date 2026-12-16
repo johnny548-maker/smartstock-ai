@@ -1,25 +1,9 @@
 {
  "stock": "GOOGL",
  "name": "Alphabet",
- "price": 268.85,
- "change_pct": -1.15,
+ "price": null,
+ "change_pct": null,
  "ohlc": [
-  {
-   "time": "2026-09-18",
-   "o": 357.03,
-   "h": 359.16,
-   "l": 348.18,
-   "c": 349.27,
-   "v": 47631800
-  },
-  {
-   "time": "2026-09-21",
-   "o": 350.37,
-   "h": 357.33,
-   "l": 348.83,
-   "c": 354.7,
-   "v": 30455400
-  },
   {
    "time": "2026-09-22",
    "o": 357.37,
@@ -482,23 +466,32 @@
    "h": 269.72,
    "l": 262.07,
    "c": 268.85,
-   "v": 44794600
+   "v": 44905100
+  },
+  {
+   "time": "2026-12-14",
+   "o": 270.0,
+   "h": 275.28,
+   "l": 266.57,
+   "c": 266.59,
+   "v": 33529600
+  },
+  {
+   "time": "2026-12-15",
+   "o": null,
+   "h": null,
+   "l": null,
+   "c": null,
+   "v": 29540183
   }
  ],
  "sr": {
-  "price": 268.85,
-  "resistance": [
-   295.2,
-   296.26
-  ],
-  "support": [
-   262.53
-  ],
+  "price": null,
+  "resistance": [],
+  "support": [],
   "strong_support": 262.53
  },
  "spark": [
-  349.27,
-  354.7,
   350.89,
   337.57,
   342.1,
@@ -556,14 +549,16 @@
   284.55,
   282.54,
   271.98,
-  268.85
+  268.85,
+  266.59,
+  null
  ],
- "spark_start": "2026-09-18",
- "spark_end": "2026-12-11",
+ "spark_start": "2026-09-22",
+ "spark_end": "2026-12-15",
  "fundamental": {
-  "pe_trailing": 14.194826,
-  "pe_forward": 17.449646,
-  "eps_trailing": 18.94,
+  "pe_trailing": 13.711227,
+  "pe_forward": 17.042044,
+  "eps_trailing": 19.15,
   "eps_forward": 15.40719,
   "stale": false,
   "source": "yfinance"
@@ -574,101 +569,101 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
+   "label": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $4",
    "value": {
-    "headline": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
+    "headline": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797041949,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html?.tsrc=rss",
+    "ts": 1797385599,
+    "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-musk-spacex-beat-openai-anthropic-google-42-trillion-sales/cN56sEiRaRc?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html?.tsrc=rss"
+     "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-musk-spacex-beat-openai-anthropic-google-42-trillion-sales/cN56sEiRaRc?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Opinion: 21x Earnings Would Put Alphabet Stock Back at $399. Its 5-Year Average Is 22x",
+   "label": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
    "value": {
-    "headline": "Opinion: 21x Earnings Would Put Alphabet Stock Back at $399. Its 5-Year Average Is 22x",
+    "headline": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797033033,
-    "url": "https://www.tikr.com/blog/opinion-21x-earnings-would-put-alphabet-stock-back-at-399-its-5-year-average-is-22x?ref=yahoofinance&tlnk=yf-261211-29p3jvq5&.tsrc=rss",
+    "ts": 1797381114,
+    "url": "https://www.thestreet.com/investing/buy-alphabet-micron-5-stocks-to-consider-after-the-ai-sell-off?.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/opinion-21x-earnings-would-put-alphabet-stock-back-at-399-its-5-year-average-is-22x?ref=yahoofinance&tlnk=yf-261211-29p3jvq5&.tsrc=rss"
+     "https://www.thestreet.com/investing/buy-alphabet-micron-5-stocks-to-consider-after-the-ai-sell-off?.tsrc=rss"
     ]
    },
-   "severity": "info",
-   "as_of": "2026-12-12",
+   "severity": "warn",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Is Google's Pain Meta's Gain?",
+   "label": "What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?",
    "value": {
-    "headline": "Is Google's Pain Meta's Gain?",
+    "headline": "What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797033002,
-    "url": "https://www.fool.com/investing/2026/12/11/is-google-s-pain-meta-s-gain/?.tsrc=rss",
+    "ts": 1797380192,
+    "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-signaling-ai-infrastructure-001632398.html?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/12/11/is-google-s-pain-meta-s-gain/?.tsrc=rss"
+     "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-signaling-ai-infrastructure-001632398.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong",
+   "label": "Kitchen Remodeler in Austin, Together Design & Build, Achieves a Five-Star Google Rating, Reinforcing Its Reputation Amo",
    "value": {
-    "headline": "Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong",
+    "headline": "Kitchen Remodeler in Austin, Together Design & Build, Achieves a Five-Star Google Rating, Reinforcing Its Reputation Among Austin Homeowners",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797028920,
-    "url": "https://www.coinage.media/2026/bill-gates-just-said-ai-broke-bitcoins-algorithm-heres-why-thats-wrong?.tsrc=rss",
+    "ts": 1797378900,
+    "url": "https://finance.yahoo.com/real-estate/articles/kitchen-remodeler-austin-together-design-235500958.html?.tsrc=rss",
     "urls": [
-     "https://www.coinage.media/2026/bill-gates-just-said-ai-broke-bitcoins-algorithm-heres-why-thats-wrong?.tsrc=rss"
+     "https://finance.yahoo.com/real-estate/articles/kitchen-remodeler-austin-together-design-235500958.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Anthropic is winning as cracks emerge in the AI boom",
+   "label": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
    "value": {
-    "headline": "Anthropic is winning as cracks emerge in the AI boom",
+    "headline": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797027190,
-    "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html?.tsrc=rss",
+    "ts": 1797375600,
+    "url": "https://finance.yahoo.com/media-advertising/articles/world-brand-lab-releases-2026-230000405.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html?.tsrc=rss"
+     "https://finance.yahoo.com/media-advertising/articles/world-brand-lab-releases-2026-230000405.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -683,22 +678,22 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-16",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 112 分 / 32 留言",
+   "label": "HN 討論熱度 20 篇 / 432 分 / 190 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 112,
-    "comments": 32,
+    "points": 432,
+    "comments": 190,
     "n": 20,
     "window_hours": 72
    },
-   "severity": "info",
-   "as_of": "2026-12-12",
+   "severity": "warn",
+   "as_of": "2026-12-16",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -713,7 +708,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-16",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

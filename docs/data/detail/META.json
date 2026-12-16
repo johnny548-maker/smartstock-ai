@@ -1,17 +1,9 @@
 {
  "stock": "META",
  "name": "Meta",
- "price": 659.14,
- "change_pct": -4.03,
+ "price": null,
+ "change_pct": null,
  "ohlc": [
-  {
-   "time": "2026-09-21",
-   "o": 679.78,
-   "h": 752.42,
-   "l": 679.08,
-   "c": 740.68,
-   "v": 48720500
-  },
   {
    "time": "2026-09-22",
    "o": 730.84,
@@ -482,23 +474,24 @@
    "h": 692.65,
    "l": 657.19,
    "c": 659.14,
-   "v": 16369000
+   "v": 16389400
+  },
+  {
+   "time": "2026-12-15",
+   "o": null,
+   "h": null,
+   "l": null,
+   "c": null,
+   "v": 11810259
   }
  ],
  "sr": {
-  "price": 659.14,
-  "resistance": [
-   661.14,
-   663.3
-  ],
-  "support": [
-   651.43,
-   644.35
-  ],
+  "price": null,
+  "resistance": [],
+  "support": [],
   "strong_support": 518.97
  },
  "spark": [
-  740.68,
   736.04,
   743.53,
   777.0,
@@ -557,172 +550,150 @@
   650.67,
   648.84,
   686.82,
-  659.14
+  659.14,
+  null
  ],
- "spark_start": "2026-09-21",
- "spark_end": "2026-12-14",
+ "spark_start": "2026-09-22",
+ "spark_end": "2026-12-15",
  "fundamental": {
   "pe_trailing": 22.488571,
   "pe_forward": 18.537048,
   "eps_trailing": 29.31,
   "eps_forward": 35.55798,
-  "stale": false,
+  "stale": true,
   "source": "yfinance"
  },
- "levels": {
-  "entry": 659.14,
-  "stop": 613.0,
-  "target": 774.49,
-  "atr_bracket": 774.49,
-  "measured_move": 743.18,
-  "target_band": [
-   743.18,
-   764.25,
-   774.49
-  ],
-  "stop_pct": -7.0,
-  "target_pct": 17.5,
-  "rr": 2.5,
-  "atr_pct": 4.1,
-  "swing_stop": 613.94,
-  "chandelier": 615.5,
-  "fib_targets": [
-   733.83,
-   764.25,
-   797.84
-  ]
- },
+ "levels": null,
  "generated_for": "detail",
  "overlays": [
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Muse AI「管太寬」?Meta 提五招 建議用戶先檢視設定才代理",
+   "label": "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
    "value": {
-    "headline": "Muse AI「管太寬」?Meta 提五招 建議用戶先檢視設定才代理",
+    "headline": "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
     "sources": [
-     "udn"
+     "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797317965,
-    "url": "https://money.udn.com/money/story/5612/9941459",
+    "ts": 1797390180,
+    "url": "https://www.thestreet.com/technology/anthropic-ceo-has-a-warning-for-jensen-huang-and-mark-zuckerberg?.tsrc=rss",
     "urls": [
-     "https://money.udn.com/money/story/5612/9941459"
+     "https://www.thestreet.com/technology/anthropic-ceo-has-a-warning-for-jensen-huang-and-mark-zuckerberg?.tsrc=rss"
     ]
    },
-   "severity": "info",
-   "as_of": "2026-12-15",
+   "severity": "warn",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Nvidia offers Amazon one-year payment window for AI chips, FT reports",
+   "label": "Amazon & Meta shares could rise before their free cash flow rebounds",
    "value": {
-    "headline": "Nvidia offers Amazon one-year payment window for AI chips, FT reports",
+    "headline": "Amazon & Meta shares could rise before their free cash flow rebounds",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797316059,
-    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-offers-amazon-one-payment-062739572.html?.tsrc=rss",
+    "ts": 1797389801,
+    "url": "https://www.thestreet.com/investing/amazon-meta-shares-could-rise-before-their-free-cash-flow-rebounds?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/nvidia-offers-amazon-one-payment-062739572.html?.tsrc=rss"
+     "https://www.thestreet.com/investing/amazon-meta-shares-could-rise-before-their-free-cash-flow-rebounds?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "OpenAI Taps Chinese Ad Firms to Boost Revenue Ahead of IPO",
+   "label": "BSH Home Appliances, Hong Kong Finance, QV Skincare, and Omnichat Showcased Agentic AI via business messaging for Future",
    "value": {
-    "headline": "OpenAI Taps Chinese Ad Firms to Boost Revenue Ahead of IPO",
+    "headline": "BSH Home Appliances, Hong Kong Finance, QV Skincare, and Omnichat Showcased Agentic AI via business messaging for Future Customer Experience",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797307203,
-    "url": "https://finance.yahoo.com/media-advertising/articles/openai-taps-chinese-ad-firms-040003128.html?.tsrc=rss",
+    "ts": 1797382080,
+    "url": "https://finance.yahoo.com/technology/ai/articles/bsh-home-appliances-hong-kong-004800000.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/media-advertising/articles/openai-taps-chinese-ad-firms-040003128.html?.tsrc=rss"
+     "https://finance.yahoo.com/technology/ai/articles/bsh-home-appliances-hong-kong-004800000.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Google and Meta Still Need Oracle’s GPUs: Oracle Co-CEO Says ‘Sharing That Kind of Buffer’ Beats Building for Peak Deman",
+   "label": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
    "value": {
-    "headline": "Google and Meta Still Need Oracle’s GPUs: Oracle Co-CEO Says ‘Sharing That Kind of Buffer’ Beats Building for Peak Demand",
+    "headline": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797303905,
-    "url": "https://finance.yahoo.com/technology/ai/articles/google-meta-still-oracle-gpus-030505017.html?.tsrc=rss",
+    "ts": 1797375056,
+    "url": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9&.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/google-meta-still-oracle-gpus-030505017.html?.tsrc=rss"
+     "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "In August, Oracle Was the Smallest AI Spender. It Just Doubled the Spending Pace.",
+   "label": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wro",
    "value": {
-    "headline": "In August, Oracle Was the Smallest AI Spender. It Just Doubled the Spending Pace.",
+    "headline": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797302341,
-    "url": "https://www.fool.com/investing/2026/12/14/in-august-oracle-was-the-smallest-ai-spender-it-just-doubled-the-spending-pace/?.tsrc=rss",
+    "ts": 1797374356,
+    "url": "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23&.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/12/14/in-august-oracle-was-the-smallest-ai-spender-it-just-doubled-the-spending-pace/?.tsrc=rss"
+     "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 19,
+    "headline_count": 18,
     "max_source_count": 1,
     "distinct_sources": [
-     "udn",
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 72 分 / 29 留言",
+   "label": "HN 討論熱度 20 篇 / 184 分 / 74 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 72,
-    "comments": 29,
+    "points": 184,
+    "comments": 74,
     "n": 20,
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -737,7 +708,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

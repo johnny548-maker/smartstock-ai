@@ -1,25 +1,9 @@
 {
  "stock": "MSFT",
- "name": "Microsoft Corporation - Common Stock",
- "price": 439.91,
- "change_pct": -0.38,
+ "name": "微軟",
+ "price": null,
+ "change_pct": null,
  "ohlc": [
-  {
-   "time": "2026-09-18",
-   "o": 497.01,
-   "h": 497.69,
-   "l": 490.15,
-   "c": 492.83,
-   "v": 39622300
-  },
-  {
-   "time": "2026-09-21",
-   "o": 494.0,
-   "h": 500.9,
-   "l": 490.38,
-   "c": 500.64,
-   "v": 27959900
-  },
   {
    "time": "2026-09-22",
    "o": 506.34,
@@ -482,21 +466,32 @@
    "h": 443.25,
    "l": 435.7,
    "c": 439.91,
-   "v": 26923300
+   "v": 26942600
+  },
+  {
+   "time": "2026-12-14",
+   "o": 441.0,
+   "h": 443.05,
+   "l": 427.95,
+   "c": 428.19,
+   "v": 27137700
+  },
+  {
+   "time": "2026-12-15",
+   "o": null,
+   "h": null,
+   "l": null,
+   "c": null,
+   "v": 30524685
   }
  ],
  "sr": {
-  "price": 439.91,
-  "resistance": [
-   477.83,
-   540.25
-  ],
+  "price": null,
+  "resistance": [],
   "support": [],
-  "strong_support": 446.13
+  "strong_support": 347.87
  },
  "spark": [
-  492.83,
-  500.64,
   497.04,
   499.62,
   496.97,
@@ -554,11 +549,166 @@
   476.88,
   457.89,
   441.6,
-  439.91
+  439.91,
+  428.19,
+  null
  ],
- "spark_start": "2026-09-18",
- "spark_end": "2026-12-11",
- "fundamental": null,
- "levels": null,
- "generated_for": "detail"
+ "spark_start": "2026-09-22",
+ "spark_end": "2026-12-15",
+ "fundamental": {
+  "pe_trailing": 22.039665,
+  "pe_forward": 17.429558,
+  "eps_trailing": 19.16,
+  "eps_forward": 24.22781,
+  "stale": false,
+  "source": "yfinance"
+ },
+ "levels": {
+  "entry": null,
+  "stop": null,
+  "target": null,
+  "atr_bracket": null,
+  "measured_move": null,
+  "target_band": [],
+  "stop_pct": null,
+  "target_pct": null,
+  "rr": 2.5,
+  "atr_pct": null,
+  "swing_stop": null,
+  "chandelier": null,
+  "fib_targets": []
+ },
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Anthony Pompliano Says Government’s Free Money Is Making College, Food, Housing Expensive",
+   "value": {
+    "headline": "Anthony Pompliano Says Government’s Free Money Is Making College, Food, Housing Expensive",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797381005,
+    "url": "https://finance.yahoo.com/economy/policy/articles/anthony-pompliano-says-government-free-003005119.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/economy/policy/articles/anthony-pompliano-says-government-free-003005119.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-16",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "3 AI Stocks With Revenue Growth Up To 35%",
+   "value": {
+    "headline": "3 AI Stocks With Revenue Growth Up To 35%",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797380147,
+    "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-001547647.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-001547647.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-16",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
+   "value": {
+    "headline": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797375600,
+    "url": "https://finance.yahoo.com/media-advertising/articles/world-brand-lab-releases-2026-230000405.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/media-advertising/articles/world-brand-lab-releases-2026-230000405.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-16",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wro",
+   "value": {
+    "headline": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797374356,
+    "url": "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23&.tsrc=rss",
+    "urls": [
+     "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23&.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-16",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
+   "value": {
+    "headline": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797373800,
+    "url": "https://beincrypto.com/jpmorgan-microsoft-stock-focus-list-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+    "urls": [
+     "https://beincrypto.com/jpmorgan-microsoft-stock-focus-list-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+    ]
+   },
+   "severity": "warn",
+   "as_of": "2026-12-16",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 19,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-16",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 7 個交割日）",
+   "value": {
+    "total_shares": 85918,
+    "days": 7,
+    "max_shares": 34013,
+    "persistent": true,
+    "elevated": false
+   },
+   "severity": "warn",
+   "as_of": "2026-12-16",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }

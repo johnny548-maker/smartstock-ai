@@ -1,17 +1,9 @@
 {
  "stock": "AMZN",
  "name": "亞馬遜",
- "price": 253.28,
- "change_pct": 0.35,
+ "price": null,
+ "change_pct": null,
  "ohlc": [
-  {
-   "time": "2026-09-21",
-   "o": 256.4,
-   "h": 259.49,
-   "l": 253.6,
-   "c": 258.45,
-   "v": 42979400
-  },
   {
    "time": "2026-09-22",
    "o": 255.11,
@@ -482,23 +474,24 @@
    "h": 256.49,
    "l": 250.69,
    "c": 253.28,
-   "v": 38298400
+   "v": 38395900
+  },
+  {
+   "time": "2026-12-15",
+   "o": null,
+   "h": null,
+   "l": null,
+   "c": null,
+   "v": 37150929
   }
  ],
  "sr": {
-  "price": 253.28,
-  "resistance": [
-   255.36,
-   256.18
-  ],
-  "support": [
-   251.93,
-   248.6
-  ],
+  "price": null,
+  "resistance": [],
+  "support": [],
   "strong_support": 196.0
  },
  "spark": [
-  258.45,
   254.98,
   249.27,
   249.38,
@@ -557,16 +550,17 @@
   257.55,
   249.89,
   252.39,
-  253.28
+  253.28,
+  null
  ],
- "spark_start": "2026-09-21",
- "spark_end": "2026-12-14",
+ "spark_start": "2026-09-22",
+ "spark_end": "2026-12-15",
  "fundamental": {
   "pe_trailing": 20.149563,
   "pe_forward": 23.170057,
   "eps_trailing": 12.57,
   "eps_forward": 10.93135,
-  "stale": false,
+  "stale": true,
   "source": "yfinance"
  },
  "levels": null,
@@ -575,131 +569,131 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Nvidia offers Amazon one-year payment window for AI chips, FT reports",
+   "label": "Amazon & Meta shares could rise before their free cash flow rebounds",
    "value": {
-    "headline": "Nvidia offers Amazon one-year payment window for AI chips, FT reports",
+    "headline": "Amazon & Meta shares could rise before their free cash flow rebounds",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797316059,
-    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-offers-amazon-one-payment-062739572.html?.tsrc=rss",
+    "ts": 1797389801,
+    "url": "https://www.thestreet.com/investing/amazon-meta-shares-could-rise-before-their-free-cash-flow-rebounds?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/nvidia-offers-amazon-one-payment-062739572.html?.tsrc=rss"
+     "https://www.thestreet.com/investing/amazon-meta-shares-could-rise-before-their-free-cash-flow-rebounds?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal",
+   "label": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
    "value": {
-    "headline": "SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal",
+    "headline": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797309006,
-    "url": "https://finance.yahoo.com/technology/articles/spacex-faces-fresh-competition-ex-043006534.html?.tsrc=rss",
+    "ts": 1797378490,
+    "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-reportedly-sweetens-payment-financing-terms-for-major-us-cloud-buyers-amid-chip-export-shifts/cN5ySalRab6?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/articles/spacex-faces-fresh-competition-ex-043006534.html?.tsrc=rss"
+     "https://stocktwits.com/news-articles/markets/equity/nvidia-reportedly-sweetens-payment-financing-terms-for-major-us-cloud-buyers-amid-chip-export-shifts/cN5ySalRab6?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "5 Best Blue Chip Stocks to Buy for Next 5 Years",
+   "label": "TEAMSTERS TO RALLY AT NEW YORK CITY HALL AHEAD OF DELIVERY PROTECTION ACT VOTE",
    "value": {
-    "headline": "5 Best Blue Chip Stocks to Buy for Next 5 Years",
+    "headline": "TEAMSTERS TO RALLY AT NEW YORK CITY HALL AHEAD OF DELIVERY PROTECTION ACT VOTE",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797297431,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-blue-chip-stocks-011711414.html?.tsrc=rss",
+    "ts": 1797376080,
+    "url": "https://finance.yahoo.com/economy/policy/articles/teamsters-rally-york-city-hall-230800686.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/5-best-blue-chip-stocks-011711414.html?.tsrc=rss"
+     "https://finance.yahoo.com/economy/policy/articles/teamsters-rally-york-city-hall-230800686.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Jim Cramer reveals painful Amazon stock mistake and 1-in-100 rule",
+   "label": "Amazon’s 30-Minute Delivery Service Spreads to 300+ US Cities",
    "value": {
-    "headline": "Jim Cramer reveals painful Amazon stock mistake and 1-in-100 rule",
+    "headline": "Amazon’s 30-Minute Delivery Service Spreads to 300+ US Cities",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797296580,
-    "url": "https://www.thestreet.com/investing/stocks/jim-cramer-reveals-painful-amazon-stock-mistake-and-1-in-100-rule?.tsrc=rss",
+    "ts": 1797376025,
+    "url": "https://wwd.com/sourcing-journal/logistics/amazon-now-30-minute-delivery-300-us-cities-same-day-shipping-1239500813/?.tsrc=rss",
     "urls": [
-     "https://www.thestreet.com/investing/stocks/jim-cramer-reveals-painful-amazon-stock-mistake-and-1-in-100-rule?.tsrc=rss"
+     "https://wwd.com/sourcing-journal/logistics/amazon-now-30-minute-delivery-300-us-cities-same-day-shipping-1239500813/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
+   "label": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
    "value": {
-    "headline": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
+    "headline": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797293248,
-    "url": "https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/?.tsrc=rss",
+    "ts": 1797375056,
+    "url": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9&.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/?.tsrc=rss"
+     "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 20 則（最高 1 來源確認）",
+   "label": "新聞聲量 16 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 20,
+    "headline_count": 16,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 7 篇 / 64 分 / 14 留言",
+   "label": "HN 討論熱度 7 篇 / 68 分 / 17 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 64,
-    "comments": 14,
+    "points": 68,
+    "comments": 17,
     "n": 7,
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -714,7 +708,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

@@ -5,54 +5,6 @@
  "change_pct": null,
  "ohlc": [
   {
-   "time": "2026-09-14",
-   "o": 210.9,
-   "h": 212.43,
-   "l": 208.6,
-   "c": 210.62,
-   "v": 132267200
-  },
-  {
-   "time": "2026-09-15",
-   "o": 213.04,
-   "h": 213.6,
-   "l": 210.82,
-   "c": 211.83,
-   "v": 88059700
-  },
-  {
-   "time": "2026-09-16",
-   "o": 213.8,
-   "h": 216.41,
-   "l": 212.16,
-   "c": 213.56,
-   "v": 96563600
-  },
-  {
-   "time": "2026-09-17",
-   "o": 218.03,
-   "h": 219.56,
-   "l": 216.8,
-   "c": 218.99,
-   "v": 94191300
-  },
-  {
-   "time": "2026-09-18",
-   "o": 219.0,
-   "h": 222.37,
-   "l": 217.68,
-   "c": 221.92,
-   "v": 190287400
-  },
-  {
-   "time": "2026-09-21",
-   "o": 222.58,
-   "h": 228.14,
-   "l": 221.21,
-   "c": 227.02,
-   "v": 109806100
-  },
-  {
    "time": "2026-09-22",
    "o": 226.49,
    "h": 229.61,
@@ -474,15 +426,63 @@
    "h": 141.18,
    "l": 136.51,
    "c": 138.81,
-   "v": 341870600
+   "v": 345830900
   },
   {
    "time": "2026-12-07",
+   "o": 129.68,
+   "h": 132.46,
+   "l": 126.54,
+   "c": 130.87,
+   "v": 330417400
+  },
+  {
+   "time": "2026-12-08",
+   "o": 130.77,
+   "h": 132.93,
+   "l": 128.75,
+   "c": 129.86,
+   "v": 232135800
+  },
+  {
+   "time": "2026-12-09",
+   "o": 129.96,
+   "h": 134.39,
+   "l": 128.76,
+   "c": 132.82,
+   "v": 274179900
+  },
+  {
+   "time": "2026-12-10",
+   "o": 130.74,
+   "h": 132.89,
+   "l": 125.08,
+   "c": 125.57,
+   "v": 269026700
+  },
+  {
+   "time": "2026-12-11",
+   "o": 125.35,
+   "h": 128.92,
+   "l": 123.88,
+   "c": 127.53,
+   "v": 273610100
+  },
+  {
+   "time": "2026-12-14",
+   "o": 127.31,
+   "h": 129.67,
+   "l": 123.54,
+   "c": 123.62,
+   "v": 213261600
+  },
+  {
+   "time": "2026-12-15",
    "o": null,
    "h": null,
    "l": null,
    "c": null,
-   "v": 327375715
+   "v": 296020776
   }
  ],
  "sr": {
@@ -492,12 +492,6 @@
   "strong_support": 124.3
  },
  "spark": [
-  210.62,
-  211.83,
-  213.56,
-  218.99,
-  221.92,
-  227.02,
   228.5,
   225.15,
   224.22,
@@ -551,15 +545,21 @@
   151.72,
   150.57,
   138.81,
+  130.87,
+  129.86,
+  132.82,
+  125.57,
+  127.53,
+  123.62,
   null
  ],
- "spark_start": "2026-09-14",
- "spark_end": "2026-12-07",
+ "spark_start": "2026-09-22",
+ "spark_end": "2026-12-15",
  "fundamental": {
-  "pe_trailing": 14.056927,
-  "pe_forward": 7.881228,
+  "pe_trailing": 12.805585,
+  "pe_forward": 7.1722364,
   "eps_trailing": 9.31,
-  "eps_forward": 16.60528,
+  "eps_forward": 16.62243,
   "stale": false,
   "source": "yfinance"
  },
@@ -569,117 +569,132 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+   "label": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100.",
    "value": {
-    "headline": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+    "headline": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100.",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796693605,
-    "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
+    "ts": 1797395400,
+    "url": "https://finance.yahoo.com/m/4ab5ffdd-02e4-3c8f-b4ff-3aeb2c98834d/nvidia-stock%3A-hold-your.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss"
+     "https://finance.yahoo.com/m/4ab5ffdd-02e4-3c8f-b4ff-3aeb2c98834d/nvidia-stock%3A-hold-your.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analys",
+   "label": "Nvidia freeze hands China's AI chip market to Huawei, local rivals",
    "value": {
-    "headline": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst",
+    "headline": "Nvidia freeze hands China's AI chip market to Huawei, local rivals",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796692802,
-    "url": "https://www.fool.com/investing/2026/12/07/prediction-a-usd5-000-investment-in-nvidia-stock-today-will-be-worth-this-much-by-2030-according-to-a-wall-street-analyst/?.tsrc=rss",
+    "ts": 1797394886,
+    "url": "http://www.intellinews.com/nvidia-freeze-hands-chinas-ai-chip-market-to-huawei-local-rivals/?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/12/07/prediction-a-usd5-000-investment-in-nvidia-stock-today-will-be-worth-this-much-by-2030-according-to-a-wall-street-analyst/?.tsrc=rss"
+     "http://www.intellinews.com/nvidia-freeze-hands-chinas-ai-chip-market-to-huawei-local-rivals/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Warren Buffett Sold All of Berkshire's Airline Stocks in 2020. Berkshire Now Owns About $5.4 Billion of Delta Air Lines.",
+   "label": "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows",
    "value": {
-    "headline": "Warren Buffett Sold All of Berkshire's Airline Stocks in 2020. Berkshire Now Owns About $5.4 Billion of Delta Air Lines.",
+    "headline": "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796692802,
-    "url": "https://www.fool.com/investing/2026/12/07/warren-buffett-sold-all-of-berkshires-airline-stocks-in-2020-berkshire-now-owns-about-54-billion-of-delta-air-lines/?.tsrc=rss",
+    "ts": 1797394187,
+    "url": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-techs.html?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/12/07/warren-buffett-sold-all-of-berkshires-airline-stocks-in-2020-berkshire-now-owns-about-54-billion-of-delta-air-lines/?.tsrc=rss"
+     "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-techs.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Jensen Huang’s Nvidia Stake Has Lost $81 Billion Since October. He Hasn’t Sold a Share on the Market Since March",
+   "label": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
    "value": {
-    "headline": "Jensen Huang’s Nvidia Stake Has Lost $81 Billion Since October. He Hasn’t Sold a Share on the Market Since March",
+    "headline": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796691016,
-    "url": "https://www.tikr.com/blog/jensen-huangs-nvidia-stake-has-lost-82-billion-since-october-he-hasnt-sold-a-share-on-the-market-since-march?ref=yahoofinance&tlnk=yf-261207-q3j9jmp9&.tsrc=rss",
+    "ts": 1797393792,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-dip-ai-concerns-040312597.html?.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/jensen-huangs-nvidia-stake-has-lost-82-billion-since-october-he-hasnt-sold-a-share-on-the-market-since-march?ref=yahoofinance&tlnk=yf-261207-q3j9jmp9&.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-dip-ai-concerns-040312597.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.",
+   "label": "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
    "value": {
-    "headline": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.",
+    "headline": "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1796690282,
-    "url": "https://www.fool.com/investing/2026/12/07/nvidia-stock-has-lost-about-45-since-its-october-record-here-s-why-i-m-staying-on-the-sidelines/?.tsrc=rss",
+    "ts": 1797390180,
+    "url": "https://www.thestreet.com/technology/anthropic-ceo-has-a-warning-for-jensen-huang-and-mark-zuckerberg?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/12/07/nvidia-stock-has-lost-about-45-since-its-october-record-here-s-why-i-m-staying-on-the-sidelines/?.tsrc=rss"
+     "https://www.thestreet.com/technology/anthropic-ceo-has-a-warning-for-jensen-huang-and-mark-zuckerberg?.tsrc=rss"
     ]
    },
-   "severity": "info",
-   "as_of": "2026-12-08",
+   "severity": "warn",
+   "as_of": "2026-12-16",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 14 則（最高 1 來源確認）",
+   "label": "新聞聲量 15 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 14,
+    "headline_count": 15,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-16",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "hackernews",
+   "kind": "sentiment",
+   "label": "HN 討論熱度 4 篇 / 456 分 / 183 留言",
+   "value": {
+    "metric": "hn_buzz",
+    "points": 456,
+    "comments": 183,
+    "n": 4,
+    "window_hours": 72
+   },
+   "severity": "warn",
+   "as_of": "2026-12-16",
+   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
    "source": "sec_ftd",
@@ -693,7 +708,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-16",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

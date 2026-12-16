@@ -563,5 +563,137 @@
  "spark_end": "2026-12-14",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Astronics stock rises after $100M share buyback authorization",
+   "value": {
+    "headline": "Astronics stock rises after $100M share buyback authorization",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796917282,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/astronics-stock-rises-100m-share-154122258.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/astronics-stock-rises-100m-share-154122258.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-16",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Why Is Astronics (ATRO) Up 9.3% Since Last Earnings Report?",
+   "value": {
+    "headline": "Why Is Astronics (ATRO) Up 9.3% Since Last Earnings Report?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796916604,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-astronics-atro-9-3-153004450.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/why-astronics-atro-9-3-153004450.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-16",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Astronics Corporation Announces $100 Million Share Repurchase Authorization",
+   "value": {
+    "headline": "Astronics Corporation Announces $100 Million Share Repurchase Authorization",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796909460,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/astronics-corporation-announces-100-million-133100896.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/astronics-corporation-announces-100-million-133100896.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-16",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Astronics Corporation Announces Favorable Appeal Ruling on Lufthansa Technik Intellectual Property Case in France",
+   "value": {
+    "headline": "Astronics Corporation Announces Favorable Appeal Ruling on Lufthansa Technik Intellectual Property Case in France",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796909400,
+    "url": "https://finance.yahoo.com/technology/articles/astronics-corporation-announces-favorable-appeal-133000973.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/technology/articles/astronics-corporation-announces-favorable-appeal-133000973.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-16",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Astronics (ATRO) Stock Looks Near Fair Value After Its Huge Five Year Run",
+   "value": {
+    "headline": "Astronics (ATRO) Stock Looks Near Fair Value After Its Huge Five Year Run",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796170529,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/astronics-atro-stock-looks-near-001529637.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/astronics-atro-stock-looks-near-001529637.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-16",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 20 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 20,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-16",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 3 個交割日、累計 303,644 股交割失敗）",
+   "value": {
+    "total_shares": 303644,
+    "days": 3,
+    "max_shares": 152884,
+    "persistent": true,
+    "elevated": true
+   },
+   "severity": "warn",
+   "as_of": "2026-12-16",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }

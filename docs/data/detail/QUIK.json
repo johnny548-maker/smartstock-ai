@@ -563,5 +563,137 @@
  "spark_end": "2026-12-14",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "QuickLogic Announces New Contract for Signal Processing IP Supporting its eFPGA on Intel 18A-P",
+   "value": {
+    "headline": "QuickLogic Announces New Contract for Signal Processing IP Supporting its eFPGA on Intel 18A-P",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797249780,
+    "url": "https://finance.yahoo.com/technology/articles/quicklogic-announces-contract-signal-processing-120300261.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/technology/articles/quicklogic-announces-contract-signal-processing-120300261.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-16",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "QuickLogic Corporation (QUIK) Is a Trending Stock: Facts to Know Before Betting on It",
+   "value": {
+    "headline": "QuickLogic Corporation (QUIK) Is a Trending Stock: Facts to Know Before Betting on It",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796994004,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/quicklogic-corporation-quik-trending-stock-130004038.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/quicklogic-corporation-quik-trending-stock-130004038.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-16",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Missed QuickLogic's Rally? Here's What Holders Saw",
+   "value": {
+    "headline": "Missed QuickLogic's Rally? Here's What Holders Saw",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796407936,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/missed-quicklogics-rally-heres-holders-181216860.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/missed-quicklogics-rally-heres-holders-181216860.html?.tsrc=rss"
+    ]
+   },
+   "severity": "warn",
+   "as_of": "2026-12-16",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "QuickLogic Discusses Opportunity for eFPGA at Maxim Group's Emerging Quantum Technology Conference",
+   "value": {
+    "headline": "QuickLogic Discusses Opportunity for eFPGA at Maxim Group's Emerging Quantum Technology Conference",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796385840,
+    "url": "https://finance.yahoo.com/technology/ai/articles/quicklogic-discusses-opportunity-efpga-maxim-120400012.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/technology/ai/articles/quicklogic-discusses-opportunity-efpga-maxim-120400012.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-16",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Is It Worth Investing in QuickLogic (QUIK) Based on Wall Street's Bullish Views?",
+   "value": {
+    "headline": "Is It Worth Investing in QuickLogic (QUIK) Based on Wall Street's Bullish Views?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796218204,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-quicklogic-quik-based-133004961.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/worth-investing-quicklogic-quik-based-133004961.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-16",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 18,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-16",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 7 個交割日）",
+   "value": {
+    "total_shares": 24669,
+    "days": 7,
+    "max_shares": 8304,
+    "persistent": true,
+    "elevated": false
+   },
+   "severity": "warn",
+   "as_of": "2026-12-16",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }
