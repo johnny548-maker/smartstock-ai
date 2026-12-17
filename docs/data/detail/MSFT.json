@@ -1,17 +1,9 @@
 {
  "stock": "MSFT",
  "name": "微軟",
- "price": null,
- "change_pct": null,
+ "price": 422.29,
+ "change_pct": 0.0,
  "ohlc": [
-  {
-   "time": "2026-09-22",
-   "o": 506.34,
-   "h": 507.52,
-   "l": 492.7,
-   "c": 497.04,
-   "v": 21652800
-  },
   {
    "time": "2026-09-23",
    "o": 499.79,
@@ -478,21 +470,34 @@
   },
   {
    "time": "2026-12-15",
-   "o": null,
-   "h": null,
-   "l": null,
-   "c": null,
-   "v": 30524685
+   "o": 434.05,
+   "h": 436.3,
+   "l": 421.42,
+   "c": 422.28,
+   "v": 31118000
+  },
+  {
+   "time": "2026-12-16",
+   "o": 422.92,
+   "h": 426.3,
+   "l": 418.67,
+   "c": 422.29,
+   "v": 30847529
   }
  ],
  "sr": {
-  "price": null,
-  "resistance": [],
-  "support": [],
+  "price": 422.29,
+  "resistance": [
+   425.43,
+   427.36
+  ],
+  "support": [
+   408.96,
+   408.85
+  ],
   "strong_support": 347.87
  },
  "spark": [
-  497.04,
   499.62,
   496.97,
   515.17,
@@ -551,148 +556,135 @@
   441.6,
   439.91,
   428.19,
-  null
+  422.28,
+  422.29
  ],
- "spark_start": "2026-09-22",
- "spark_end": "2026-12-15",
+ "spark_start": "2026-09-23",
+ "spark_end": "2026-12-16",
  "fundamental": {
   "pe_trailing": 22.039665,
   "pe_forward": 17.429558,
   "eps_trailing": 19.16,
   "eps_forward": 24.22781,
-  "stale": false,
+  "stale": true,
   "source": "yfinance"
  },
- "levels": {
-  "entry": null,
-  "stop": null,
-  "target": null,
-  "atr_bracket": null,
-  "measured_move": null,
-  "target_band": [],
-  "stop_pct": null,
-  "target_pct": null,
-  "rr": 2.5,
-  "atr_pct": null,
-  "swing_stop": null,
-  "chandelier": null,
-  "fib_targets": []
- },
+ "levels": null,
  "generated_for": "detail",
  "overlays": [
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Anthony Pompliano Says Government’s Free Money Is Making College, Food, Housing Expensive",
+   "label": "Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125",
    "value": {
-    "headline": "Anthony Pompliano Says Government’s Free Money Is Making College, Food, Housing Expensive",
+    "headline": "Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797381005,
-    "url": "https://finance.yahoo.com/economy/policy/articles/anthony-pompliano-says-government-free-003005119.html?.tsrc=rss",
+    "ts": 1797454667,
+    "url": "https://247wallst.com/investing/2026/12/16/oracle-is-down-42-this-year-even-after-a-15-rebound-in-the-past-week-what-will-it-take-to-get-orcl-stock-back-to-125/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/economy/policy/articles/anthony-pompliano-says-government-free-003005119.html?.tsrc=rss"
+     "https://247wallst.com/investing/2026/12/16/oracle-is-down-42-this-year-even-after-a-15-rebound-in-the-past-week-what-will-it-take-to-get-orcl-stock-back-to-125/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "3 AI Stocks With Revenue Growth Up To 35%",
+   "label": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
    "value": {
-    "headline": "3 AI Stocks With Revenue Growth Up To 35%",
+    "headline": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797380147,
-    "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-001547647.html?.tsrc=rss",
+    "ts": 1797453468,
+    "url": "https://247wallst.com/investing/2026/12/16/microsoft-was-the-one-stock-retirees-never-worried-about-it-just-fell-23-in-six-weeks/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-001547647.html?.tsrc=rss"
+     "https://247wallst.com/investing/2026/12/16/microsoft-was-the-one-stock-retirees-never-worried-about-it-just-fell-23-in-six-weeks/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
+   "label": "Energy watchdog Ofgem targeted by cyber attack",
    "value": {
-    "headline": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
+    "headline": "Energy watchdog Ofgem targeted by cyber attack",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797375600,
-    "url": "https://finance.yahoo.com/media-advertising/articles/world-brand-lab-releases-2026-230000405.html?.tsrc=rss",
+    "ts": 1797452140,
+    "url": "https://uk.finance.yahoo.com/news/energy-watchdog-ofgem-targeted-cyber-201540161.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/media-advertising/articles/world-brand-lab-releases-2026-230000405.html?.tsrc=rss"
+     "https://uk.finance.yahoo.com/news/energy-watchdog-ofgem-targeted-cyber-201540161.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wro",
+   "label": "Microsoft’s Satya Nadella Just Poked a Hole in Wall Street’s Trillion-Dollar AI Spending Spree",
    "value": {
-    "headline": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
+    "headline": "Microsoft’s Satya Nadella Just Poked a Hole in Wall Street’s Trillion-Dollar AI Spending Spree",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797374356,
-    "url": "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23&.tsrc=rss",
+    "ts": 1797451821,
+    "url": "https://247wallst.com/investing/2026/12/16/microsofts-satya-nadella-just-poked-a-hole-in-wall-streets-trillion-dollar-ai-spending-spree/?.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23&.tsrc=rss"
+     "https://247wallst.com/investing/2026/12/16/microsofts-satya-nadella-just-poked-a-hole-in-wall-streets-trillion-dollar-ai-spending-spree/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
+   "label": "Oracle Is Rising After Earnings. Is the Worst Over for a Stock Down 46% This Year?",
    "value": {
-    "headline": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
+    "headline": "Oracle Is Rising After Earnings. Is the Worst Over for a Stock Down 46% This Year?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797373800,
-    "url": "https://beincrypto.com/jpmorgan-microsoft-stock-focus-list-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+    "ts": 1797450459,
+    "url": "https://247wallst.com/investing/2026/12/16/oracle-is-rising-after-earnings-is-the-worst-over-for-a-stock-down-46-this-year/?.tsrc=rss",
     "urls": [
-     "https://beincrypto.com/jpmorgan-microsoft-stock-focus-list-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+     "https://247wallst.com/investing/2026/12/16/oracle-is-rising-after-earnings-is-the-worst-over-for-a-stock-down-46-this-year/?.tsrc=rss"
     ]
    },
-   "severity": "warn",
-   "as_of": "2026-12-16",
+   "severity": "info",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "label": "新聞聲量 20 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 19,
+    "headline_count": 20,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
@@ -707,7 +699,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

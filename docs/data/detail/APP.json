@@ -1,25 +1,9 @@
 {
  "stock": "APP",
  "name": "AppLovin",
- "price": 431.93,
- "change_pct": -3.7,
+ "price": 448.21,
+ "change_pct": 3.62,
  "ohlc": [
-  {
-   "time": "2026-09-21",
-   "o": 309.69,
-   "h": 336.94,
-   "l": 306.8,
-   "c": 330.17,
-   "v": 5991100
-  },
-  {
-   "time": "2026-09-22",
-   "o": 333.0,
-   "h": 333.61,
-   "l": 323.68,
-   "c": 328.73,
-   "v": 3428700
-  },
   {
    "time": "2026-09-23",
    "o": 315.9,
@@ -483,23 +467,37 @@
    "l": 427.45,
    "c": 431.93,
    "v": 5830900
+  },
+  {
+   "time": "2026-12-15",
+   "o": 436.55,
+   "h": 443.52,
+   "l": 426.13,
+   "c": 432.54,
+   "v": 5171300
+  },
+  {
+   "time": "2026-12-16",
+   "o": 450.17,
+   "h": 463.0,
+   "l": 431.11,
+   "c": 448.21,
+   "v": 6641642
   }
  ],
  "sr": {
-  "price": 431.93,
+  "price": 448.21,
   "resistance": [
-   435.0,
-   437.79
+   449.48,
+   473.0
   ],
   "support": [
-   430.25,
-   418.46
+   443.0,
+   430.25
   ],
   "strong_support": 200.5
  },
  "spark": [
-  330.17,
-  328.73,
   315.25,
   312.47,
   310.75,
@@ -557,11 +555,145 @@
   437.0,
   438.37,
   448.53,
-  431.93
+  431.93,
+  432.54,
+  448.21
  ],
- "spark_start": "2026-09-21",
- "spark_end": "2026-12-14",
+ "spark_start": "2026-09-23",
+ "spark_end": "2026-12-16",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "AppLovin's Criteo Offer a Low-Cost Way to Add Customers and Commerce Data, Wedbush Says",
+   "value": {
+    "headline": "AppLovin's Criteo Offer a Low-Cost Way to Add Customers and Commerce Data, Wedbush Says",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797451128,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-apos-criteo-offer-low-195848914.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/applovin-apos-criteo-offer-low-195848914.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-17",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "AppLovin's $1.5B Criteo deal could boost growth, Wedbush says",
+   "value": {
+    "headline": "AppLovin's $1.5B Criteo deal could boost growth, Wedbush says",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797449340,
+    "url": "https://www.proactiveinvestors.com/companies/news/1103701/applovin-s-1-5b-criteo-deal-could-boost-growth-wedbush-says-1103701.html?.tsrc=rss",
+    "urls": [
+     "https://www.proactiveinvestors.com/companies/news/1103701/applovin-s-1-5b-criteo-deal-could-boost-growth-wedbush-says-1103701.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-17",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "AppLovin Stocks Climb 4.35% After $1.5 Billion Cash Offer for Ad-Tech Firm Criteo",
+   "value": {
+    "headline": "AppLovin Stocks Climb 4.35% After $1.5 Billion Cash Offer for Ad-Tech Firm Criteo",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797447682,
+    "url": "https://finance.yahoo.com/media-advertising/articles/applovin-stocks-climb-4-35-190122576.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/media-advertising/articles/applovin-stocks-climb-4-35-190122576.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-17",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "AppLovin Makes Its Move: $1.5 Billion Takeover Offer For Parisian Ad Play Criteo",
+   "value": {
+    "headline": "AppLovin Makes Its Move: $1.5 Billion Takeover Offer For Parisian Ad Play Criteo",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797446885,
+    "url": "https://finance.yahoo.com/m/0e0e218f-0878-3075-b579-c341dcc0e281/applovin-makes-its-move%3A-%241.5.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/m/0e0e218f-0878-3075-b579-c341dcc0e281/applovin-makes-its-move%3A-%241.5.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-17",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Why Criteo Stock Jumped Today",
+   "value": {
+    "headline": "Why Criteo Stock Jumped Today",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797440814,
+    "url": "https://www.fool.com/investing/2026/12/16/why-criteo-stock-jumped-today/?.tsrc=rss",
+    "urls": [
+     "https://www.fool.com/investing/2026/12/16/why-criteo-stock-jumped-today/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-17",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 19,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-17",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 6 個交割日）",
+   "value": {
+    "total_shares": 48754,
+    "days": 6,
+    "max_shares": 29470,
+    "persistent": true,
+    "elevated": false
+   },
+   "severity": "warn",
+   "as_of": "2026-12-17",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }

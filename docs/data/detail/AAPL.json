@@ -1,17 +1,9 @@
 {
  "stock": "AAPL",
  "name": "蘋果",
- "price": null,
- "change_pct": null,
+ "price": 326.57,
+ "change_pct": -0.34,
  "ohlc": [
-  {
-   "time": "2026-09-22",
-   "o": 339.88,
-   "h": 345.08,
-   "l": 338.49,
-   "c": 339.49,
-   "v": 40711800
-  },
   {
    "time": "2026-09-23",
    "o": 340.82,
@@ -478,21 +470,34 @@
   },
   {
    "time": "2026-12-15",
-   "o": null,
-   "h": null,
-   "l": null,
-   "c": null,
-   "v": 39657586
+   "o": 332.21,
+   "h": 333.38,
+   "l": 327.63,
+   "c": 327.68,
+   "v": 39987700
+  },
+  {
+   "time": "2026-12-16",
+   "o": 326.58,
+   "h": 328.48,
+   "l": 323.2,
+   "c": 326.57,
+   "v": 54126911
   }
  ],
  "sr": {
-  "price": null,
-  "resistance": [],
-  "support": [],
+  "price": 326.57,
+  "resistance": [
+   330.56,
+   334.45
+  ],
+  "support": [
+   325.56,
+   325.08
+  ],
   "strong_support": 242.57
  },
  "spark": [
-  339.49,
   336.76,
   335.66,
   340.81,
@@ -551,16 +556,17 @@
   341.43,
   338.65,
   332.67,
-  null
+  327.68,
+  326.57
  ],
- "spark_start": "2026-09-22",
- "spark_end": "2026-12-15",
+ "spark_start": "2026-09-23",
+ "spark_end": "2026-12-16",
  "fundamental": {
-  "pe_trailing": 37.045662,
-  "pe_forward": 31.464287,
-  "eps_trailing": 8.98,
+  "pe_trailing": 36.900566,
+  "pe_forward": 30.887342,
+  "eps_trailing": 8.85,
   "eps_forward": 10.57294,
-  "stale": true,
+  "stale": false,
   "source": "yfinance"
  },
  "levels": null,
@@ -569,131 +575,132 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
+   "label": "Micron Technology (MU) Lands $8.5 Billion Advanced Memory Deal",
    "value": {
-    "headline": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
+    "headline": "Micron Technology (MU) Lands $8.5 Billion Advanced Memory Deal",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797384604,
-    "url": "https://finance.yahoo.com/technology/articles/ai-boom-unexpected-casualty-affordable-013004652.html?.tsrc=rss",
+    "ts": 1797463356,
+    "url": "https://finance.yahoo.com/technology/articles/micron-technology-mu-lands-8-232236138.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/articles/ai-boom-unexpected-casualty-affordable-013004652.html?.tsrc=rss"
+     "https://finance.yahoo.com/technology/articles/micron-technology-mu-lands-8-232236138.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Apple CEO John Ternus meets Kevin Sinfield, the man pushing his products to their extremes",
+   "label": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
    "value": {
-    "headline": "Apple CEO John Ternus meets Kevin Sinfield, the man pushing his products to their extremes",
+    "headline": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797382661,
-    "url": "https://www.independent.co.uk/tech/apple-john-ternus-ceo-kevin-sinfield-watch-b3103413.html?.tsrc=rss",
+    "ts": 1797459336,
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/?.tsrc=rss",
     "urls": [
-     "https://www.independent.co.uk/tech/apple-john-ternus-ceo-kevin-sinfield-watch-b3103413.html?.tsrc=rss"
+     "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
+   "label": "Opinion: “Apple Underperforms” in 2027, per Ed Elson. Is Its Premium Multiple Finally the Problem?",
    "value": {
-    "headline": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
+    "headline": "Opinion: “Apple Underperforms” in 2027, per Ed Elson. Is Its Premium Multiple Finally the Problem?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797375600,
-    "url": "https://finance.yahoo.com/media-advertising/articles/world-brand-lab-releases-2026-230000405.html?.tsrc=rss",
+    "ts": 1797458369,
+    "url": "https://www.tikr.com/blog/opinion-apple-underperforms-in-2027-per-ed-elson-is-its-premium-multiple-finally-the-problem?ref=yahoofinance&tlnk=yf-261216-4cwpf3hp&.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/media-advertising/articles/world-brand-lab-releases-2026-230000405.html?.tsrc=rss"
+     "https://www.tikr.com/blog/opinion-apple-underperforms-in-2027-per-ed-elson-is-its-premium-multiple-finally-the-problem?ref=yahoofinance&tlnk=yf-261216-4cwpf3hp&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
+   "label": "Update: US Equity Indexes Advance as Chipmakers Bounce Amid Rising Treasury Yields, Surging Dollar",
    "value": {
-    "headline": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
+    "headline": "Update: US Equity Indexes Advance as Chipmakers Bounce Amid Rising Treasury Yields, Surging Dollar",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797372735,
-    "url": "https://finance.yahoo.com/video/openai-impresses-with-release-of-skydive-ai-build-out-spending-not-over-for-oracle-221215985.html?.tsrc=rss",
+    "ts": 1797458253,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-chipmakers-215733546.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/video/openai-impresses-with-release-of-skydive-ai-build-out-spending-not-over-for-oracle-221215985.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-chipmakers-215733546.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Why Apple Stock Is Set to Deliver Solid Gains in 2027",
+   "label": "Apple's $8.5 Billion Bet on Micron Could Help Rewrite the Memory Chip Cycle",
    "value": {
-    "headline": "Why Apple Stock Is Set to Deliver Solid Gains in 2027",
+    "headline": "Apple's $8.5 Billion Bet on Micron Could Help Rewrite the Memory Chip Cycle",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797372324,
-    "url": "https://www.barchart.com/story/news/9299629/why-apple-stock-is-set-to-deliver-solid-gains-in-2027?.tsrc=rss",
+    "ts": 1797457500,
+    "url": "https://www.marketbeat.com/articles/apples-85-billion-bet-on-micron-could-help-rewrite-the-memory-chip-cycle/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
     "urls": [
-     "https://www.barchart.com/story/news/9299629/why-apple-stock-is-set-to-deliver-solid-gains-in-2027?.tsrc=rss"
+     "https://www.marketbeat.com/articles/apples-85-billion-bet-on-micron-could-help-rewrite-the-memory-chip-cycle/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 18 則（最高 1 來源確認）",
+   "label": "新聞聲量 15 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 18,
+    "headline_count": 15,
     "max_source_count": 1,
     "distinct_sources": [
+     "cna",
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 2253 分 / 1155 留言",
+   "label": "HN 討論熱度 20 篇 / 52 分 / 6 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 2253,
-    "comments": 1155,
+    "points": 52,
+    "comments": 6,
     "n": 20,
     "window_hours": 72
    },
-   "severity": "warn",
-   "as_of": "2026-12-16",
+   "severity": "info",
+   "as_of": "2026-12-17",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -708,7 +715,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

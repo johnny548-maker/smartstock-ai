@@ -1,25 +1,9 @@
 {
  "stock": "AVGO",
  "name": "博通",
- "price": 348.12,
- "change_pct": -0.76,
+ "price": 360.68,
+ "change_pct": 3.07,
  "ohlc": [
-  {
-   "time": "2026-09-21",
-   "o": 358.66,
-   "h": 363.97,
-   "l": 353.5,
-   "c": 362.66,
-   "v": 26498600
-  },
-  {
-   "time": "2026-09-22",
-   "o": 363.23,
-   "h": 366.55,
-   "l": 359.29,
-   "c": 364.54,
-   "v": 20570800
-  },
   {
    "time": "2026-09-23",
    "o": 362.2,
@@ -482,24 +466,38 @@
    "h": 366.17,
    "l": 348.07,
    "c": 348.12,
-   "v": 36407100
+   "v": 36486300
+  },
+  {
+   "time": "2026-12-15",
+   "o": 352.44,
+   "h": 359.22,
+   "l": 349.71,
+   "c": 349.95,
+   "v": 32860700
+  },
+  {
+   "time": "2026-12-16",
+   "o": 362.93,
+   "h": 368.52,
+   "l": 352.07,
+   "c": 360.68,
+   "v": 36228033
   }
  ],
  "sr": {
-  "price": 348.12,
+  "price": 360.68,
   "resistance": [
-   350.41,
-   351.2
+   361.86,
+   366.55
   ],
   "support": [
-   346.89,
-   343.29
+   357.15,
+   356.96
   ],
   "strong_support": 278.0
  },
  "spark": [
-  362.66,
-  364.54,
   354.99,
   350.36,
   352.81,
@@ -557,35 +555,37 @@
   316.37,
   322.66,
   350.8,
-  348.12
+  348.12,
+  349.95,
+  360.68
  ],
- "spark_start": "2026-09-21",
- "spark_end": "2026-12-14",
+ "spark_start": "2026-09-23",
+ "spark_end": "2026-12-16",
  "fundamental": {
-  "pe_trailing": 37.392048,
-  "pe_forward": 11.329302,
-  "eps_trailing": 9.31,
-  "eps_forward": 30.7274,
+  "pe_trailing": 38.534187,
+  "pe_forward": 11.753489,
+  "eps_trailing": 9.36,
+  "eps_forward": 30.68706,
   "stale": false,
   "source": "yfinance"
  },
  "levels": {
-  "entry": 348.12,
-  "stop": 323.75,
-  "target": 409.04,
-  "atr_bracket": 409.04,
+  "entry": 360.68,
+  "stop": 335.43,
+  "target": 423.8,
+  "atr_bracket": 423.8,
   "measured_move": 414.12,
   "target_band": [
-   409.04,
    410.87,
-   414.12
+   414.12,
+   423.8
   ],
   "stop_pct": -7.0,
   "target_pct": 17.5,
   "rr": 2.5,
-  "atr_pct": 5.2,
-  "swing_stop": 295.31,
-  "chandelier": 309.16,
+  "atr_pct": 4.8,
+  "swing_stop": 295.51,
+  "chandelier": 311.55,
   "fib_targets": [
    387.32,
    410.87,
@@ -597,101 +597,101 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Nscale Reportedly Eyes Arrangements With Google, Nvidia After Delaying IPO Amid Financing Strain",
+   "label": "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia",
    "value": {
-    "headline": "Nscale Reportedly Eyes Arrangements With Google, Nvidia After Delaying IPO Amid Financing Strain",
+    "headline": "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797314301,
-    "url": "https://stocktwits.com/news-articles/markets/equity/nscale-reportedly-eyes-arrangements-with-google-nvidia-after-delaying-ipo-amid-financing-strain/cN5UAqnRaGK?.tsrc=rss",
+    "ts": 1797463483,
+    "url": "https://stocktwits.com/news-articles/markets/equity/space-x-and-broadcom-are-reportedly-building-ai-chip-that-could-arrive-as-early-as-2028-in-fresh-blow-to-nvidia/cNdGouhRacc?.tsrc=rss",
     "urls": [
-     "https://stocktwits.com/news-articles/markets/equity/nscale-reportedly-eyes-arrangements-with-google-nvidia-after-delaying-ipo-amid-financing-strain/cN5UAqnRaGK?.tsrc=rss"
+     "https://stocktwits.com/news-articles/markets/equity/space-x-and-broadcom-are-reportedly-building-ai-chip-that-could-arrive-as-early-as-2028-in-fresh-blow-to-nvidia/cNdGouhRacc?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Market Chatter: Nscale Explored Reverse Merger With Ionic Digital for Stock Listing, Cash; Talks Ended Without Deal",
+   "label": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
    "value": {
-    "headline": "Market Chatter: Nscale Explored Reverse Merger With Ionic Digital for Stock Listing, Cash; Talks Ended Without Deal",
+    "headline": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797296770,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nscale-explored-reverse-010610094.html?.tsrc=rss",
+    "ts": 1797461400,
+    "url": "https://finance.yahoo.com/m/53b56377-904b-365f-9e4b-701d0e7f8fe1/spacex-is-developing-ai-chips.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nscale-explored-reverse-010610094.html?.tsrc=rss"
+     "https://finance.yahoo.com/m/53b56377-904b-365f-9e4b-701d0e7f8fe1/spacex-is-developing-ai-chips.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?",
+   "label": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
    "value": {
-    "headline": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?",
+    "headline": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797296462,
-    "url": "https://www.fool.com/investing/2026/12/14/amd-vs-broadcom-which-artificial-intelligence-ai-chip-stock-is-the-better-buy-for-2027/?.tsrc=rss",
+    "ts": 1797460556,
+    "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/12/14/amd-vs-broadcom-which-artificial-intelligence-ai-chip-stock-is-the-better-buy-for-2027/?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
+   "label": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
    "value": {
-    "headline": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
+    "headline": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797293248,
-    "url": "https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/?.tsrc=rss",
+    "ts": 1797460391,
+    "url": "https://finance.yahoo.com/technology/ai/articles/spacex-partners-broadcom-develop-custom-223311851.html?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/?.tsrc=rss"
+     "https://finance.yahoo.com/technology/ai/articles/spacex-partners-broadcom-develop-custom-223311851.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Citi’s top semiconductor stock picks for 2027",
+   "label": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
    "value": {
-    "headline": "Citi’s top semiconductor stock picks for 2027",
+    "headline": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797278318,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/citi-top-semiconductor-stock-picks-195838169.html?.tsrc=rss",
+    "ts": 1797459413,
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/citi-top-semiconductor-stock-picks-195838169.html?.tsrc=rss"
+     "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -702,26 +702,27 @@
     "headline_count": 20,
     "max_source_count": 1,
     "distinct_sources": [
+     "cna",
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-17",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 309 分 / 243 留言",
+   "label": "HN 討論熱度 20 篇 / 103 分 / 24 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 309,
-    "comments": 243,
+    "points": 103,
+    "comments": 24,
     "n": 20,
     "window_hours": 72
    },
-   "severity": "warn",
-   "as_of": "2026-12-15",
+   "severity": "info",
+   "as_of": "2026-12-17",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -736,7 +737,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-17",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

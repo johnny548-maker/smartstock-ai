@@ -1,17 +1,9 @@
 {
  "stock": "META",
  "name": "Meta",
- "price": null,
- "change_pct": null,
+ "price": 677.91,
+ "change_pct": 3.07,
  "ohlc": [
-  {
-   "time": "2026-09-22",
-   "o": 730.84,
-   "h": 756.69,
-   "l": 729.44,
-   "c": 736.04,
-   "v": 28122100
-  },
   {
    "time": "2026-09-23",
    "o": 747.03,
@@ -478,21 +470,34 @@
   },
   {
    "time": "2026-12-15",
-   "o": null,
-   "h": null,
-   "l": null,
-   "c": null,
-   "v": 11810259
+   "o": 674.65,
+   "h": 678.41,
+   "l": 657.71,
+   "c": 657.72,
+   "v": 11932600
+  },
+  {
+   "time": "2026-12-16",
+   "o": 668.9,
+   "h": 681.27,
+   "l": 661.55,
+   "c": 677.91,
+   "v": 13241535
   }
  ],
  "sr": {
-  "price": null,
-  "resistance": [],
-  "support": [],
+  "price": 677.91,
+  "resistance": [
+   680.81,
+   685.02
+  ],
+  "support": [
+   651.43,
+   644.35
+  ],
   "strong_support": 518.97
  },
  "spark": [
-  736.04,
   743.53,
   777.0,
   751.09,
@@ -551,119 +556,137 @@
   648.84,
   686.82,
   659.14,
-  null
+  657.72,
+  677.91
  ],
- "spark_start": "2026-09-22",
- "spark_end": "2026-12-15",
+ "spark_start": "2026-09-23",
+ "spark_end": "2026-12-16",
  "fundamental": {
-  "pe_trailing": 22.488571,
-  "pe_forward": 18.537048,
+  "pe_trailing": 23.128965,
+  "pe_forward": 19.064919,
   "eps_trailing": 29.31,
   "eps_forward": 35.55798,
-  "stale": true,
+  "stale": false,
   "source": "yfinance"
  },
- "levels": null,
+ "levels": {
+  "entry": 677.91,
+  "stop": 630.46,
+  "target": 796.54,
+  "atr_bracket": 796.54,
+  "measured_move": 763.33,
+  "target_band": [
+   763.33,
+   796.54
+  ],
+  "stop_pct": -7.0,
+  "target_pct": 17.5,
+  "rr": 2.5,
+  "atr_pct": 3.8,
+  "swing_stop": 614.27,
+  "chandelier": 613.78,
+  "fib_targets": []
+ },
  "generated_for": "detail",
  "overlays": [
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
+   "label": "Cathie Wood Just Sold $8 Million of Meta. I’d Hold, but Its Spending Plan Is the Risk",
    "value": {
-    "headline": "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
+    "headline": "Cathie Wood Just Sold $8 Million of Meta. I’d Hold, but Its Spending Plan Is the Risk",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797390180,
-    "url": "https://www.thestreet.com/technology/anthropic-ceo-has-a-warning-for-jensen-huang-and-mark-zuckerberg?.tsrc=rss",
+    "ts": 1797463229,
+    "url": "https://www.tikr.com/blog/cathie-wood-just-sold-8-million-of-meta?ref=yahoofinance&tlnk=yf-261216-jq7r4cr8&.tsrc=rss",
     "urls": [
-     "https://www.thestreet.com/technology/anthropic-ceo-has-a-warning-for-jensen-huang-and-mark-zuckerberg?.tsrc=rss"
+     "https://www.tikr.com/blog/cathie-wood-just-sold-8-million-of-meta?ref=yahoofinance&tlnk=yf-261216-jq7r4cr8&.tsrc=rss"
     ]
    },
-   "severity": "warn",
-   "as_of": "2026-12-16",
+   "severity": "info",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Amazon & Meta shares could rise before their free cash flow rebounds",
+   "label": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
    "value": {
-    "headline": "Amazon & Meta shares could rise before their free cash flow rebounds",
+    "headline": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797389801,
-    "url": "https://www.thestreet.com/investing/amazon-meta-shares-could-rise-before-their-free-cash-flow-rebounds?.tsrc=rss",
+    "ts": 1797463202,
+    "url": "https://www.fool.com/investing/2026/12/16/this-wall-street-analyst-s-top-3-picks-for-2027-are-too-good-to-ignore-i-d-be-buying-all-3-of-these-ai-stock-right-now/?.tsrc=rss",
     "urls": [
-     "https://www.thestreet.com/investing/amazon-meta-shares-could-rise-before-their-free-cash-flow-rebounds?.tsrc=rss"
+     "https://www.fool.com/investing/2026/12/16/this-wall-street-analyst-s-top-3-picks-for-2027-are-too-good-to-ignore-i-d-be-buying-all-3-of-these-ai-stock-right-now/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "BSH Home Appliances, Hong Kong Finance, QV Skincare, and Omnichat Showcased Agentic AI via business messaging for Future",
+   "label": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
    "value": {
-    "headline": "BSH Home Appliances, Hong Kong Finance, QV Skincare, and Omnichat Showcased Agentic AI via business messaging for Future Customer Experience",
+    "headline": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797382080,
-    "url": "https://finance.yahoo.com/technology/ai/articles/bsh-home-appliances-hong-kong-004800000.html?.tsrc=rss",
+    "ts": 1797460556,
+    "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/bsh-home-appliances-hong-kong-004800000.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
+   "label": "Why Warby Parker’s Lack of A-List Celebrities Is a Problem for Its AI Glasses",
    "value": {
-    "headline": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
+    "headline": "Why Warby Parker’s Lack of A-List Celebrities Is a Problem for Its AI Glasses",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797375056,
-    "url": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9&.tsrc=rss",
+    "ts": 1797460440,
+    "url": "https://finance.yahoo.com/m/a65bc8bd-7690-3e31-beac-0da493c8bb22/why-warby-parker%E2%80%99s-lack-of.html?.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9&.tsrc=rss"
+     "https://finance.yahoo.com/m/a65bc8bd-7690-3e31-beac-0da493c8bb22/why-warby-parker%E2%80%99s-lack-of.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wro",
+   "label": "Meta Met Its 2026 Data Center Capacity Target Early and Is Already Building for 2027. That’s Great News for Nvidia",
    "value": {
-    "headline": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
+    "headline": "Meta Met Its 2026 Data Center Capacity Target Early and Is Already Building for 2027. That’s Great News for Nvidia",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797374356,
-    "url": "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23&.tsrc=rss",
+    "ts": 1797459684,
+    "url": "https://www.tikr.com/blog/meta-met-its-2026-data-center-capacity-target-early-and-is-already-building-for-2027-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261216-w8x9mw59&.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23&.tsrc=rss"
+     "https://www.tikr.com/blog/meta-met-its-2026-data-center-capacity-target-early-and-is-already-building-for-2027-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261216-w8x9mw59&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -678,22 +701,22 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 184 分 / 74 留言",
+   "label": "HN 討論熱度 20 篇 / 202 分 / 56 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 184,
-    "comments": 74,
+    "points": 202,
+    "comments": 56,
     "n": 20,
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -708,7 +731,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

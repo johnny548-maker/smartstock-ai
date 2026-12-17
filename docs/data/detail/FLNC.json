@@ -1,25 +1,9 @@
 {
  "stock": "FLNC",
  "name": "Fluence Energy",
- "price": 5.04,
- "change_pct": 0.8,
+ "price": 6.26,
+ "change_pct": 16.14,
  "ohlc": [
-  {
-   "time": "2026-09-21",
-   "o": 7.36,
-   "h": 7.41,
-   "l": 7.12,
-   "c": 7.39,
-   "v": 11290600
-  },
-  {
-   "time": "2026-09-22",
-   "o": 7.49,
-   "h": 7.49,
-   "l": 7.14,
-   "c": 7.27,
-   "v": 8207400
-  },
   {
    "time": "2026-09-23",
    "o": 7.52,
@@ -483,23 +467,37 @@
    "l": 4.86,
    "c": 5.04,
    "v": 7793500
+  },
+  {
+   "time": "2026-12-15",
+   "o": 5.07,
+   "h": 5.5,
+   "l": 5.07,
+   "c": 5.39,
+   "v": 8090700
+  },
+  {
+   "time": "2026-12-16",
+   "o": 5.7,
+   "h": 6.45,
+   "l": 5.48,
+   "c": 6.26,
+   "v": 15900277
   }
  ],
  "sr": {
-  "price": 5.04,
+  "price": 6.26,
   "resistance": [
-   5.14,
-   5.77
+   6.53,
+   6.56
   ],
   "support": [
-   4.97,
-   4.9
+   6.05,
+   5.32
   ],
   "strong_support": 3.41
  },
  "spark": [
-  7.39,
-  7.27,
   7.58,
   7.46,
   7.85,
@@ -557,11 +555,145 @@
   5.47,
   5.04,
   5.0,
-  5.04
+  5.04,
+  5.39,
+  6.26
  ],
- "spark_start": "2026-09-21",
- "spark_end": "2026-12-14",
+ "spark_start": "2026-09-23",
+ "spark_end": "2026-12-16",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Fixed Industrial Aerators Market Forecast to Grow from $1.3 Billion (2027) to $2.2 Billion by 2035, Profiling Sulzer, Ae",
+   "value": {
+    "headline": "Fixed Industrial Aerators Market Forecast to Grow from $1.3 Billion (2027) to $2.2 Billion by 2035, Profiling Sulzer, Aeration Industries International, Fluence, Otterbine Barebo & Other Key Players",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797256920,
+    "url": "https://finance.yahoo.com/energy/articles/fixed-industrial-aerators-market-forecast-140200905.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/energy/articles/fixed-industrial-aerators-market-forecast-140200905.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-17",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Trade Officials Probe Battery Imports. Tesla’s Megapack Business Has a Big Problem",
+   "value": {
+    "headline": "Trade Officials Probe Battery Imports. Tesla’s Megapack Business Has a Big Problem",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797246767,
+    "url": "https://www.tikr.com/blog/trade-officials-probe-battery-imports-teslas-megapack-business-has-a-big-problem?ref=yahoofinance&tlnk=yf-261214-62cc6hg4&.tsrc=rss",
+    "urls": [
+     "https://www.tikr.com/blog/trade-officials-probe-battery-imports-teslas-megapack-business-has-a-big-problem?ref=yahoofinance&tlnk=yf-261214-62cc6hg4&.tsrc=rss"
+    ]
+   },
+   "severity": "warn",
+   "as_of": "2026-12-17",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Commerce Is Probing Battery Imports. Fluence, Enphase and Tesla Stock Are in the Line of Fire",
+   "value": {
+    "headline": "Commerce Is Probing Battery Imports. Fluence, Enphase and Tesla Stock Are in the Line of Fire",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797083555,
+    "url": "https://247wallst.com/investing/2026/12/12/commerce-is-probing-battery-imports-fluence-enphase-and-tesla-stock-are-in-the-line-of-fire/?.tsrc=rss",
+    "urls": [
+     "https://247wallst.com/investing/2026/12/12/commerce-is-probing-battery-imports-fluence-enphase-and-tesla-stock-are-in-the-line-of-fire/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-17",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Forget SpaceX: Tesla Energy Wins From Colossus 3’s Potential $4 Billion Megapack Order",
+   "value": {
+    "headline": "Forget SpaceX: Tesla Energy Wins From Colossus 3’s Potential $4 Billion Megapack Order",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796985334,
+    "url": "https://www.tikr.com/blog/forget-spacex-tesla-energy-wins-from-colossus-3s-potential-4-billion-megapack-order?ref=yahoofinance&tlnk=yf-261211-5gg9qx68&.tsrc=rss",
+    "urls": [
+     "https://www.tikr.com/blog/forget-spacex-tesla-energy-wins-from-colossus-3s-potential-4-billion-megapack-order?ref=yahoofinance&tlnk=yf-261211-5gg9qx68&.tsrc=rss"
+    ]
+   },
+   "severity": "warn",
+   "as_of": "2026-12-17",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Tesla Builds “200 Megapack 3s/Week.” Its 2027 Megapack Supply Is Already Nearly Sold Out",
+   "value": {
+    "headline": "Tesla Builds “200 Megapack 3s/Week.” Its 2027 Megapack Supply Is Already Nearly Sold Out",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796761290,
+    "url": "https://www.tikr.com/blog/tesla-builds-200-megapack-3s-week-its-2027-megapack-supply-is-already-nearly-sold-out?ref=yahoofinance&tlnk=yf-261209-5c3r2g5v&.tsrc=rss",
+    "urls": [
+     "https://www.tikr.com/blog/tesla-builds-200-megapack-3s-week-its-2027-megapack-supply-is-already-nearly-sold-out?ref=yahoofinance&tlnk=yf-261209-5c3r2g5v&.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-17",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 20 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 20,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-17",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 2 個交割日、累計 210,245 股交割失敗）",
+   "value": {
+    "total_shares": 210245,
+    "days": 2,
+    "max_shares": 208560,
+    "persistent": true,
+    "elevated": true
+   },
+   "severity": "warn",
+   "as_of": "2026-12-17",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }

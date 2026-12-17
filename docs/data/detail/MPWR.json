@@ -1,25 +1,9 @@
 {
  "stock": "MPWR",
  "name": "Monolithic Power Systems",
- "price": 1288.3,
- "change_pct": -5.36,
+ "price": 1382.66,
+ "change_pct": 7.99,
  "ohlc": [
-  {
-   "time": "2026-09-21",
-   "o": 1241.42,
-   "h": 1281.94,
-   "l": 1215.44,
-   "c": 1275.8,
-   "v": 1029700
-  },
-  {
-   "time": "2026-09-22",
-   "o": 1276.19,
-   "h": 1385.41,
-   "l": 1269.16,
-   "c": 1378.58,
-   "v": 1534800
-  },
   {
    "time": "2026-09-23",
    "o": 1365.06,
@@ -483,23 +467,37 @@
    "l": 1283.0,
    "c": 1288.3,
    "v": 743400
+  },
+  {
+   "time": "2026-12-15",
+   "o": 1302.43,
+   "h": 1325.29,
+   "l": 1279.88,
+   "c": 1280.33,
+   "v": 577400
+  },
+  {
+   "time": "2026-12-16",
+   "o": 1349.94,
+   "h": 1402.18,
+   "l": 1323.62,
+   "c": 1382.66,
+   "v": 1019603
   }
  ],
  "sr": {
-  "price": 1288.3,
+  "price": 1382.66,
   "resistance": [
-   1330.04,
-   1363.36
+   1385.41,
+   1403.97
   ],
   "support": [
-   1283.3,
-   1280.0
+   1325.48,
+   1283.3
   ],
   "strong_support": 434.25
  },
  "spark": [
-  1275.8,
-  1378.58,
   1353.47,
   1333.58,
   1365.41,
@@ -557,11 +555,145 @@
   1357.8,
   1289.46,
   1361.21,
-  1288.3
+  1288.3,
+  1280.33,
+  1382.66
  ],
- "spark_start": "2026-09-21",
- "spark_end": "2026-12-14",
+ "spark_start": "2026-09-23",
+ "spark_end": "2026-12-16",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Nebius Soars 8%, ASE Technology Holding Co. Up 8% as AI Stocks Rebound, Shrugging Off Baird’s Target Cut",
+   "value": {
+    "headline": "Nebius Soars 8%, ASE Technology Holding Co. Up 8% as AI Stocks Rebound, Shrugging Off Baird’s Target Cut",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797449938,
+    "url": "https://www.tikr.com/blog/nebius-soars-8-ase-technology-holding-co-up-8-as-ai-stocks-rebound-shrugging-off-bairds-target-cut?ref=yahoofinance&tlnk=yf-261216-2vqvf77j&.tsrc=rss",
+    "urls": [
+     "https://www.tikr.com/blog/nebius-soars-8-ase-technology-holding-co-up-8-as-ai-stocks-rebound-shrugging-off-bairds-target-cut?ref=yahoofinance&tlnk=yf-261216-2vqvf77j&.tsrc=rss"
+    ]
+   },
+   "severity": "warn",
+   "as_of": "2026-12-17",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Can MPWR Stock Gain 50% After This Dip?",
+   "value": {
+    "headline": "Can MPWR Stock Gain 50% After This Dip?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797333588,
+    "url": "https://www.trefis.com/stock/mpwr/articles/634872/can-mpwr-stock-gain-50-after-this-dip/2026-12-15?.tsrc=rss",
+    "urls": [
+     "https://www.trefis.com/stock/mpwr/articles/634872/can-mpwr-stock-gain-50-after-this-dip/2026-12-15?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-17",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Three AI Stocks And This Aircraft Parts Maker Get Bullish Analyst Vote",
+   "value": {
+    "headline": "Three AI Stocks And This Aircraft Parts Maker Get Bullish Analyst Vote",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797272115,
+    "url": "https://finance.yahoo.com/m/5fffb407-3e29-3f23-aa4a-2f88d5b67321/three-ai-stocks-and-this.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/m/5fffb407-3e29-3f23-aa4a-2f88d5b67321/three-ai-stocks-and-this.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-17",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "These 3 Chip Stocks Yield Less Than 3%, but Dividend Growth Is the Bigger Story",
+   "value": {
+    "headline": "These 3 Chip Stocks Yield Less Than 3%, but Dividend Growth Is the Bigger Story",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797170862,
+    "url": "https://247wallst.com/investing/2026/12/13/these-3-chip-stocks-yield-less-than-3-but-dividend-growth-is-the-bigger-story/?.tsrc=rss",
+    "urls": [
+     "https://247wallst.com/investing/2026/12/13/these-3-chip-stocks-yield-less-than-3-but-dividend-growth-is-the-bigger-story/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-17",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Is Monolithic Power Worth More Than Its Chip Rivals?",
+   "value": {
+    "headline": "Is Monolithic Power Worth More Than Its Chip Rivals?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797009195,
+    "url": "https://www.trefis.com/stock/mpwr/articles/633996/is-monolithic-power-worth-more-than-its-chip-rivals/2026-12-11?.tsrc=rss",
+    "urls": [
+     "https://www.trefis.com/stock/mpwr/articles/633996/is-monolithic-power-worth-more-than-its-chip-rivals/2026-12-11?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-17",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 20 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 20,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-17",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 4 個交割日）",
+   "value": {
+    "total_shares": 26281,
+    "days": 4,
+    "max_shares": 21460,
+    "persistent": true,
+    "elevated": false
+   },
+   "severity": "warn",
+   "as_of": "2026-12-17",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }

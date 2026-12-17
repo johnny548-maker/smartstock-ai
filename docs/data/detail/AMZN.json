@@ -1,17 +1,9 @@
 {
  "stock": "AMZN",
  "name": "亞馬遜",
- "price": null,
- "change_pct": null,
+ "price": 250.29,
+ "change_pct": -0.23,
  "ohlc": [
-  {
-   "time": "2026-09-22",
-   "o": 255.11,
-   "h": 259.0,
-   "l": 253.78,
-   "c": 254.98,
-   "v": 41982600
-  },
   {
    "time": "2026-09-23",
    "o": 253.0,
@@ -478,21 +470,34 @@
   },
   {
    "time": "2026-12-15",
-   "o": null,
-   "h": null,
-   "l": null,
-   "c": null,
-   "v": 37150929
+   "o": 257.91,
+   "h": 259.52,
+   "l": 250.82,
+   "c": 250.87,
+   "v": 37430000
+  },
+  {
+   "time": "2026-12-16",
+   "o": 249.71,
+   "h": 251.01,
+   "l": 245.56,
+   "c": 250.29,
+   "v": 49478511
   }
  ],
  "sr": {
-  "price": null,
-  "resistance": [],
-  "support": [],
+  "price": 250.29,
+  "resistance": [
+   255.36,
+   256.18
+  ],
+  "support": [
+   249.19,
+   248.6
+  ],
   "strong_support": 196.0
  },
  "spark": [
-  254.98,
   249.27,
   249.38,
   249.67,
@@ -551,149 +556,167 @@
   249.89,
   252.39,
   253.28,
-  null
+  250.87,
+  250.29
  ],
- "spark_start": "2026-09-22",
- "spark_end": "2026-12-15",
+ "spark_start": "2026-09-23",
+ "spark_end": "2026-12-16",
  "fundamental": {
-  "pe_trailing": 20.149563,
-  "pe_forward": 23.170057,
+  "pe_trailing": 19.911694,
+  "pe_forward": 22.896532,
   "eps_trailing": 12.57,
   "eps_forward": 10.93135,
-  "stale": true,
+  "stale": false,
   "source": "yfinance"
  },
- "levels": null,
+ "levels": {
+  "entry": 250.29,
+  "stop": 235.68,
+  "target": 286.82,
+  "atr_bracket": 286.82,
+  "measured_move": 270.79,
+  "target_band": [
+   270.79,
+   286.82
+  ],
+  "stop_pct": -5.8,
+  "target_pct": 14.6,
+  "rr": 2.5,
+  "atr_pct": 2.9,
+  "swing_stop": 247.0,
+  "chandelier": 247.07,
+  "fib_targets": []
+ },
  "generated_for": "detail",
  "overlays": [
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Amazon & Meta shares could rise before their free cash flow rebounds",
+   "label": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
    "value": {
-    "headline": "Amazon & Meta shares could rise before their free cash flow rebounds",
+    "headline": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797389801,
-    "url": "https://www.thestreet.com/investing/amazon-meta-shares-could-rise-before-their-free-cash-flow-rebounds?.tsrc=rss",
+    "ts": 1797463202,
+    "url": "https://www.fool.com/investing/2026/12/16/this-wall-street-analyst-s-top-3-picks-for-2027-are-too-good-to-ignore-i-d-be-buying-all-3-of-these-ai-stock-right-now/?.tsrc=rss",
     "urls": [
-     "https://www.thestreet.com/investing/amazon-meta-shares-could-rise-before-their-free-cash-flow-rebounds?.tsrc=rss"
+     "https://www.fool.com/investing/2026/12/16/this-wall-street-analyst-s-top-3-picks-for-2027-are-too-good-to-ignore-i-d-be-buying-all-3-of-these-ai-stock-right-now/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
+   "label": "Lumentum Soars 8% With Marvell as China Says Trump Is “Willing to Export More Chips”",
    "value": {
-    "headline": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
+    "headline": "Lumentum Soars 8% With Marvell as China Says Trump Is “Willing to Export More Chips”",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797378490,
-    "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-reportedly-sweetens-payment-financing-terms-for-major-us-cloud-buyers-amid-chip-export-shifts/cN5ySalRab6?.tsrc=rss",
+    "ts": 1797462183,
+    "url": "https://www.tikr.com/blog/lumentum-soars-8-with-marvell-as-china-says-trump-is-willing-to-export-more-chips?ref=yahoofinance&tlnk=yf-261216-72932fjx&.tsrc=rss",
     "urls": [
-     "https://stocktwits.com/news-articles/markets/equity/nvidia-reportedly-sweetens-payment-financing-terms-for-major-us-cloud-buyers-amid-chip-export-shifts/cN5ySalRab6?.tsrc=rss"
+     "https://www.tikr.com/blog/lumentum-soars-8-with-marvell-as-china-says-trump-is-willing-to-export-more-chips?ref=yahoofinance&tlnk=yf-261216-72932fjx&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "TEAMSTERS TO RALLY AT NEW YORK CITY HALL AHEAD OF DELIVERY PROTECTION ACT VOTE",
+   "label": "NYC lawmakers blindsided by Amazon ultimatum on controversial delivery bill: source",
    "value": {
-    "headline": "TEAMSTERS TO RALLY AT NEW YORK CITY HALL AHEAD OF DELIVERY PROTECTION ACT VOTE",
+    "headline": "NYC lawmakers blindsided by Amazon ultimatum on controversial delivery bill: source",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797376080,
-    "url": "https://finance.yahoo.com/economy/policy/articles/teamsters-rally-york-city-hall-230800686.html?.tsrc=rss",
+    "ts": 1797460819,
+    "url": "https://nypost.com/2026/12/16/business/nyc-lawmakers-blindsided-by-amazon-ultimatum-on-controversial-delivery-bill/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/economy/policy/articles/teamsters-rally-york-city-hall-230800686.html?.tsrc=rss"
+     "https://nypost.com/2026/12/16/business/nyc-lawmakers-blindsided-by-amazon-ultimatum-on-controversial-delivery-bill/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Amazon’s 30-Minute Delivery Service Spreads to 300+ US Cities",
+   "label": "Amazon showdown in NYC: online retailer sticks to exit threat",
    "value": {
-    "headline": "Amazon’s 30-Minute Delivery Service Spreads to 300+ US Cities",
+    "headline": "Amazon showdown in NYC: online retailer sticks to exit threat",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797376025,
-    "url": "https://wwd.com/sourcing-journal/logistics/amazon-now-30-minute-delivery-300-us-cities-same-day-shipping-1239500813/?.tsrc=rss",
+    "ts": 1797456738,
+    "url": "https://finance.yahoo.com/economy/policy/articles/amazon-showdown-nyc-online-retailer-213218073.html?.tsrc=rss",
     "urls": [
-     "https://wwd.com/sourcing-journal/logistics/amazon-now-30-minute-delivery-300-us-cities-same-day-shipping-1239500813/?.tsrc=rss"
+     "https://finance.yahoo.com/economy/policy/articles/amazon-showdown-nyc-online-retailer-213218073.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
+   "label": "Nasdaq Adds 342 Points in Tech Stock Relief Rally: Stock Market Today",
    "value": {
-    "headline": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
+    "headline": "Nasdaq Adds 342 Points in Tech Stock Relief Rally: Stock Market Today",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797375056,
-    "url": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9&.tsrc=rss",
+    "ts": 1797455512,
+    "url": "https://www.kiplinger.com/investing/stocks/nasdaq-adds-342-points-in-tech-stock-relief-rally-stock-market-today?.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9&.tsrc=rss"
+     "https://www.kiplinger.com/investing/stocks/nasdaq-adds-342-points-in-tech-stock-relief-rally-stock-market-today?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 16 則（最高 1 來源確認）",
+   "label": "新聞聲量 20 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 16,
+    "headline_count": 20,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 7 篇 / 68 分 / 17 留言",
+   "label": "HN 討論熱度 10 篇 / 80 分 / 22 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 68,
-    "comments": 17,
-    "n": 7,
+    "points": 80,
+    "comments": 22,
+    "n": 10,
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -708,7 +731,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]
