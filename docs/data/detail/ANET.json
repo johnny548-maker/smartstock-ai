@@ -1,25 +1,9 @@
 {
  "stock": "ANET",
  "name": "Arista Networks",
- "price": 204.11,
- "change_pct": 7.16,
+ "price": 224.29,
+ "change_pct": 2.1,
  "ohlc": [
-  {
-   "time": "2026-09-23",
-   "o": 205.46,
-   "h": 206.48,
-   "l": 200.75,
-   "c": 203.47,
-   "v": 3965900
-  },
-  {
-   "time": "2026-09-24",
-   "o": 199.91,
-   "h": 206.54,
-   "l": 198.76,
-   "c": 205.7,
-   "v": 3556900
-  },
   {
    "time": "2026-09-25",
    "o": 208.85,
@@ -482,15 +466,28 @@
    "h": 206.22,
    "l": 194.45,
    "c": 204.11,
-   "v": 7978018
+   "v": 8204900
+  },
+  {
+   "time": "2026-12-17",
+   "o": 211.0,
+   "h": 219.97,
+   "l": 208.63,
+   "c": 219.67,
+   "v": 9363600
+  },
+  {
+   "time": "2026-12-18",
+   "o": 217.41,
+   "h": 226.2,
+   "l": 217.41,
+   "c": 224.29,
+   "v": 3282966
   }
  ],
  "sr": {
-  "price": 204.11,
-  "resistance": [
-   204.66,
-   206.13
-  ],
+  "price": 224.29,
+  "resistance": [],
   "support": [
    200.77,
    198.76
@@ -498,8 +495,6 @@
   "strong_support": 59.43
  },
  "spark": [
-  203.47,
-  205.7,
   206.55,
   204.92,
   202.86,
@@ -557,143 +552,13 @@
   189.56,
   189.23,
   190.48,
-  204.11
+  204.11,
+  219.67,
+  224.29
  ],
- "spark_start": "2026-09-23",
- "spark_end": "2026-12-16",
+ "spark_start": "2026-09-25",
+ "spark_end": "2026-12-18",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail",
- "overlays": [
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-   "value": {
-    "headline": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797463733,
-    "url": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures%3A-ai-leads.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures%3A-ai-leads.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-17",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Cathie Wood Just Sold $8 Million of Meta. I’d Hold, but Its Spending Plan Is the Risk",
-   "value": {
-    "headline": "Cathie Wood Just Sold $8 Million of Meta. I’d Hold, but Its Spending Plan Is the Risk",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797463229,
-    "url": "https://www.tikr.com/blog/cathie-wood-just-sold-8-million-of-meta?ref=yahoofinance&tlnk=yf-261216-jq7r4cr8&.tsrc=rss",
-    "urls": [
-     "https://www.tikr.com/blog/cathie-wood-just-sold-8-million-of-meta?ref=yahoofinance&tlnk=yf-261216-jq7r4cr8&.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-17",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Meta Met Its 2026 Data Center Capacity Target Early and Is Already Building for 2027. That’s Great News for Nvidia",
-   "value": {
-    "headline": "Meta Met Its 2026 Data Center Capacity Target Early and Is Already Building for 2027. That’s Great News for Nvidia",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797459684,
-    "url": "https://www.tikr.com/blog/meta-met-its-2026-data-center-capacity-target-early-and-is-already-building-for-2027-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261216-w8x9mw59&.tsrc=rss",
-    "urls": [
-     "https://www.tikr.com/blog/meta-met-its-2026-data-center-capacity-target-early-and-is-already-building-for-2027-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261216-w8x9mw59&.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-17",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Cisco Stock Is Making a Comeback Few Expected",
-   "value": {
-    "headline": "Cisco Stock Is Making a Comeback Few Expected",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797446636,
-    "url": "https://247wallst.com/investing/2026/12/16/cisco-stock-is-making-a-comeback-few-expected/?.tsrc=rss",
-    "urls": [
-     "https://247wallst.com/investing/2026/12/16/cisco-stock-is-making-a-comeback-few-expected/?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-17",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "3 Unstoppable AI Stocks to Buy Hand Over Fist in December",
-   "value": {
-    "headline": "3 Unstoppable AI Stocks to Buy Hand Over Fist in December",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797444301,
-    "url": "https://www.fool.com/investing/2026/12/16/3-unstoppable-ai-stocks-to-buy-hand-over-fist-in-december/?.tsrc=rss",
-    "urls": [
-     "https://www.fool.com/investing/2026/12/16/3-unstoppable-ai-stocks-to-buy-hand-over-fist-in-december/?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-17",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "sentiment",
-   "label": "新聞聲量 20 則（最高 1 來源確認）",
-   "value": {
-    "headline_count": 20,
-    "max_source_count": 1,
-    "distinct_sources": [
-     "yahoo_us"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-17",
-   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  },
-  {
-   "source": "sec_ftd",
-   "kind": "chip",
-   "label": "FTD 交割失敗偏高（連續 4 個交割日）",
-   "value": {
-    "total_shares": 73232,
-    "days": 4,
-    "max_shares": 35107,
-    "persistent": true,
-    "elevated": false
-   },
-   "severity": "warn",
-   "as_of": "2026-12-17",
-   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
-  }
- ]
+ "generated_for": "detail"
 }

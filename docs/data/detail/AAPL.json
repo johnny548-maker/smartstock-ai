@@ -1,25 +1,9 @@
 {
  "stock": "AAPL",
  "name": "蘋果",
- "price": 326.57,
- "change_pct": -0.34,
+ "price": 337.36,
+ "change_pct": 2.63,
  "ohlc": [
-  {
-   "time": "2026-09-23",
-   "o": 340.82,
-   "h": 341.54,
-   "l": 335.25,
-   "c": 336.76,
-   "v": 31658800
-  },
-  {
-   "time": "2026-09-24",
-   "o": 336.46,
-   "h": 338.65,
-   "l": 334.05,
-   "c": 335.66,
-   "v": 24733100
-  },
   {
    "time": "2026-09-25",
    "o": 335.78,
@@ -479,17 +463,33 @@
   {
    "time": "2026-12-16",
    "o": 326.58,
-   "h": 328.48,
+   "h": 328.5,
    "l": 323.2,
    "c": 326.57,
-   "v": 54126911
+   "v": 55215800
+  },
+  {
+   "time": "2026-12-17",
+   "o": 326.05,
+   "h": 329.9,
+   "l": 324.96,
+   "c": 328.73,
+   "v": 62507700
+  },
+  {
+   "time": "2026-12-18",
+   "o": 331.94,
+   "h": 337.6,
+   "l": 326.33,
+   "c": 337.36,
+   "v": 26721756
   }
  ],
  "sr": {
-  "price": 326.57,
+  "price": 337.36,
   "resistance": [
-   330.56,
-   334.45
+   342.73,
+   344.01
   ],
   "support": [
    325.56,
@@ -498,8 +498,6 @@
   "strong_support": 242.57
  },
  "spark": [
-  336.76,
-  335.66,
   340.81,
   338.14,
   329.15,
@@ -557,150 +555,168 @@
   338.65,
   332.67,
   327.68,
-  326.57
+  326.57,
+  328.73,
+  337.36
  ],
- "spark_start": "2026-09-23",
- "spark_end": "2026-12-16",
+ "spark_start": "2026-09-25",
+ "spark_end": "2026-12-18",
  "fundamental": {
-  "pe_trailing": 36.900566,
-  "pe_forward": 30.887342,
-  "eps_trailing": 8.85,
+  "pe_trailing": 37.569042,
+  "pe_forward": 31.908815,
+  "eps_trailing": 8.98,
   "eps_forward": 10.57294,
   "stale": false,
   "source": "yfinance"
  },
- "levels": null,
+ "levels": {
+  "entry": 337.36,
+  "stop": 323.99,
+  "target": 370.79,
+  "atr_bracket": 370.79,
+  "measured_move": 365.68,
+  "target_band": [
+   365.68,
+   370.79
+  ],
+  "stop_pct": -4.0,
+  "target_pct": 9.9,
+  "rr": 2.5,
+  "atr_pct": 2.0,
+  "swing_stop": 321.19,
+  "chandelier": 337.33,
+  "fib_targets": []
+ },
  "generated_for": "detail",
  "overlays": [
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Micron Technology (MU) Lands $8.5 Billion Advanced Memory Deal",
+   "label": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock?",
    "value": {
-    "headline": "Micron Technology (MU) Lands $8.5 Billion Advanced Memory Deal",
+    "headline": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797463356,
-    "url": "https://finance.yahoo.com/technology/articles/micron-technology-mu-lands-8-232236138.html?.tsrc=rss",
+    "ts": 1797607202,
+    "url": "https://www.fool.com/investing/2026/12/18/tsmc-s-november-revenue-surged-once-again-is-this-a-signal-to-buy-nvidia-stock/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/articles/micron-technology-mu-lands-8-232236138.html?.tsrc=rss"
+     "https://www.fool.com/investing/2026/12/18/tsmc-s-november-revenue-surged-once-again-is-this-a-signal-to-buy-nvidia-stock/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
+   "label": "MU Q1 Earnings: Buybacks, GARP Appeal, & Apple Deal",
    "value": {
-    "headline": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
+    "headline": "MU Q1 Earnings: Buybacks, GARP Appeal, & Apple Deal",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797459336,
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/?.tsrc=rss",
+    "ts": 1797606480,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/mu-q1-earnings-buybacks-garp-150800726.html?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/mu-q1-earnings-buybacks-garp-150800726.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Opinion: “Apple Underperforms” in 2027, per Ed Elson. Is Its Premium Multiple Finally the Problem?",
+   "label": "Stocks mixed as tech-driven Wall Street rally pauses",
    "value": {
-    "headline": "Opinion: “Apple Underperforms” in 2027, per Ed Elson. Is Its Premium Multiple Finally the Problem?",
+    "headline": "Stocks mixed as tech-driven Wall Street rally pauses",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797458369,
-    "url": "https://www.tikr.com/blog/opinion-apple-underperforms-in-2027-per-ed-elson-is-its-premium-multiple-finally-the-problem?ref=yahoofinance&tlnk=yf-261216-4cwpf3hp&.tsrc=rss",
+    "ts": 1797606135,
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html?.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/opinion-apple-underperforms-in-2027-per-ed-elson-is-its-premium-multiple-finally-the-problem?ref=yahoofinance&tlnk=yf-261216-4cwpf3hp&.tsrc=rss"
+     "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Update: US Equity Indexes Advance as Chipmakers Bounce Amid Rising Treasury Yields, Surging Dollar",
+   "label": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with App",
    "value": {
-    "headline": "Update: US Equity Indexes Advance as Chipmakers Bounce Amid Rising Treasury Yields, Surging Dollar",
+    "headline": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797458253,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-chipmakers-215733546.html?.tsrc=rss",
+    "ts": 1797604800,
+    "url": "https://finance.yahoo.com/technology/articles/system-chip-soc-global-strategic-144000723.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-chipmakers-215733546.html?.tsrc=rss"
+     "https://finance.yahoo.com/technology/articles/system-chip-soc-global-strategic-144000723.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Apple's $8.5 Billion Bet on Micron Could Help Rewrite the Memory Chip Cycle",
+   "label": "Is Symbotic's Walmart Exposure a Concern for Investors?",
    "value": {
-    "headline": "Apple's $8.5 Billion Bet on Micron Could Help Rewrite the Memory Chip Cycle",
+    "headline": "Is Symbotic's Walmart Exposure a Concern for Investors?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797457500,
-    "url": "https://www.marketbeat.com/articles/apples-85-billion-bet-on-micron-could-help-rewrite-the-memory-chip-cycle/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+    "ts": 1797604560,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/symbotics-walmart-exposure-concern-investors-143600319.html?.tsrc=rss",
     "urls": [
-     "https://www.marketbeat.com/articles/apples-85-billion-bet-on-micron-could-help-rewrite-the-memory-chip-cycle/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/symbotics-walmart-exposure-concern-investors-143600319.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 15 則（最高 1 來源確認）",
+   "label": "新聞聲量 19 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 15,
+    "headline_count": 19,
     "max_source_count": 1,
     "distinct_sources": [
-     "cna",
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 52 分 / 6 留言",
+   "label": "HN 討論熱度 20 篇 / 94 分 / 19 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 52,
-    "comments": 6,
+    "points": 94,
+    "comments": 19,
     "n": 20,
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -715,7 +731,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

@@ -1,25 +1,9 @@
 {
  "stock": "MSFT",
  "name": "微軟",
- "price": 422.29,
- "change_pct": 0.0,
+ "price": 450.27,
+ "change_pct": 2.52,
  "ohlc": [
-  {
-   "time": "2026-09-23",
-   "o": 499.79,
-   "h": 508.46,
-   "l": 494.92,
-   "c": 499.62,
-   "v": 19445600
-  },
-  {
-   "time": "2026-09-24",
-   "o": 494.12,
-   "h": 497.94,
-   "l": 490.27,
-   "c": 496.97,
-   "v": 16657600
-  },
   {
    "time": "2026-09-25",
    "o": 498.08,
@@ -478,28 +462,42 @@
   },
   {
    "time": "2026-12-16",
-   "o": 422.92,
+   "o": 423.4,
    "h": 426.3,
    "l": 418.67,
    "c": 422.29,
-   "v": 30847529
+   "v": 31134600
+  },
+  {
+   "time": "2026-12-17",
+   "o": 431.29,
+   "h": 441.96,
+   "l": 430.91,
+   "c": 439.2,
+   "v": 35551100
+  },
+  {
+   "time": "2026-12-18",
+   "o": 445.0,
+   "h": 451.06,
+   "l": 441.78,
+   "c": 450.27,
+   "v": 13339253
   }
  ],
  "sr": {
-  "price": 422.29,
+  "price": 450.27,
   "resistance": [
-   425.43,
-   427.36
+   464.55,
+   477.83
   ],
   "support": [
-   408.96,
-   408.85
+   446.13,
+   435.07
   ],
   "strong_support": 347.87
  },
  "spark": [
-  499.62,
-  496.97,
   515.17,
   508.24,
   507.98,
@@ -557,16 +555,18 @@
   439.91,
   428.19,
   422.28,
-  422.29
+  422.29,
+  439.2,
+  450.27
  ],
- "spark_start": "2026-09-23",
- "spark_end": "2026-12-16",
+ "spark_start": "2026-09-25",
+ "spark_end": "2026-12-18",
  "fundamental": {
-  "pe_trailing": 22.039665,
-  "pe_forward": 17.429558,
+  "pe_trailing": 23.500782,
+  "pe_forward": 18.585047,
   "eps_trailing": 19.16,
   "eps_forward": 24.22781,
-  "stale": true,
+  "stale": false,
   "source": "yfinance"
  },
  "levels": null,
@@ -575,101 +575,101 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125",
+   "label": "Top strategist picks Amazon over Nvidia for 2027",
    "value": {
-    "headline": "Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125?",
+    "headline": "Top strategist picks Amazon over Nvidia for 2027",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797454667,
-    "url": "https://247wallst.com/investing/2026/12/16/oracle-is-down-42-this-year-even-after-a-15-rebound-in-the-past-week-what-will-it-take-to-get-orcl-stock-back-to-125/?.tsrc=rss",
+    "ts": 1797609721,
+    "url": "https://www.thestreet.com/investing/top-strategist-picks-amazon-over-nvidia-for-2027?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/2026/12/16/oracle-is-down-42-this-year-even-after-a-15-rebound-in-the-past-week-what-will-it-take-to-get-orcl-stock-back-to-125/?.tsrc=rss"
+     "https://www.thestreet.com/investing/top-strategist-picks-amazon-over-nvidia-for-2027?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
+   "label": "Why Did Oracle Stock Jump?",
    "value": {
-    "headline": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
+    "headline": "Why Did Oracle Stock Jump?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797453468,
-    "url": "https://247wallst.com/investing/2026/12/16/microsoft-was-the-one-stock-retirees-never-worried-about-it-just-fell-23-in-six-weeks/?.tsrc=rss",
+    "ts": 1797609282,
+    "url": "https://www.trefis.com/stock/orcl/articles/636811/why-did-oracle-stock-jump/2026-12-18?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/2026/12/16/microsoft-was-the-one-stock-retirees-never-worried-about-it-just-fell-23-in-six-weeks/?.tsrc=rss"
+     "https://www.trefis.com/stock/orcl/articles/636811/why-did-oracle-stock-jump/2026-12-18?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Energy watchdog Ofgem targeted by cyber attack",
+   "label": "Can Amazon Stock Gain 30% In Three Years?",
    "value": {
-    "headline": "Energy watchdog Ofgem targeted by cyber attack",
+    "headline": "Can Amazon Stock Gain 30% In Three Years?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797452140,
-    "url": "https://uk.finance.yahoo.com/news/energy-watchdog-ofgem-targeted-cyber-201540161.html?.tsrc=rss",
+    "ts": 1797609282,
+    "url": "https://www.trefis.com/stock/amzn/articles/636784/can-amazon-stock-jump-30/2026-12-18?.tsrc=rss",
     "urls": [
-     "https://uk.finance.yahoo.com/news/energy-watchdog-ofgem-targeted-cyber-201540161.html?.tsrc=rss"
+     "https://www.trefis.com/stock/amzn/articles/636784/can-amazon-stock-jump-30/2026-12-18?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Microsoft’s Satya Nadella Just Poked a Hole in Wall Street’s Trillion-Dollar AI Spending Spree",
+   "label": "Microsoft’s Copilot Reportedly Has 38 Million Paid Seats, and Growth Is Slowing. That’s a Problem for Its AI Payback",
    "value": {
-    "headline": "Microsoft’s Satya Nadella Just Poked a Hole in Wall Street’s Trillion-Dollar AI Spending Spree",
+    "headline": "Microsoft’s Copilot Reportedly Has 38 Million Paid Seats, and Growth Is Slowing. That’s a Problem for Its AI Payback",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797451821,
-    "url": "https://247wallst.com/investing/2026/12/16/microsofts-satya-nadella-just-poked-a-hole-in-wall-streets-trillion-dollar-ai-spending-spree/?.tsrc=rss",
+    "ts": 1797609084,
+    "url": "https://www.tikr.com/blog/microsofts-copilot-reportedly-has-38-million-paid-seats-and-growth-is-slowing-thats-a-problem-for-its-ai-payback?ref=yahoofinance&tlnk=yf-261218-5qx42g6h&.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/2026/12/16/microsofts-satya-nadella-just-poked-a-hole-in-wall-streets-trillion-dollar-ai-spending-spree/?.tsrc=rss"
+     "https://www.tikr.com/blog/microsofts-copilot-reportedly-has-38-million-paid-seats-and-growth-is-slowing-thats-a-problem-for-its-ai-payback?ref=yahoofinance&tlnk=yf-261218-5qx42g6h&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Oracle Is Rising After Earnings. Is the Worst Over for a Stock Down 46% This Year?",
+   "label": "What Explains The Move In Palantir Stock?",
    "value": {
-    "headline": "Oracle Is Rising After Earnings. Is the Worst Over for a Stock Down 46% This Year?",
+    "headline": "What Explains The Move In Palantir Stock?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797450459,
-    "url": "https://247wallst.com/investing/2026/12/16/oracle-is-rising-after-earnings-is-the-worst-over-for-a-stock-down-46-this-year/?.tsrc=rss",
+    "ts": 1797608632,
+    "url": "https://www.trefis.com/stock/pltr/articles/636752/what-explains-the-move-in-palantir-stock/2026-12-18?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/2026/12/16/oracle-is-rising-after-earnings-is-the-worst-over-for-a-stock-down-46-this-year/?.tsrc=rss"
+     "https://www.trefis.com/stock/pltr/articles/636752/what-explains-the-move-in-palantir-stock/2026-12-18?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -684,7 +684,7 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
@@ -699,7 +699,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

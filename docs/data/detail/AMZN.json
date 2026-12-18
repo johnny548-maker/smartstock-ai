@@ -1,25 +1,9 @@
 {
  "stock": "AMZN",
  "name": "亞馬遜",
- "price": 250.29,
- "change_pct": -0.23,
+ "price": 265.49,
+ "change_pct": 2.34,
  "ohlc": [
-  {
-   "time": "2026-09-23",
-   "o": 253.0,
-   "h": 253.99,
-   "l": 247.76,
-   "c": 249.27,
-   "v": 44209200
-  },
-  {
-   "time": "2026-09-24",
-   "o": 246.02,
-   "h": 250.43,
-   "l": 245.6,
-   "c": 249.38,
-   "v": 33040100
-  },
   {
    "time": "2026-09-25",
    "o": 248.56,
@@ -478,28 +462,42 @@
   },
   {
    "time": "2026-12-16",
-   "o": 249.71,
-   "h": 251.01,
+   "o": 249.81,
+   "h": 251.8,
    "l": 245.56,
    "c": 250.29,
-   "v": 49478511
+   "v": 49620500
+  },
+  {
+   "time": "2026-12-17",
+   "o": 254.8,
+   "h": 260.3,
+   "l": 253.87,
+   "c": 259.43,
+   "v": 47497400
+  },
+  {
+   "time": "2026-12-18",
+   "o": 260.82,
+   "h": 265.89,
+   "l": 258.89,
+   "c": 265.49,
+   "v": 22346879
   }
  ],
  "sr": {
-  "price": 250.29,
+  "price": 265.49,
   "resistance": [
-   255.36,
-   256.18
+   266.4,
+   267.0
   ],
   "support": [
-   249.19,
-   248.6
+   257.04,
+   256.16
   ],
   "strong_support": 196.0
  },
  "spark": [
-  249.27,
-  249.38,
   249.67,
   246.15,
   246.67,
@@ -557,34 +555,36 @@
   252.39,
   253.28,
   250.87,
-  250.29
+  250.29,
+  259.43,
+  265.49
  ],
- "spark_start": "2026-09-23",
- "spark_end": "2026-12-16",
+ "spark_start": "2026-09-25",
+ "spark_end": "2026-12-18",
  "fundamental": {
-  "pe_trailing": 19.911694,
-  "pe_forward": 22.896532,
+  "pe_trailing": 21.120653,
+  "pe_forward": 24.286718,
   "eps_trailing": 12.57,
   "eps_forward": 10.93135,
   "stale": false,
   "source": "yfinance"
  },
  "levels": {
-  "entry": 250.29,
-  "stop": 235.68,
-  "target": 286.82,
-  "atr_bracket": 286.82,
+  "entry": 265.49,
+  "stop": 250.9,
+  "target": 301.98,
+  "atr_bracket": 301.98,
   "measured_move": 270.79,
   "target_band": [
    270.79,
-   286.82
+   301.98
   ],
-  "stop_pct": -5.8,
-  "target_pct": 14.6,
+  "stop_pct": -5.5,
+  "target_pct": 13.7,
   "rr": 2.5,
-  "atr_pct": 2.9,
-  "swing_stop": 247.0,
-  "chandelier": 247.07,
+  "atr_pct": 2.7,
+  "swing_stop": 243.37,
+  "chandelier": 246.81,
   "fib_targets": []
  },
  "generated_for": "detail",
@@ -592,131 +592,131 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
+   "label": "Top strategist picks Amazon over Nvidia for 2027",
    "value": {
-    "headline": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
+    "headline": "Top strategist picks Amazon over Nvidia for 2027",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797463202,
-    "url": "https://www.fool.com/investing/2026/12/16/this-wall-street-analyst-s-top-3-picks-for-2027-are-too-good-to-ignore-i-d-be-buying-all-3-of-these-ai-stock-right-now/?.tsrc=rss",
+    "ts": 1797609721,
+    "url": "https://www.thestreet.com/investing/top-strategist-picks-amazon-over-nvidia-for-2027?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/12/16/this-wall-street-analyst-s-top-3-picks-for-2027-are-too-good-to-ignore-i-d-be-buying-all-3-of-these-ai-stock-right-now/?.tsrc=rss"
+     "https://www.thestreet.com/investing/top-strategist-picks-amazon-over-nvidia-for-2027?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Lumentum Soars 8% With Marvell as China Says Trump Is “Willing to Export More Chips”",
+   "label": "Can Amazon Stock Gain 30% In Three Years?",
    "value": {
-    "headline": "Lumentum Soars 8% With Marvell as China Says Trump Is “Willing to Export More Chips”",
+    "headline": "Can Amazon Stock Gain 30% In Three Years?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797462183,
-    "url": "https://www.tikr.com/blog/lumentum-soars-8-with-marvell-as-china-says-trump-is-willing-to-export-more-chips?ref=yahoofinance&tlnk=yf-261216-72932fjx&.tsrc=rss",
+    "ts": 1797609282,
+    "url": "https://www.trefis.com/stock/amzn/articles/636784/can-amazon-stock-jump-30/2026-12-18?.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/lumentum-soars-8-with-marvell-as-china-says-trump-is-willing-to-export-more-chips?ref=yahoofinance&tlnk=yf-261216-72932fjx&.tsrc=rss"
+     "https://www.trefis.com/stock/amzn/articles/636784/can-amazon-stock-jump-30/2026-12-18?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "NYC lawmakers blindsided by Amazon ultimatum on controversial delivery bill: source",
+   "label": "Amazon Threatens to Serve New York City “From Surrounding Areas Instead.” UPS Could Be the Real Winner",
    "value": {
-    "headline": "NYC lawmakers blindsided by Amazon ultimatum on controversial delivery bill: source",
+    "headline": "Amazon Threatens to Serve New York City “From Surrounding Areas Instead.” UPS Could Be the Real Winner",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797460819,
-    "url": "https://nypost.com/2026/12/16/business/nyc-lawmakers-blindsided-by-amazon-ultimatum-on-controversial-delivery-bill/?.tsrc=rss",
+    "ts": 1797608490,
+    "url": "https://www.tikr.com/blog/amazon-threatens-to-serve-new-york-city-from-surrounding-areas-instead-ups-could-be-the-real-winner?ref=yahoofinance&tlnk=yf-261218-qxx49qr8&.tsrc=rss",
     "urls": [
-     "https://nypost.com/2026/12/16/business/nyc-lawmakers-blindsided-by-amazon-ultimatum-on-controversial-delivery-bill/?.tsrc=rss"
+     "https://www.tikr.com/blog/amazon-threatens-to-serve-new-york-city-from-surrounding-areas-instead-ups-could-be-the-real-winner?ref=yahoofinance&tlnk=yf-261218-qxx49qr8&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Amazon showdown in NYC: online retailer sticks to exit threat",
+   "label": "Wall Street needs you to think Anthropic stock is the next Amazon",
    "value": {
-    "headline": "Amazon showdown in NYC: online retailer sticks to exit threat",
+    "headline": "Wall Street needs you to think Anthropic stock is the next Amazon",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797456738,
-    "url": "https://finance.yahoo.com/economy/policy/articles/amazon-showdown-nyc-online-retailer-213218073.html?.tsrc=rss",
+    "ts": 1797608220,
+    "url": "https://www.thestreet.com/investing/stocks/wall-street-needs-you-to-think-anthropic-stock-is-the-next-amazon?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/economy/policy/articles/amazon-showdown-nyc-online-retailer-213218073.html?.tsrc=rss"
+     "https://www.thestreet.com/investing/stocks/wall-street-needs-you-to-think-anthropic-stock-is-the-next-amazon?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Nasdaq Adds 342 Points in Tech Stock Relief Rally: Stock Market Today",
+   "label": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
    "value": {
-    "headline": "Nasdaq Adds 342 Points in Tech Stock Relief Rally: Stock Market Today",
+    "headline": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797455512,
-    "url": "https://www.kiplinger.com/investing/stocks/nasdaq-adds-342-points-in-tech-stock-relief-rally-stock-market-today?.tsrc=rss",
+    "ts": 1797606720,
+    "url": "https://finance.yahoo.com/m/1ac7f628-c74c-3eb9-afda-23c88476d978/tesla-cybercab-crash-is-a.html?.tsrc=rss",
     "urls": [
-     "https://www.kiplinger.com/investing/stocks/nasdaq-adds-342-points-in-tech-stock-relief-rally-stock-market-today?.tsrc=rss"
+     "https://finance.yahoo.com/m/1ac7f628-c74c-3eb9-afda-23c88476d978/tesla-cybercab-crash-is-a.html?.tsrc=rss"
     ]
    },
-   "severity": "info",
-   "as_of": "2026-12-17",
+   "severity": "warn",
+   "as_of": "2026-12-18",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 20 則（最高 1 來源確認）",
+   "label": "新聞聲量 17 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 20,
+    "headline_count": 17,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 10 篇 / 80 分 / 22 留言",
+   "label": "HN 討論熱度 11 篇 / 66 分 / 18 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 80,
-    "comments": 22,
-    "n": 10,
+    "points": 66,
+    "comments": 18,
+    "n": 11,
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -731,7 +731,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]
