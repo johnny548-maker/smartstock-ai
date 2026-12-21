@@ -1,17 +1,9 @@
 {
  "stock": "3167",
  "name": "大量",
- "price": 573.0,
- "change_pct": 9.98,
+ "price": 537.0,
+ "change_pct": -6.28,
  "ohlc": [
-  {
-   "time": "2026-09-21",
-   "o": 834.0,
-   "h": 836.0,
-   "l": 805.0,
-   "c": 806.0,
-   "v": 3000019
-  },
   {
    "time": "2026-09-22",
    "o": 815.0,
@@ -483,10 +475,18 @@
    "l": 541.0,
    "c": 573.0,
    "v": 5045460
+  },
+  {
+   "time": "2026-12-18",
+   "o": 593.0,
+   "h": 599.0,
+   "l": 521.0,
+   "c": 537.0,
+   "v": 7058035
   }
  ],
  "sr": {
-  "price": 573.0,
+  "price": 537.0,
   "resistance": [
    655.0,
    716.52
@@ -498,7 +498,6 @@
   "strong_support": 58.24
  },
  "spark": [
-  806.0,
   864.0,
   890.0,
   949.0,
@@ -557,10 +556,11 @@
   522.0,
   498.5,
   521.0,
-  573.0
+  573.0,
+  537.0
  ],
- "spark_start": "2026-09-21",
- "spark_end": "2026-12-17",
+ "spark_start": "2026-09-22",
+ "spark_end": "2026-12-18",
  "fundamental": {
   "rev_yoy": 191.0,
   "rev_accel": true,
@@ -575,13 +575,48 @@
    "kind": "chip",
    "label": "融券佔流通股 0.00%",
    "value": {
-    "short_today": 20,
+    "short_today": 17,
     "outstanding": 89513491,
-    "short_pct": 2.23430007885627e-05
+    "short_pct": 1.8991550670278296e-05
    },
    "severity": "info",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "note": "融券餘額佔已發行股數比率，資訊性籌碼 overlay；需回測驗證後才加權"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "大量科技看2027年營運仍高速成長 訂單直透2027年下半年以後",
+   "value": {
+    "headline": "大量科技看2027年營運仍高速成長 訂單直透2027年下半年以後",
+    "sources": [
+     "cnyes"
+    ],
+    "source_count": 1,
+    "ts": 1797848517,
+    "url": "cnyes:6700589",
+    "urls": [
+     "cnyes:6700589"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-21",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 1 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 1,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "cnyes"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-21",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   }
  ],
  "trends": {
@@ -1149,6 +1184,10 @@
    {
     "t": "2026-12-18",
     "v": 1567
+   },
+   {
+    "t": "2026-12-21",
+    "v": 1310
    }
   ],
   "holder_pct": [

@@ -1,17 +1,9 @@
 {
  "stock": "AAPL",
  "name": "蘋果",
- "price": 337.36,
- "change_pct": 2.63,
+ "price": 341.15,
+ "change_pct": 1.0,
  "ohlc": [
-  {
-   "time": "2026-09-25",
-   "o": 335.78,
-   "h": 341.41,
-   "l": 334.28,
-   "c": 340.81,
-   "v": 30002500
-  },
   {
    "time": "2026-09-28",
    "o": 340.11,
@@ -474,31 +466,38 @@
    "h": 329.9,
    "l": 324.96,
    "c": 328.73,
-   "v": 62507700
+   "v": 62630900
   },
   {
    "time": "2026-12-18",
-   "o": 331.94,
-   "h": 337.6,
+   "o": 331.72,
+   "h": 338.8,
    "l": 326.33,
-   "c": 337.36,
-   "v": 26721756
+   "c": 337.76,
+   "v": 146100300
+  },
+  {
+   "time": "2026-12-21",
+   "o": 336.21,
+   "h": 341.92,
+   "l": 336.11,
+   "c": 341.15,
+   "v": 18388385
   }
  ],
  "sr": {
-  "price": 337.36,
+  "price": 341.15,
   "resistance": [
    342.73,
    344.01
   ],
   "support": [
-   325.56,
-   325.08
+   340.56,
+   338.44
   ],
   "strong_support": 242.57
  },
  "spark": [
-  340.81,
   338.14,
   329.15,
   332.77,
@@ -557,167 +556,137 @@
   327.68,
   326.57,
   328.73,
-  337.36
+  337.76,
+  341.15
  ],
- "spark_start": "2026-09-25",
- "spark_end": "2026-12-18",
+ "spark_start": "2026-09-28",
+ "spark_end": "2026-12-21",
  "fundamental": {
-  "pe_trailing": 37.569042,
-  "pe_forward": 31.908815,
-  "eps_trailing": 8.98,
+  "pe_trailing": 36.961235,
+  "pe_forward": 32.26654,
+  "eps_trailing": 9.23,
   "eps_forward": 10.57294,
   "stale": false,
   "source": "yfinance"
  },
- "levels": {
-  "entry": 337.36,
-  "stop": 323.99,
-  "target": 370.79,
-  "atr_bracket": 370.79,
-  "measured_move": 365.68,
-  "target_band": [
-   365.68,
-   370.79
-  ],
-  "stop_pct": -4.0,
-  "target_pct": 9.9,
-  "rr": 2.5,
-  "atr_pct": 2.0,
-  "swing_stop": 321.19,
-  "chandelier": 337.33,
-  "fib_targets": []
- },
+ "levels": null,
  "generated_for": "detail",
  "overlays": [
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock?",
+   "label": "Missed Apple's Run? What Holders Had To Believe",
    "value": {
-    "headline": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock?",
+    "headline": "Missed Apple's Run? What Holders Had To Believe",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797607202,
-    "url": "https://www.fool.com/investing/2026/12/18/tsmc-s-november-revenue-surged-once-again-is-this-a-signal-to-buy-nvidia-stock/?.tsrc=rss",
+    "ts": 1797880150,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/missed-apples-run-holders-had-190910920.html?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/12/18/tsmc-s-november-revenue-surged-once-again-is-this-a-signal-to-buy-nvidia-stock/?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/missed-apples-run-holders-had-190910920.html?.tsrc=rss"
     ]
    },
-   "severity": "info",
-   "as_of": "2026-12-18",
+   "severity": "warn",
+   "as_of": "2026-12-21",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "MU Q1 Earnings: Buybacks, GARP Appeal, & Apple Deal",
+   "label": "Equal Weight Beat The S&P 500. Switch Now?",
    "value": {
-    "headline": "MU Q1 Earnings: Buybacks, GARP Appeal, & Apple Deal",
+    "headline": "Equal Weight Beat The S&P 500. Switch Now?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797606480,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/mu-q1-earnings-buybacks-garp-150800726.html?.tsrc=rss",
+    "ts": 1797879609,
+    "url": "https://www.trefis.com/stock/rsp/articles/637018/equal-weight-beat-the-s-p-500-switch-now/2026-12-21?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/mu-q1-earnings-buybacks-garp-150800726.html?.tsrc=rss"
+     "https://www.trefis.com/stock/rsp/articles/637018/equal-weight-beat-the-s-p-500-switch-now/2026-12-21?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Stocks mixed as tech-driven Wall Street rally pauses",
+   "label": "Top Bank Picks Palantir, Microsoft and Other 3 as AI Winners for 2027",
    "value": {
-    "headline": "Stocks mixed as tech-driven Wall Street rally pauses",
+    "headline": "Top Bank Picks Palantir, Microsoft and Other 3 as AI Winners for 2027",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797606135,
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html?.tsrc=rss",
+    "ts": 1797875669,
+    "url": "https://finance.yahoo.com/technology/ai/articles/top-bank-picks-palantir-microsoft-175429873.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html?.tsrc=rss"
+     "https://finance.yahoo.com/technology/ai/articles/top-bank-picks-palantir-microsoft-175429873.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with App",
+   "label": "Nvidia Rose 1%, but Amazon’s 20-Year Nuclear Power Deal Sent Vistra Stock Up 6%",
    "value": {
-    "headline": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
+    "headline": "Nvidia Rose 1%, but Amazon’s 20-Year Nuclear Power Deal Sent Vistra Stock Up 6%",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797604800,
-    "url": "https://finance.yahoo.com/technology/articles/system-chip-soc-global-strategic-144000723.html?.tsrc=rss",
+    "ts": 1797874200,
+    "url": "https://247wallst.com/investing/2026/12/21/nvidia-rose-1-but-amazons-20-year-nuclear-power-deal-sent-vistra-stock-up-6/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/articles/system-chip-soc-global-strategic-144000723.html?.tsrc=rss"
+     "https://247wallst.com/investing/2026/12/21/nvidia-rose-1-but-amazons-20-year-nuclear-power-deal-sent-vistra-stock-up-6/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Is Symbotic's Walmart Exposure a Concern for Investors?",
+   "label": "Who Really Owns 5 of America’s Biggest Companies?",
    "value": {
-    "headline": "Is Symbotic's Walmart Exposure a Concern for Investors?",
+    "headline": "Who Really Owns 5 of America’s Biggest Companies?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797604560,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/symbotics-walmart-exposure-concern-investors-143600319.html?.tsrc=rss",
+    "ts": 1797873366,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/really-owns-5-america-biggest-171606701.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/symbotics-walmart-exposure-concern-investors-143600319.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/really-owns-5-america-biggest-171606701.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "label": "新聞聲量 20 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 19,
+    "headline_count": 20,
     "max_source_count": 1,
     "distinct_sources": [
+     "udn",
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  },
-  {
-   "source": "hackernews",
-   "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 94 分 / 19 留言",
-   "value": {
-    "metric": "hn_buzz",
-    "points": 94,
-    "comments": 19,
-    "n": 20,
-    "window_hours": 72
-   },
-   "severity": "info",
-   "as_of": "2026-12-18",
-   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
    "source": "sec_ftd",
@@ -731,7 +700,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

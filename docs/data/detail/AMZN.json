@@ -1,17 +1,9 @@
 {
  "stock": "AMZN",
  "name": "亞馬遜",
- "price": 265.49,
- "change_pct": 2.34,
+ "price": 268.64,
+ "change_pct": 1.61,
  "ohlc": [
-  {
-   "time": "2026-09-25",
-   "o": 248.56,
-   "h": 250.88,
-   "l": 247.18,
-   "c": 249.67,
-   "v": 34263900
-  },
   {
    "time": "2026-09-28",
    "o": 246.63,
@@ -474,22 +466,30 @@
    "h": 260.3,
    "l": 253.87,
    "c": 259.43,
-   "v": 47497400
+   "v": 47635400
   },
   {
    "time": "2026-12-18",
-   "o": 260.82,
-   "h": 265.89,
+   "o": 260.9,
+   "h": 266.71,
    "l": 258.89,
-   "c": 265.49,
-   "v": 22346879
+   "c": 264.38,
+   "v": 89609600
+  },
+  {
+   "time": "2026-12-21",
+   "o": 268.06,
+   "h": 269.63,
+   "l": 267.03,
+   "c": 268.64,
+   "v": 20167347
   }
  ],
  "sr": {
-  "price": 265.49,
+  "price": 268.64,
   "resistance": [
-   266.4,
-   267.0
+   274.0,
+   274.75
   ],
   "support": [
    257.04,
@@ -498,7 +498,6 @@
   "strong_support": 196.0
  },
  "spark": [
-  249.67,
   246.15,
   246.67,
   249.15,
@@ -557,34 +556,35 @@
   250.87,
   250.29,
   259.43,
-  265.49
+  264.38,
+  268.64
  ],
- "spark_start": "2026-09-25",
- "spark_end": "2026-12-18",
+ "spark_start": "2026-09-28",
+ "spark_end": "2026-12-21",
  "fundamental": {
-  "pe_trailing": 21.120653,
-  "pe_forward": 24.286718,
-  "eps_trailing": 12.57,
+  "pe_trailing": 21.718676,
+  "pe_forward": 24.57702,
+  "eps_trailing": 12.37,
   "eps_forward": 10.93135,
   "stale": false,
   "source": "yfinance"
  },
  "levels": {
-  "entry": 265.49,
-  "stop": 250.9,
-  "target": 301.98,
-  "atr_bracket": 301.98,
+  "entry": 268.64,
+  "stop": 254.87,
+  "target": 303.06,
+  "atr_bracket": 303.06,
   "measured_move": 270.79,
   "target_band": [
    270.79,
-   301.98
+   303.06
   ],
-  "stop_pct": -5.5,
-  "target_pct": 13.7,
+  "stop_pct": -5.1,
+  "target_pct": 12.8,
   "rr": 2.5,
-  "atr_pct": 2.7,
-  "swing_stop": 243.37,
-  "chandelier": 246.81,
+  "atr_pct": 2.6,
+  "swing_stop": 243.49,
+  "chandelier": 247.4,
   "fib_targets": []
  },
  "generated_for": "detail",
@@ -592,132 +592,117 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Top strategist picks Amazon over Nvidia for 2027",
+   "label": "Amazon Signs a 20-Year, 1,872 MW Nuclear Deal, Sending Vistra Stock Up 5%",
    "value": {
-    "headline": "Top strategist picks Amazon over Nvidia for 2027",
+    "headline": "Amazon Signs a 20-Year, 1,872 MW Nuclear Deal, Sending Vistra Stock Up 5%",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797609721,
-    "url": "https://www.thestreet.com/investing/top-strategist-picks-amazon-over-nvidia-for-2027?.tsrc=rss",
+    "ts": 1797881194,
+    "url": "https://finance.yahoo.com/energy/articles/amazon-signs-20-1-872-192634558.html?.tsrc=rss",
     "urls": [
-     "https://www.thestreet.com/investing/top-strategist-picks-amazon-over-nvidia-for-2027?.tsrc=rss"
+     "https://finance.yahoo.com/energy/articles/amazon-signs-20-1-872-192634558.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Can Amazon Stock Gain 30% In Three Years?",
+   "label": "Amazon Stock Rises as It Locks In 1,872 MW of Nuclear Power",
    "value": {
-    "headline": "Can Amazon Stock Gain 30% In Three Years?",
+    "headline": "Amazon Stock Rises as It Locks In 1,872 MW of Nuclear Power",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797609282,
-    "url": "https://www.trefis.com/stock/amzn/articles/636784/can-amazon-stock-jump-30/2026-12-18?.tsrc=rss",
+    "ts": 1797881154,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-rises-locks-1-192554434.html?.tsrc=rss",
     "urls": [
-     "https://www.trefis.com/stock/amzn/articles/636784/can-amazon-stock-jump-30/2026-12-18?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-rises-locks-1-192554434.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Amazon Threatens to Serve New York City “From Surrounding Areas Instead.” UPS Could Be the Real Winner",
+   "label": "Amazon Ends Ban On Outside AI Agents With Partnership With Startup Instinct",
    "value": {
-    "headline": "Amazon Threatens to Serve New York City “From Surrounding Areas Instead.” UPS Could Be the Real Winner",
+    "headline": "Amazon Ends Ban On Outside AI Agents With Partnership With Startup Instinct",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797608490,
-    "url": "https://www.tikr.com/blog/amazon-threatens-to-serve-new-york-city-from-surrounding-areas-instead-ups-could-be-the-real-winner?ref=yahoofinance&tlnk=yf-261218-qxx49qr8&.tsrc=rss",
+    "ts": 1797880942,
+    "url": "https://stocktwits.com/news-articles/markets/equity/amazon-ends-ban-on-outside-ai-agents-with-partnership-with-startup-instinct/cNdQS2HRaE0?.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/amazon-threatens-to-serve-new-york-city-from-surrounding-areas-instead-ups-could-be-the-real-winner?ref=yahoofinance&tlnk=yf-261218-qxx49qr8&.tsrc=rss"
+     "https://stocktwits.com/news-articles/markets/equity/amazon-ends-ban-on-outside-ai-agents-with-partnership-with-startup-instinct/cNdQS2HRaE0?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Wall Street needs you to think Anthropic stock is the next Amazon",
+   "label": "Sector Update: Energy Stocks Gain Monday Afternoon",
    "value": {
-    "headline": "Wall Street needs you to think Anthropic stock is the next Amazon",
+    "headline": "Sector Update: Energy Stocks Gain Monday Afternoon",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797608220,
-    "url": "https://www.thestreet.com/investing/stocks/wall-street-needs-you-to-think-anthropic-stock-is-the-next-amazon?.tsrc=rss",
+    "ts": 1797879844,
+    "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-monday-190404925.html?.tsrc=rss",
     "urls": [
-     "https://www.thestreet.com/investing/stocks/wall-street-needs-you-to-think-anthropic-stock-is-the-next-amazon?.tsrc=rss"
+     "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-monday-190404925.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
+   "label": "Equal Weight Beat The S&P 500. Switch Now?",
    "value": {
-    "headline": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
+    "headline": "Equal Weight Beat The S&P 500. Switch Now?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1797606720,
-    "url": "https://finance.yahoo.com/m/1ac7f628-c74c-3eb9-afda-23c88476d978/tesla-cybercab-crash-is-a.html?.tsrc=rss",
+    "ts": 1797879609,
+    "url": "https://www.trefis.com/stock/rsp/articles/637018/equal-weight-beat-the-s-p-500-switch-now/2026-12-21?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/m/1ac7f628-c74c-3eb9-afda-23c88476d978/tesla-cybercab-crash-is-a.html?.tsrc=rss"
+     "https://www.trefis.com/stock/rsp/articles/637018/equal-weight-beat-the-s-p-500-switch-now/2026-12-21?.tsrc=rss"
     ]
    },
-   "severity": "warn",
-   "as_of": "2026-12-18",
+   "severity": "info",
+   "as_of": "2026-12-21",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 17 則（最高 1 來源確認）",
+   "label": "新聞聲量 20 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 17,
+    "headline_count": 20,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  },
-  {
-   "source": "hackernews",
-   "kind": "sentiment",
-   "label": "HN 討論熱度 11 篇 / 66 分 / 18 留言",
-   "value": {
-    "metric": "hn_buzz",
-    "points": 66,
-    "comments": 18,
-    "n": 11,
-    "window_hours": 72
-   },
-   "severity": "info",
-   "as_of": "2026-12-18",
-   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
    "source": "sec_ftd",
@@ -731,7 +716,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]
