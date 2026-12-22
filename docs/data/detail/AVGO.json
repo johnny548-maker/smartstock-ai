@@ -1,8 +1,8 @@
 {
  "stock": "AVGO",
  "name": "博通",
- "price": 393.66,
- "change_pct": 0.67,
+ "price": 399.79,
+ "change_pct": 2.24,
  "ohlc": [
   {
    "time": "2026-09-28",
@@ -481,15 +481,15 @@
    "o": 393.8,
    "h": 403.0,
    "l": 389.85,
-   "c": 393.66,
-   "v": 16655211
+   "c": 399.79,
+   "v": 27677956
   }
  ],
  "sr": {
-  "price": 393.66,
+  "price": 399.79,
   "resistance": [
-   397.87,
-   406.78
+   406.78,
+   413.89
   ],
   "support": [
    393.31,
@@ -557,7 +557,7 @@
   360.68,
   389.05,
   391.05,
-  393.66
+  399.79
  ],
  "spark_start": "2026-09-28",
  "spark_end": "2026-12-21",
@@ -566,24 +566,24 @@
   "pe_forward": 12.82772,
   "eps_trailing": 9.36,
   "eps_forward": 30.68706,
-  "stale": false,
+  "stale": true,
   "source": "yfinance"
  },
  "levels": {
-  "entry": 393.66,
-  "stop": 366.1,
-  "target": 462.55,
-  "atr_bracket": 462.55,
+  "entry": 399.79,
+  "stop": 371.8,
+  "target": 469.75,
+  "atr_bracket": 469.75,
   "measured_move": 414.12,
   "target_band": [
    410.87,
    414.12,
-   462.55
+   469.75
   ],
   "stop_pct": -7.0,
   "target_pct": 17.5,
   "rr": 2.5,
-  "atr_pct": 4.5,
+  "atr_pct": 4.4,
   "swing_stop": 295.43,
   "chandelier": 344.54,
   "fib_targets": [
@@ -594,6 +594,86 @@
  },
  "generated_for": "detail",
  "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Is KLA (KLAC) Still Undervalued On Its New Board Appointment?",
+   "value": {
+    "headline": "Is KLA (KLAC) Still Undervalued On Its New Board Appointment?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797890787,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/kla-klac-still-undervalued-board-220627776.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/kla-klac-still-undervalued-board-220627776.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-22",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "2027 Market Outlook: Why Stocks Could Keep Climbing",
+   "value": {
+    "headline": "2027 Market Outlook: Why Stocks Could Keep Climbing",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797888180,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/2027-market-outlook-why-stocks-212300107.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/2027-market-outlook-why-stocks-212300107.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-22",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Coherent Is Up 33% Over the Past Month, but the Optics Rally Is Slowing Down. Can COHR Still Hit $350 by 2027?",
+   "value": {
+    "headline": "Coherent Is Up 33% Over the Past Month, but the Optics Rally Is Slowing Down. Can COHR Still Hit $350 by 2027?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797883090,
+    "url": "https://247wallst.com/investing/2026/12/21/coherent-is-up-33-over-the-past-month-but-the-optics-rally-is-slowing-down-can-cohr-still-hit-350-by-2027/?.tsrc=rss",
+    "urls": [
+     "https://247wallst.com/investing/2026/12/21/coherent-is-up-33-over-the-past-month-but-the-optics-rally-is-slowing-down-can-cohr-still-hit-350-by-2027/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-22",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Broadcom (AVGO) Is Growing Faster than Ever, and I Think the Stock Has Room to Run",
+   "value": {
+    "headline": "Broadcom (AVGO) Is Growing Faster than Ever, and I Think the Stock Has Room to Run",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797883020,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-growing-faster-ever-195700430.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-growing-faster-ever-195700430.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-22",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
   {
    "source": "news",
    "kind": "catalyst",
@@ -611,87 +691,7 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-21",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027?",
-   "value": {
-    "headline": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027?",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797876779,
-    "url": "https://www.fool.com/investing/2026/12/21/nvidia-vs-broadcom-which-is-the-better-ai-chip-stock-for-2027/?.tsrc=rss",
-    "urls": [
-     "https://www.fool.com/investing/2026/12/21/nvidia-vs-broadcom-which-is-the-better-ai-chip-stock-for-2027/?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-21",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Why Apollo is betting on Soho House while the world goes crazy for AI",
-   "value": {
-    "headline": "Why Apollo is betting on Soho House while the world goes crazy for AI",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797875599,
-    "url": "https://finance.yahoo.com/markets/article/why-apollo-is-betting-on-soho-house-while-the-world-goes-crazy-for-ai-175319876.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/markets/article/why-apollo-is-betting-on-soho-house-while-the-world-goes-crazy-for-ai-175319876.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-21",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "5 Big Funds Bought Marvell Last Quarter. It’s Down 44% Since. Time to Buy?",
-   "value": {
-    "headline": "5 Big Funds Bought Marvell Last Quarter. It’s Down 44% Since. Time to Buy?",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797873552,
-    "url": "https://www.tikr.com/blog/5-big-funds-bought-marvell-last-quarter-its-down-44-since-time-to-buy?ref=yahoofinance&tlnk=yf-261221-5hhvf9wp&.tsrc=rss",
-    "urls": [
-     "https://www.tikr.com/blog/5-big-funds-bought-marvell-last-quarter-its-down-44-since-time-to-buy?ref=yahoofinance&tlnk=yf-261221-5hhvf9wp&.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-21",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Broadcom (AVGO) Owners Voted Against Pay. What Happened Next?",
-   "value": {
-    "headline": "Broadcom (AVGO) Owners Voted Against Pay. What Happened Next?",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797873358,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-owners-voted-against-171558381.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-owners-voted-against-171558381.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -706,7 +706,7 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
@@ -721,7 +721,7 @@
     "window_hours": 72
    },
    "severity": "warn",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -736,7 +736,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

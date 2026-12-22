@@ -1,8 +1,8 @@
 {
  "stock": "AMD",
  "name": "AMD",
- "price": 498.82,
- "change_pct": -2.73,
+ "price": 504.94,
+ "change_pct": -1.54,
  "ohlc": [
   {
    "time": "2026-09-28",
@@ -481,19 +481,19 @@
    "o": 506.38,
    "h": 514.3,
    "l": 494.18,
-   "c": 498.82,
-   "v": 14062649
+   "c": 504.94,
+   "v": 19817846
   }
  ],
  "sr": {
-  "price": 498.82,
+  "price": 504.94,
   "resistance": [
    517.35,
    526.79
   ],
   "support": [
-   498.15,
-   495.35
+   502.6,
+   498.15
   ],
   "strong_support": 188.22
  },
@@ -557,7 +557,7 @@
   454.45,
   507.18,
   512.84,
-  498.82
+  504.94
  ],
  "spark_start": "2026-09-28",
  "spark_end": "2026-12-21",
@@ -566,7 +566,7 @@
   "pe_forward": 28.276468,
   "eps_trailing": 4.68,
   "eps_forward": 17.64064,
-  "stale": false,
+  "stale": true,
   "source": "yfinance"
  },
  "levels": null,
@@ -589,7 +589,7 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -609,7 +609,7 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -629,7 +629,7 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -649,7 +649,7 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -669,22 +669,22 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 19,
+    "headline_count": 18,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
@@ -699,7 +699,7 @@
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -714,7 +714,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

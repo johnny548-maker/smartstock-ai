@@ -1,8 +1,8 @@
 {
  "stock": "QQQ",
  "name": "Nasdaq100 ETF",
- "price": 675.88,
- "change_pct": -0.3,
+ "price": 677.99,
+ "change_pct": 0.01,
  "ohlc": [
   {
    "time": "2026-09-28",
@@ -481,15 +481,15 @@
    "o": 679.97,
    "h": 681.6,
    "l": 672.93,
-   "c": 675.88,
-   "v": 31021518
+   "c": 677.99,
+   "v": 43133977
   }
  ],
  "sr": {
-  "price": 675.88,
+  "price": 677.99,
   "resistance": [
-   676.49,
-   695.57
+   695.57,
+   701.45
   ],
   "support": [
    660.45,
@@ -557,7 +557,7 @@
   638.94,
   667.39,
   677.9,
-  675.88
+  677.99
  ],
  "spark_start": "2026-09-28",
  "spark_end": "2026-12-21",
@@ -566,12 +566,32 @@
   "pe_forward": null,
   "eps_trailing": null,
   "eps_forward": null,
-  "stale": false,
+  "stale": true,
   "source": "yfinance"
  },
  "levels": null,
  "generated_for": "detail",
  "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Anthropic, Inflation And Santa: 3 Things To Watch",
+   "value": {
+    "headline": "Anthropic, Inflation And Santa: 3 Things To Watch",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797885004,
+    "url": "https://www.trefis.com/stock/ant/articles/636985/3-things-to-watch-this-week-anthropic-s-155-inflation-s-0-3-and-santa-s-3-year-miss/2026-12-21?.tsrc=rss",
+    "urls": [
+     "https://www.trefis.com/stock/ant/articles/636985/3-things-to-watch-this-week-anthropic-s-155-inflation-s-0-3-and-santa-s-3-year-miss/2026-12-21?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-22",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
   {
    "source": "news",
    "kind": "catalyst",
@@ -589,7 +609,7 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -609,7 +629,7 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -629,7 +649,7 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -649,42 +669,22 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-21",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "QQQ Just Added Kimberly-Clark, a Diaper Stock With a 5% Yield",
-   "value": {
-    "headline": "QQQ Just Added Kimberly-Clark, a Diaper Stock With a 5% Yield",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797871320,
-    "url": "https://247wallst.com/investing/2026/12/21/qqq-just-added-kimberly-clark-a-diaper-stock-with-a-5-yield/?.tsrc=rss",
-    "urls": [
-     "https://247wallst.com/investing/2026/12/21/qqq-just-added-kimberly-clark-a-diaper-stock-with-a-5-yield/?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "label": "新聞聲量 20 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 19,
+    "headline_count": 20,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
@@ -699,7 +699,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]
