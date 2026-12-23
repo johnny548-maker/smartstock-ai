@@ -1,17 +1,9 @@
 {
  "stock": "CALX",
  "name": "Calix Inc",
- "price": 36.05,
- "change_pct": 7.97,
+ "price": 36.28,
+ "change_pct": 0.64,
  "ohlc": [
-  {
-   "time": "2026-09-28",
-   "o": 32.8,
-   "h": 33.45,
-   "l": 32.35,
-   "c": 33.19,
-   "v": 1269200
-  },
   {
    "time": "2026-09-29",
    "o": 33.23,
@@ -482,14 +474,22 @@
    "h": 36.07,
    "l": 32.74,
    "c": 36.05,
-   "v": 1378219
+   "v": 1378200
+  },
+  {
+   "time": "2026-12-22",
+   "o": 35.68,
+   "h": 36.44,
+   "l": 34.97,
+   "c": 36.28,
+   "v": 925221
   }
  ],
  "sr": {
-  "price": 36.05,
+  "price": 36.28,
   "resistance": [
-   36.23,
-   36.46
+   36.46,
+   37.64
   ],
   "support": [
    35.87,
@@ -498,7 +498,6 @@
   "strong_support": 28.61
  },
  "spark": [
-  33.19,
   33.53,
   34.36,
   34.9,
@@ -557,11 +556,144 @@
   31.5,
   32.5,
   33.39,
-  36.05
+  36.05,
+  36.28
  ],
- "spark_start": "2026-09-28",
- "spark_end": "2026-12-21",
+ "spark_start": "2026-09-29",
+ "spark_end": "2026-12-22",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Calix Stock After A 600,000 Attendee Fair WiFi Deployment",
+   "value": {
+    "headline": "Calix Stock After A 600,000 Attendee Fair WiFi Deployment",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797895233,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/calix-stock-600-000-attendee-232033530.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/calix-stock-600-000-attendee-232033530.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-23",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "ECE Fiber Invests in Calix Agent Workforce To Accelerate Growth, Building on 76 NPS and ARPU Gains",
+   "value": {
+    "headline": "ECE Fiber Invests in Calix Agent Workforce To Accelerate Growth, Building on 76 NPS and ARPU Gains",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797532200,
+    "url": "https://finance.yahoo.com/technology/ai/articles/ece-fiber-invests-calix-agent-183000958.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/technology/ai/articles/ece-fiber-invests-calix-agent-183000958.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-23",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Calix (CALX) Dropped, So What Is Behind The Latest Attention?",
+   "value": {
+    "headline": "Calix (CALX) Dropped, So What Is Behind The Latest Attention?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797203952,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/calix-calx-dropped-behind-latest-231912319.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/calix-calx-dropped-behind-latest-231912319.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-23",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "DTC Communications Uses Calix SmartTown To Securely Connect 300-Acre Tennessee State Fair Attended by 600,000+",
+   "value": {
+    "headline": "DTC Communications Uses Calix SmartTown To Securely Connect 300-Acre Tennessee State Fair Attended by 600,000+",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796927400,
+    "url": "https://finance.yahoo.com/technology/ai/articles/dtc-communications-uses-calix-smarttown-183000761.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/technology/ai/articles/dtc-communications-uses-calix-smarttown-183000761.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-23",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Fastly (FSLY) Up 24.9% Since Last Earnings Report: Can It Continue?",
+   "value": {
+    "headline": "Fastly (FSLY) Up 24.9% Since Last Earnings Report: Can It Continue?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796398233,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/fastly-fsly-24-9-since-153033927.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/fastly-fsly-24-9-since-153033927.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-23",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 20 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 20,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-23",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 3 個交割日）",
+   "value": {
+    "total_shares": 6144,
+    "days": 3,
+    "max_shares": 5673,
+    "persistent": true,
+    "elevated": false
+   },
+   "severity": "warn",
+   "as_of": "2026-12-23",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }

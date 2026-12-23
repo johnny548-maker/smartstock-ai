@@ -1,17 +1,9 @@
 {
  "stock": "NTGR",
  "name": "NETGEAR",
- "price": 23.42,
- "change_pct": 6.55,
+ "price": 23.1,
+ "change_pct": -1.37,
  "ohlc": [
-  {
-   "time": "2026-09-28",
-   "o": 21.96,
-   "h": 22.16,
-   "l": 21.58,
-   "c": 21.98,
-   "v": 392300
-  },
   {
    "time": "2026-09-29",
    "o": 22.05,
@@ -482,14 +474,22 @@
    "h": 23.45,
    "l": 22.07,
    "c": 23.42,
-   "v": 405547
+   "v": 405700
+  },
+  {
+   "time": "2026-12-22",
+   "o": 23.0,
+   "h": 23.14,
+   "l": 22.46,
+   "c": 23.1,
+   "v": 362324
   }
  ],
  "sr": {
-  "price": 23.42,
+  "price": 23.1,
   "resistance": [
-   23.69,
-   23.78
+   23.31,
+   23.35
   ],
   "support": [
    22.99,
@@ -498,7 +498,6 @@
   "strong_support": 17.24
  },
  "spark": [
-  21.98,
   22.04,
   22.21,
   22.9,
@@ -557,143 +556,12 @@
   21.04,
   21.88,
   21.98,
-  23.42
+  23.42,
+  23.1
  ],
- "spark_start": "2026-09-28",
- "spark_end": "2026-12-21",
+ "spark_start": "2026-09-29",
+ "spark_end": "2026-12-22",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail",
- "overlays": [
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Winston Agency Unveils New AI Campaigns for NETGEAR and 19 Crimes",
-   "value": {
-    "headline": "Winston Agency Unveils New AI Campaigns for NETGEAR and 19 Crimes",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797847620,
-    "url": "https://finance.yahoo.com/technology/ai/articles/winston-agency-unveils-ai-campaigns-100700193.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/winston-agency-unveils-ai-campaigns-100700193.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-22",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "CIEN Q4 Earnings Miss as Inventory Charge Weighs on Margins",
-   "value": {
-    "headline": "CIEN Q4 Earnings Miss as Inventory Charge Weighs on Margins",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1796911140,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/cien-q4-earnings-miss-inventory-135900668.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/cien-q4-earnings-miss-inventory-135900668.html?.tsrc=rss"
-    ]
-   },
-   "severity": "warn",
-   "as_of": "2026-12-22",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "NETGEAR (NTGR) Up 12.1% Since Last Earnings Report: Can It Continue?",
-   "value": {
-    "headline": "NETGEAR (NTGR) Up 12.1% Since Last Earnings Report: Can It Continue?",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1796398209,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/netgear-ntgr-12-1-since-153009045.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/netgear-ntgr-12-1-since-153009045.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-22",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "NETGEAR® to Present at Upcoming Investor Conference",
-   "value": {
-    "headline": "NETGEAR® to Present at Upcoming Investor Conference",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1796131800,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/netgear-present-upcoming-investor-conference-133000087.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/netgear-present-upcoming-investor-conference-133000087.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-22",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Global Data Cards and USB Dongles Market Report 2026-2030 | Capitalize on 5G, IoT and Mobile Workforces as Huawei, ZTE, ",
-   "value": {
-    "headline": "Global Data Cards and USB Dongles Market Report 2026-2030 | Capitalize on 5G, IoT and Mobile Workforces as Huawei, ZTE, NETGEAR, TP-Link and Fibocom Drive a $23.84B Market",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1795098780,
-    "url": "https://finance.yahoo.com/technology/articles/global-data-cards-usb-dongles-143300381.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/technology/articles/global-data-cards-usb-dongles-143300381.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-22",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "sentiment",
-   "label": "新聞聲量 20 則（最高 1 來源確認）",
-   "value": {
-    "headline_count": 20,
-    "max_source_count": 1,
-    "distinct_sources": [
-     "yahoo_us"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-22",
-   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  },
-  {
-   "source": "sec_ftd",
-   "kind": "chip",
-   "label": "FTD 交割失敗偏高（連續 5 個交割日）",
-   "value": {
-    "total_shares": 16468,
-    "days": 5,
-    "max_shares": 12344,
-    "persistent": true,
-    "elevated": false
-   },
-   "severity": "warn",
-   "as_of": "2026-12-22",
-   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
-  }
- ]
+ "generated_for": "detail"
 }

@@ -2,16 +2,8 @@
  "stock": "CTS",
  "name": "CTS Corp",
  "price": 60.17,
- "change_pct": -0.25,
+ "change_pct": 0.0,
  "ohlc": [
-  {
-   "time": "2026-09-28",
-   "o": 59.8,
-   "h": 60.68,
-   "l": 58.45,
-   "c": 59.33,
-   "v": 220900
-  },
   {
    "time": "2026-09-29",
    "o": 59.51,
@@ -482,14 +474,22 @@
    "h": 61.12,
    "l": 59.12,
    "c": 60.17,
-   "v": 163592
+   "v": 175400
+  },
+  {
+   "time": "2026-12-22",
+   "o": 59.0,
+   "h": 60.19,
+   "l": 58.62,
+   "c": 60.17,
+   "v": 156222
   }
  ],
  "sr": {
   "price": 60.17,
   "resistance": [
    60.89,
-   61.66
+   61.41
   ],
   "support": [
    58.52,
@@ -498,7 +498,6 @@
   "strong_support": 33.85
  },
  "spark": [
-  59.33,
   59.18,
   58.69,
   59.81,
@@ -557,11 +556,144 @@
   59.14,
   60.37,
   60.32,
+  60.17,
   60.17
  ],
- "spark_start": "2026-09-28",
- "spark_end": "2026-12-21",
+ "spark_start": "2026-09-29",
+ "spark_end": "2026-12-22",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "AMSC Plummets 39% in Past Six Months: Should You Avoid the Stock?",
+   "value": {
+    "headline": "AMSC Plummets 39% in Past Six Months: Should You Avoid the Stock?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797607260,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/amsc-plummets-39-past-six-152100559.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/amsc-plummets-39-past-six-152100559.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-23",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "CTS or WEGZY: Which Is the Better Value Stock Right Now?",
+   "value": {
+    "headline": "CTS or WEGZY: Which Is the Better Value Stock Right Now?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797003602,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cts-wegzy-better-value-stock-154002217.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/cts-wegzy-better-value-stock-154002217.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-23",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "CTS (CTS) Stock Could Be 17% Overvalued Despite Fresh Wireless Network News",
+   "value": {
+    "headline": "CTS (CTS) Stock Could Be 17% Overvalued Despite Fresh Wireless Network News",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1796188693,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cts-cts-stock-could-17-051813155.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/cts-cts-stock-could-17-051813155.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-23",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "CTS (CTS) Is Down 5.8% What's Changed After Wireless Partnership Launch",
+   "value": {
+    "headline": "CTS (CTS) Is Down 5.8% What's Changed After Wireless Partnership Launch",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795223633,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cts-cts-down-5-8-011353464.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/cts-cts-down-5-8-011353464.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-23",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Is Dropbox (DBX) Stock Outpacing Its Computer and Technology Peers This Year?",
+   "value": {
+    "headline": "Is Dropbox (DBX) Stock Outpacing Its Computer and Technology Peers This Year?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1795095603,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dropbox-dbx-stock-outpacing-computer-134003883.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/dropbox-dbx-stock-outpacing-computer-134003883.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-23",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 18,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-23",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 2 個交割日）",
+   "value": {
+    "total_shares": 471,
+    "days": 2,
+    "max_shares": 430,
+    "persistent": true,
+    "elevated": false
+   },
+   "severity": "warn",
+   "as_of": "2026-12-23",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }
