@@ -1,17 +1,9 @@
 {
  "stock": "7750",
  "name": "新代",
- "price": 1790.0,
- "change_pct": 9.82,
+ "price": 1615.0,
+ "change_pct": -9.78,
  "ohlc": [
-  {
-   "time": "2026-09-24",
-   "o": 1935.0,
-   "h": 2015.0,
-   "l": 1920.0,
-   "c": 1970.0,
-   "v": 120075
-  },
   {
    "time": "2026-09-29",
    "o": 1960.0,
@@ -483,22 +475,29 @@
    "l": 1580.0,
    "c": 1790.0,
    "v": 1956218
+  },
+  {
+   "time": "2026-12-23",
+   "o": 1755.0,
+   "h": 1760.0,
+   "l": 1615.0,
+   "c": 1615.0,
+   "v": 1676536
   }
  ],
  "sr": {
-  "price": 1790.0,
+  "price": 1615.0,
   "resistance": [
    2030.0,
    2100.0
   ],
   "support": [
-   1760.0,
-   1340.0
+   1340.0,
+   1214.44
   ],
   "strong_support": 359.89
  },
  "spark": [
-  1970.0,
   1960.0,
   1915.0,
   1895.0,
@@ -557,10 +556,11 @@
   1515.0,
   1630.0,
   1630.0,
-  1790.0
+  1790.0,
+  1615.0
  ],
- "spark_start": "2026-09-24",
- "spark_end": "2026-12-22",
+ "spark_start": "2026-09-29",
+ "spark_end": "2026-12-23",
  "fundamental": {
   "rev_yoy": 146.2,
   "rev_accel": true,
@@ -575,68 +575,13 @@
    "kind": "chip",
    "label": "融券佔流通股 0.00%",
    "value": {
-    "short_today": 12,
+    "short_today": 0,
     "outstanding": 71843000,
-    "short_pct": 1.6703088679481648e-05
+    "short_pct": 0.0
    },
    "severity": "info",
-   "as_of": "2026-12-23",
+   "as_of": "2026-12-24",
    "note": "融券餘額佔已發行股數比率，資訊性籌碼 overlay；需回測驗證後才加權"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "資安、低軌網通及機器人概念股、哪些潛力主流飆股值得留意?",
-   "value": {
-    "headline": "資安、低軌網通及機器人概念股、哪些潛力主流飆股值得留意?",
-    "sources": [
-     "cnyes"
-    ],
-    "source_count": 1,
-    "ts": 1797935398,
-    "url": "cnyes:6701690",
-    "urls": [
-     "cnyes:6701690"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-23",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "美國晶片管制再掀風暴!台股資金大轉向,下一波主流股在哪?",
-   "value": {
-    "headline": "美國晶片管制再掀風暴!台股資金大轉向,下一波主流股在哪?",
-    "sources": [
-     "cnyes"
-    ],
-    "source_count": 1,
-    "ts": 1797934920,
-    "url": "cnyes:6701687",
-    "urls": [
-     "cnyes:6701687"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-23",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "sentiment",
-   "label": "新聞聲量 2 則（最高 1 來源確認）",
-   "value": {
-    "headline_count": 2,
-    "max_source_count": 1,
-    "distinct_sources": [
-     "cnyes"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-23",
-   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   }
  ],
  "trends": {
@@ -1216,6 +1161,10 @@
    {
     "t": "2026-12-23",
     "v": -1046
+   },
+   {
+    "t": "2026-12-24",
+    "v": -1224
    }
   ],
   "holder_pct": [

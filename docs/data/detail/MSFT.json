@@ -1,17 +1,9 @@
 {
  "stock": "MSFT",
- "name": "微軟",
- "price": 458.42,
- "change_pct": 1.39,
+ "name": "Microsoft Corporation - Common Stock",
+ "price": 458.91,
+ "change_pct": 0.03,
  "ohlc": [
-  {
-   "time": "2026-09-28",
-   "o": 504.5,
-   "h": 512.34,
-   "l": 501.25,
-   "c": 508.24,
-   "v": 19626900
-  },
   {
    "time": "2026-09-29",
    "o": 507.33,
@@ -474,31 +466,38 @@
    "h": 453.76,
    "l": 441.78,
    "c": 452.15,
-   "v": 62650500
+   "v": 62867500
   },
   {
    "time": "2026-12-21",
-   "o": 460.44,
+   "o": 460.55,
    "h": 465.74,
-   "l": 458.35,
-   "c": 458.42,
-   "v": 17057356
+   "l": 458.32,
+   "c": 458.76,
+   "v": 28511900
+  },
+  {
+   "time": "2026-12-22",
+   "o": 460.5,
+   "h": 462.65,
+   "l": 455.35,
+   "c": 458.91,
+   "v": 18197500
   }
  ],
  "sr": {
-  "price": 458.42,
+  "price": 458.91,
   "resistance": [
-   464.55,
-   477.83
+   477.83,
+   540.25
   ],
   "support": [
    446.13,
-   435.07
+   418.67
   ],
-  "strong_support": 347.87
+  "strong_support": 418.67
  },
  "spark": [
-  508.24,
   507.98,
   511.91,
   511.81,
@@ -557,150 +556,12 @@
   422.29,
   439.2,
   452.15,
-  458.42
+  458.76,
+  458.91
  ],
- "spark_start": "2026-09-28",
- "spark_end": "2026-12-21",
- "fundamental": {
-  "pe_trailing": 23.926931,
-  "pe_forward": 18.940859,
-  "eps_trailing": 19.16,
-  "eps_forward": 24.20376,
-  "stale": false,
-  "source": "yfinance"
- },
+ "spark_start": "2026-09-29",
+ "spark_end": "2026-12-22",
+ "fundamental": null,
  "levels": null,
- "generated_for": "detail",
- "overlays": [
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Palantir vs. Snowflake: The Rare Phenomenon That Revenue Trends Reveal to Investors About These AI Data Companies",
-   "value": {
-    "headline": "Palantir vs. Snowflake: The Rare Phenomenon That Revenue Trends Reveal to Investors About These AI Data Companies",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797882030,
-    "url": "https://www.fool.com/coverage/charts/2026/12/21/palantir-vs-snowflake-the-rare-phenomenon-that-revenue-trends-reveal-to-investors-about-these-ai-data-companies/?.tsrc=rss",
-    "urls": [
-     "https://www.fool.com/coverage/charts/2026/12/21/palantir-vs-snowflake-the-rare-phenomenon-that-revenue-trends-reveal-to-investors-about-these-ai-data-companies/?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-21",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Citi Trims Its Microsoft Stock Target to $650 and Stays a Buyer",
-   "value": {
-    "headline": "Citi Trims Its Microsoft Stock Target to $650 and Stays a Buyer",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797881197,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/citi-trims-microsoft-stock-target-192637505.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/citi-trims-microsoft-stock-target-192637505.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-21",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Equal Weight Beat The S&P 500. Switch Now?",
-   "value": {
-    "headline": "Equal Weight Beat The S&P 500. Switch Now?",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797879609,
-    "url": "https://www.trefis.com/stock/rsp/articles/637018/equal-weight-beat-the-s-p-500-switch-now/2026-12-21?.tsrc=rss",
-    "urls": [
-     "https://www.trefis.com/stock/rsp/articles/637018/equal-weight-beat-the-s-p-500-switch-now/2026-12-21?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-21",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Was There Any Sign Palantir Stock Would Run?",
-   "value": {
-    "headline": "Was There Any Sign Palantir Stock Would Run?",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797878404,
-    "url": "https://www.trefis.com/stock/pltr/articles/636895/was-there-any-sign-palantir-stock-would-run-2/2026-12-21?.tsrc=rss",
-    "urls": [
-     "https://www.trefis.com/stock/pltr/articles/636895/was-there-any-sign-palantir-stock-would-run-2/2026-12-21?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-21",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Sector Update: Tech Stocks Decline Monday Afternoon",
-   "value": {
-    "headline": "Sector Update: Tech Stocks Decline Monday Afternoon",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797878402,
-    "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-decline-monday-184002461.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/technology/articles/sector-tech-stocks-decline-monday-184002461.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-21",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "sentiment",
-   "label": "新聞聲量 20 則（最高 1 來源確認）",
-   "value": {
-    "headline_count": 20,
-    "max_source_count": 1,
-    "distinct_sources": [
-     "yahoo_us"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-21",
-   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  },
-  {
-   "source": "sec_ftd",
-   "kind": "chip",
-   "label": "FTD 交割失敗偏高（連續 7 個交割日）",
-   "value": {
-    "total_shares": 85918,
-    "days": 7,
-    "max_shares": 34013,
-    "persistent": true,
-    "elevated": false
-   },
-   "severity": "warn",
-   "as_of": "2026-12-21",
-   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
-  }
- ]
+ "generated_for": "detail"
 }
