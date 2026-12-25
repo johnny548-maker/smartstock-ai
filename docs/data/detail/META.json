@@ -1,25 +1,9 @@
 {
  "stock": "META",
- "name": "Meta Platforms, Inc. - Class A Common Stock",
- "price": 732.04,
- "change_pct": 1.32,
+ "name": "Meta",
+ "price": 736.89,
+ "change_pct": 0.91,
  "ohlc": [
-  {
-   "time": "2026-09-29",
-   "o": 724.45,
-   "h": 739.88,
-   "l": 714.55,
-   "c": 738.23,
-   "v": 23591100
-  },
-  {
-   "time": "2026-09-30",
-   "o": 729.71,
-   "h": 737.69,
-   "l": 720.75,
-   "c": 724.63,
-   "v": 19293000
-  },
   {
    "time": "2026-10-01",
    "o": 727.97,
@@ -483,23 +467,37 @@
    "l": 725.08,
    "c": 732.04,
    "v": 11998200
+  },
+  {
+   "time": "2026-12-23",
+   "o": 735.03,
+   "h": 737.0,
+   "l": 722.76,
+   "c": 730.22,
+   "v": 8122100
+  },
+  {
+   "time": "2026-12-24",
+   "o": 731.13,
+   "h": 744.64,
+   "l": 729.51,
+   "c": 736.89,
+   "v": 5385109
   }
  ],
  "sr": {
-  "price": 732.04,
+  "price": 736.89,
   "resistance": [
-   747.03,
-   770.68
+   741.52,
+   747.03
   ],
   "support": [
-   711.14,
-   621.97
+   712.65,
+   711.14
   ],
-  "strong_support": 558.25
+  "strong_support": 518.97
  },
  "spark": [
-  738.23,
-  724.63,
   725.38,
   727.52,
   741.33,
@@ -557,11 +555,185 @@
   703.8,
   712.46,
   722.49,
-  732.04
+  732.04,
+  730.22,
+  736.89
  ],
- "spark_start": "2026-09-29",
- "spark_end": "2026-12-22",
- "fundamental": null,
- "levels": null,
- "generated_for": "detail"
+ "spark_start": "2026-10-01",
+ "spark_end": "2026-12-24",
+ "fundamental": {
+  "pe_trailing": 25.14125,
+  "pe_forward": 20.72362,
+  "eps_trailing": 29.31,
+  "eps_forward": 35.55798,
+  "stale": false,
+  "source": "yfinance"
+ },
+ "levels": {
+  "entry": 736.89,
+  "stop": 688.69,
+  "target": 857.38,
+  "atr_bracket": 857.38,
+  "measured_move": 763.33,
+  "target_band": [
+   763.33,
+   857.38
+  ],
+  "stop_pct": -6.5,
+  "target_pct": 16.4,
+  "rr": 2.5,
+  "atr_pct": 3.3,
+  "swing_stop": 614.75,
+  "chandelier": 672.05,
+  "fib_targets": []
+ },
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?",
+   "value": {
+    "headline": "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798146164,
+    "url": "https://247wallst.com/investing/2026/12/24/shopify-stock-is-74-cents-from-a-record-at-109-times-earnings-time-to-take-profits/?.tsrc=rss",
+    "urls": [
+     "https://247wallst.com/investing/2026/12/24/shopify-stock-is-74-cents-from-a-record-at-109-times-earnings-time-to-take-profits/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Apple reclaims title as most valuable company, re-approaches $5T",
+   "value": {
+    "headline": "Apple reclaims title as most valuable company, re-approaches $5T",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798136683,
+    "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Meta智慧眼鏡易用於偷拍 荷蘭法院禁售",
+   "value": {
+    "headline": "Meta智慧眼鏡易用於偷拍 荷蘭法院禁售",
+    "sources": [
+     "cna"
+    ],
+    "source_count": 1,
+    "ts": 1798134211,
+    "url": "https://www.cna.com.tw/news/aopl/202612250003.aspx",
+    "urls": [
+     "https://www.cna.com.tw/news/aopl/202612250003.aspx"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
+   "value": {
+    "headline": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798133924,
+    "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
+   "value": {
+    "headline": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798133908,
+    "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 18,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "cna",
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "hackernews",
+   "kind": "sentiment",
+   "label": "HN 討論熱度 20 篇 / 108 分 / 25 留言",
+   "value": {
+    "metric": "hn_buzz",
+    "points": 108,
+    "comments": 25,
+    "n": 20,
+    "window_hours": 72
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 8 個交割日）",
+   "value": {
+    "total_shares": 7826,
+    "days": 8,
+    "max_shares": 2800,
+    "persistent": true,
+    "elevated": false
+   },
+   "severity": "warn",
+   "as_of": "2026-12-25",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }

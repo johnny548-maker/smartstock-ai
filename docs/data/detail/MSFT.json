@@ -1,25 +1,9 @@
 {
  "stock": "MSFT",
- "name": "Microsoft Corporation - Common Stock",
- "price": 458.91,
- "change_pct": 0.03,
+ "name": "微軟",
+ "price": 466.63,
+ "change_pct": 1.4,
  "ohlc": [
-  {
-   "time": "2026-09-29",
-   "o": 507.33,
-   "h": 512.65,
-   "l": 501.43,
-   "c": 507.98,
-   "v": 21341800
-  },
-  {
-   "time": "2026-09-30",
-   "o": 510.62,
-   "h": 518.83,
-   "l": 509.33,
-   "c": 511.91,
-   "v": 27223300
-  },
   {
    "time": "2026-10-01",
    "o": 518.88,
@@ -483,23 +467,37 @@
    "l": 455.35,
    "c": 458.91,
    "v": 18197500
+  },
+  {
+   "time": "2026-12-23",
+   "o": 458.58,
+   "h": 460.32,
+   "l": 454.6,
+   "c": 460.21,
+   "v": 12493000
+  },
+  {
+   "time": "2026-12-24",
+   "o": 464.74,
+   "h": 466.79,
+   "l": 462.58,
+   "c": 466.63,
+   "v": 7264202
   }
  ],
  "sr": {
-  "price": 458.91,
+  "price": 466.63,
   "resistance": [
    477.83,
-   540.25
+   479.76
   ],
   "support": [
-   446.13,
-   418.67
+   465.64,
+   446.13
   ],
-  "strong_support": 418.67
+  "strong_support": 347.87
  },
  "spark": [
-  507.98,
-  511.91,
   511.81,
   516.53,
   524.17,
@@ -557,11 +555,152 @@
   439.2,
   452.15,
   458.76,
-  458.91
+  458.91,
+  460.21,
+  466.63
  ],
- "spark_start": "2026-09-29",
- "spark_end": "2026-12-22",
- "fundamental": null,
+ "spark_start": "2026-10-01",
+ "spark_end": "2026-12-24",
+ "fundamental": {
+  "pe_trailing": 24.354385,
+  "pe_forward": 19.2601,
+  "eps_trailing": 19.16,
+  "eps_forward": 24.22781,
+  "stale": false,
+  "source": "yfinance"
+ },
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
+   "value": {
+    "headline": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798154837,
+    "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss",
+    "urls": [
+     "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss"
+    ]
+   },
+   "severity": "warn",
+   "as_of": "2026-12-25",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+   "value": {
+    "headline": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798150122,
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/?.tsrc=rss",
+    "urls": [
+     "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
+   "value": {
+    "headline": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798149422,
+    "url": "https://www.fool.com/investing/2026/12/24/big-tech-is-dragging-the-market-lower-heres-why-that-matters-for-your-etf-portfolio/?.tsrc=rss",
+    "urls": [
+     "https://www.fool.com/investing/2026/12/24/big-tech-is-dragging-the-market-lower-heres-why-that-matters-for-your-etf-portfolio/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Why Microsoft (MSFT) Outpaced the Stock Market Today",
+   "value": {
+    "headline": "Why Microsoft (MSFT) Outpaced the Stock Market Today",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798148703,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-microsoft-msft-outpaced-stock-214503598.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/why-microsoft-msft-outpaced-stock-214503598.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Apple reclaims title as most valuable company, re-approaches $5T",
+   "value": {
+    "headline": "Apple reclaims title as most valuable company, re-approaches $5T",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798136683,
+    "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 18,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 7 個交割日）",
+   "value": {
+    "total_shares": 85918,
+    "days": 7,
+    "max_shares": 34013,
+    "persistent": true,
+    "elevated": false
+   },
+   "severity": "warn",
+   "as_of": "2026-12-25",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }

@@ -1,25 +1,9 @@
 {
  "stock": "NNBR",
  "name": "NN Inc",
- "price": 3.96,
- "change_pct": -0.5,
+ "price": 4.07,
+ "change_pct": -0.25,
  "ohlc": [
-  {
-   "time": "2026-09-29",
-   "o": 3.82,
-   "h": 3.95,
-   "l": 3.75,
-   "c": 3.88,
-   "v": 4717900
-  },
-  {
-   "time": "2026-09-30",
-   "o": 3.91,
-   "h": 4.01,
-   "l": 3.66,
-   "c": 3.67,
-   "v": 1576400
-  },
   {
    "time": "2026-10-01",
    "o": 3.69,
@@ -483,13 +467,29 @@
    "l": 3.85,
    "c": 3.96,
    "v": 1253000
+  },
+  {
+   "time": "2026-12-23",
+   "o": 3.91,
+   "h": 4.12,
+   "l": 3.91,
+   "c": 4.08,
+   "v": 1234500
+  },
+  {
+   "time": "2026-12-24",
+   "o": 4.12,
+   "h": 4.14,
+   "l": 4.03,
+   "c": 4.07,
+   "v": 503523
   }
  ],
  "sr": {
-  "price": 3.96,
+  "price": 4.07,
   "resistance": [
-   4.02,
-   4.04
+   4.23,
+   4.24
   ],
   "support": [
    3.56,
@@ -498,8 +498,6 @@
   "strong_support": 1.1
  },
  "spark": [
-  3.88,
-  3.67,
   3.63,
   4.51,
   4.24,
@@ -557,11 +555,130 @@
   3.73,
   3.95,
   3.98,
-  3.96
+  3.96,
+  4.08,
+  4.07
  ],
- "spark_start": "2026-09-29",
- "spark_end": "2026-12-22",
+ "spark_start": "2026-10-01",
+ "spark_end": "2026-12-24",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "3 Metal Fabrication Stocks to Watch on Promising Industry Trends",
+   "value": {
+    "headline": "3 Metal Fabrication Stocks to Watch on Promising Industry Trends",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798116840,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/3-metal-fabrication-stocks-watch-125400819.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/3-metal-fabrication-stocks-watch-125400819.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "NN, Inc. Scales Up Growth Investments in AI Robotics and Defense, and Announces Return to Russell 2000® Index",
+   "value": {
+    "headline": "NN, Inc. Scales Up Growth Investments in AI Robotics and Defense, and Announces Return to Russell 2000® Index",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797855300,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nn-inc-scales-growth-investments-121500807.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/nn-inc-scales-growth-investments-121500807.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "New Strong Buy Stocks for December 18th",
+   "value": {
+    "headline": "New Strong Buy Stocks for December 18th",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797596760,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/strong-buy-stocks-december-18th-122600494.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/strong-buy-stocks-december-18th-122600494.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "NN Inc. stock rises after winning humanoid robotics contracts",
+   "value": {
+    "headline": "NN Inc. stock rises after winning humanoid robotics contracts",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797431134,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nn-inc-stock-rises-winning-142534149.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/nn-inc-stock-rises-winning-142534149.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "NN, Inc. Announces New Business Wins and Ramp-up for Humanoid AI-Robotics Manufacturer",
+   "value": {
+    "headline": "NN, Inc. Announces New Business Wins and Ramp-up for Humanoid AI-Robotics Manufacturer",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797369300,
+    "url": "https://finance.yahoo.com/technology/ai/articles/nn-inc-announces-business-wins-211500431.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/technology/ai/articles/nn-inc-announces-business-wins-211500431.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 19,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  }
+ ]
 }

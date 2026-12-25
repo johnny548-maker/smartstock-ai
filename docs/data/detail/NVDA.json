@@ -1,17 +1,9 @@
 {
  "stock": "NVDA",
  "name": "NVIDIA",
- "price": null,
- "change_pct": null,
+ "price": 141.83,
+ "change_pct": 0.72,
  "ohlc": [
-  {
-   "time": "2026-09-30",
-   "o": 228.9,
-   "h": 232.0,
-   "l": 227.81,
-   "c": 228.02,
-   "v": 121732200
-  },
   {
    "time": "2026-10-01",
    "o": 229.61,
@@ -478,21 +470,34 @@
   },
   {
    "time": "2026-12-23",
-   "o": null,
-   "h": null,
-   "l": null,
-   "c": null,
-   "v": 196558036
+   "o": 133.91,
+   "h": 141.33,
+   "l": 133.61,
+   "c": 140.81,
+   "v": 200314100
+  },
+  {
+   "time": "2026-12-24",
+   "o": 140.03,
+   "h": 143.57,
+   "l": 139.88,
+   "c": 141.83,
+   "v": 116821516
   }
  ],
  "sr": {
-  "price": null,
-  "resistance": [],
-  "support": [],
+  "price": 141.83,
+  "resistance": [
+   145.93,
+   159.72
+  ],
+  "support": [
+   124.3,
+   118.25
+  ],
   "strong_support": 118.25
  },
  "spark": [
-  228.02,
   230.49,
   233.58,
   238.52,
@@ -551,16 +556,17 @@
   141.22,
   141.44,
   134.93,
-  null
+  140.81,
+  141.83
  ],
- "spark_start": "2026-09-30",
- "spark_end": "2026-12-23",
+ "spark_start": "2026-10-01",
+ "spark_end": "2026-12-24",
  "fundamental": {
   "pe_trailing": 15.856981,
   "pe_forward": 8.471084,
   "eps_trailing": 8.88,
   "eps_forward": 16.62243,
-  "stale": false,
+  "stale": true,
   "source": "yfinance"
  },
  "levels": null,
@@ -569,132 +575,117 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
+   "label": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
    "value": {
-    "headline": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
+    "headline": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798072293,
-    "url": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+    "ts": 1798154837,
+    "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss",
     "urls": [
-     "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-24",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Why Hub Group Stock Dived by Almost 12% Today",
-   "value": {
-    "headline": "Why Hub Group Stock Dived by Almost 12% Today",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1798072291,
-    "url": "https://www.fool.com/investing/2026/12/23/why-hub-group-stock-dived-by-almost-12-today/?.tsrc=rss",
-    "urls": [
-     "https://www.fool.com/investing/2026/12/23/why-hub-group-stock-dived-by-almost-12-today/?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-24",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’",
-   "value": {
-    "headline": "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1798070599,
-    "url": "https://stocktwits.com/news-articles/markets/equity/altimeter-s-brad-gerstner-scoops-up-nvidia-and-core-weave-after-steep-selloff-says-too-cheap-to-ignore/cNdk9NqRa73?.tsrc=rss",
-    "urls": [
-     "https://stocktwits.com/news-articles/markets/equity/altimeter-s-brad-gerstner-scoops-up-nvidia-and-core-weave-after-steep-selloff-says-too-cheap-to-ignore/cNdk9NqRa73?.tsrc=rss"
+     "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss"
     ]
    },
    "severity": "warn",
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-25",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.",
+   "label": "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
    "value": {
-    "headline": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
+    "headline": "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798070138,
-    "url": "https://stocktwits.com/news-articles/markets/equity/space-x-shorts-lose-700-m-after-dual-starship-catch-and-report-of-250-b-nvidia-chip-buy-says-s3-partners-longs-gain-1-9-b/cNd1cFlRa75?.tsrc=rss",
+    "ts": 1798154402,
+    "url": "https://www.fool.com/investing/2026/12/24/here-s-how-many-shares-of-coca-cola-you-d-need-for-usd10-000-in-yearly-dividends/?.tsrc=rss",
     "urls": [
-     "https://stocktwits.com/news-articles/markets/equity/space-x-shorts-lose-700-m-after-dual-starship-catch-and-report-of-250-b-nvidia-chip-buy-says-s3-partners-longs-gain-1-9-b/cNd1cFlRa75?.tsrc=rss"
+     "https://www.fool.com/investing/2026/12/24/here-s-how-many-shares-of-coca-cola-you-d-need-for-usd10-000-in-yearly-dividends/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-25",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
+   "label": "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
    "value": {
-    "headline": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
+    "headline": "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798068901,
-    "url": "https://www.ibtimes.com/nvidia-ai-investments-chip-demand-2027-3811256?.tsrc=rss",
+    "ts": 1798151782,
+    "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt?.tsrc=rss",
     "urls": [
-     "https://www.ibtimes.com/nvidia-ai-investments-chip-demand-2027-3811256?.tsrc=rss"
+     "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-25",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+   "value": {
+    "headline": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798151087,
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss",
+    "urls": [
+     "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
+   "value": {
+    "headline": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798150802,
+    "url": "https://www.fool.com/investing/2026/12/24/nvidia-flagged-new-risk-for-ai-boom-where-id-invest-instead-in-2027/?.tsrc=rss",
+    "urls": [
+     "https://www.fool.com/investing/2026/12/24/nvidia-flagged-new-risk-for-ai-boom-where-id-invest-instead-in-2027/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-25",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 19,
+    "headline_count": 18,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-25",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  },
-  {
-   "source": "hackernews",
-   "kind": "sentiment",
-   "label": "HN 討論熱度 6 篇 / 52 分 / 5 留言",
-   "value": {
-    "metric": "hn_buzz",
-    "points": 52,
-    "comments": 5,
-    "n": 6,
-    "window_hours": 72
-   },
-   "severity": "info",
-   "as_of": "2026-12-24",
-   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
    "source": "sec_ftd",
@@ -708,7 +699,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-25",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]
