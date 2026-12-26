@@ -480,9 +480,9 @@
    "time": "2026-12-24",
    "o": 12.55,
    "h": 13.3,
-   "l": 12.36,
+   "l": 12.32,
    "c": 12.88,
-   "v": 15533
+   "v": 15500
   }
  ],
  "sr": {
@@ -563,137 +563,5 @@
  "spark_end": "2026-12-24",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail",
- "overlays": [
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Nortech Stock Surges Nearly 71% in a Year: What's Behind the Rally?",
-   "value": {
-    "headline": "Nortech Stock Surges Nearly 71% in a Year: What's Behind the Rally?",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1796826000,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/nortech-stock-surges-nearly-71-142000774.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/nortech-stock-surges-nearly-71-142000774.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-25",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Nortech: 3 Key Takeaways for Long-Term Investors",
-   "value": {
-    "headline": "Nortech: 3 Key Takeaways for Long-Term Investors",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1795737644,
-    "url": "https://www.fool.com/earnings/takeaways/2026/11/26/nortech-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-    "urls": [
-     "https://www.fool.com/earnings/takeaways/2026/11/26/nortech-3-key-takeaways-for-long-term-investors/?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-25",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Nortech Stock Gains Post Q3 Earnings, Sales and Margins Expand",
-   "value": {
-    "headline": "Nortech Stock Gains Post Q3 Earnings, Sales and Margins Expand",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1795106580,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/nortech-stock-gains-post-q3-164300087.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/nortech-stock-gains-post-q3-164300087.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-25",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Nortech Systems Incorporated Q3 2026 Earnings Call Summary",
-   "value": {
-    "headline": "Nortech Systems Incorporated Q3 2026 Earnings Call Summary",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1794576600,
-    "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-nortech-systems-incorporated-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-    "urls": [
-     "https://app.moby.co/home/research/tools/earningsCalendar/earnings-nortech-systems-incorporated-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-25",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Nortech Systems (NSYS) Q3 2026 Earnings Call Transcript",
-   "value": {
-    "headline": "Nortech Systems (NSYS) Q3 2026 Earnings Call Transcript",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1794548020,
-    "url": "https://www.fool.com/earnings/call-transcripts/2026/11/13/nortech-systems-nsys-q3-2026-earnings-call-transcript/?.tsrc=rss",
-    "urls": [
-     "https://www.fool.com/earnings/call-transcripts/2026/11/13/nortech-systems-nsys-q3-2026-earnings-call-transcript/?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-25",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
-   "value": {
-    "headline_count": 19,
-    "max_source_count": 1,
-    "distinct_sources": [
-     "yahoo_us"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-25",
-   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  },
-  {
-   "source": "sec_ftd",
-   "kind": "chip",
-   "label": "FTD 交割失敗偏高（連續 4 個交割日）",
-   "value": {
-    "total_shares": 107,
-    "days": 4,
-    "max_shares": 100,
-    "persistent": true,
-    "elevated": false
-   },
-   "severity": "warn",
-   "as_of": "2026-12-25",
-   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
-  }
- ]
+ "generated_for": "detail"
 }
