@@ -1,17 +1,9 @@
 {
  "stock": "MSFT",
  "name": "微軟",
- "price": 466.63,
- "change_pct": 1.4,
+ "price": 463.7,
+ "change_pct": -0.63,
  "ohlc": [
-  {
-   "time": "2026-10-01",
-   "o": 518.88,
-   "h": 521.84,
-   "l": 511.18,
-   "c": 511.81,
-   "v": 19731900
-  },
   {
    "time": "2026-10-02",
    "o": 518.39,
@@ -483,22 +475,29 @@
    "l": 462.58,
    "c": 466.63,
    "v": 7264200
+  },
+  {
+   "time": "2026-12-28",
+   "o": 465.92,
+   "h": 467.08,
+   "l": 461.62,
+   "c": 463.7,
+   "v": 7345763
   }
  ],
  "sr": {
-  "price": 466.63,
+  "price": 463.7,
   "resistance": [
-   477.83,
-   479.76
+   464.55,
+   477.83
   ],
   "support": [
-   465.64,
-   446.13
+   446.13,
+   435.07
   ],
   "strong_support": 347.87
  },
  "spark": [
-  511.81,
   516.53,
   524.17,
   528.28,
@@ -557,16 +556,17 @@
   458.76,
   458.91,
   460.21,
-  466.63
+  466.63,
+  463.7
  ],
- "spark_start": "2026-10-01",
- "spark_end": "2026-12-24",
+ "spark_start": "2026-10-02",
+ "spark_end": "2026-12-28",
  "fundamental": {
-  "pe_trailing": 24.354385,
-  "pe_forward": 19.2601,
+  "pe_trailing": 24.20094,
+  "pe_forward": 19.13875,
   "eps_trailing": 19.16,
   "eps_forward": 24.22781,
-  "stale": true,
+  "stale": false,
   "source": "yfinance"
  },
  "levels": null,
@@ -575,101 +575,101 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
+   "label": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
    "value": {
-    "headline": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
+    "headline": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798225660,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-fully-valued-following-190740239.html?.tsrc=rss",
+    "ts": 1798490940,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-fully-valued-following-190740239.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
+   "label": "IBM Stock Is Priced For Debt, Not Decline",
    "value": {
-    "headline": "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
+    "headline": "IBM Stock Is Priced For Debt, Not Decline",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798220871,
-    "url": "https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/?.tsrc=rss",
+    "ts": 1798489805,
+    "url": "https://www.trefis.com/stock/ibm/articles/638944/ibm-stock-is-priced-for-debt-not-decline/2026-12-28?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/?.tsrc=rss"
+     "https://www.trefis.com/stock/ibm/articles/638944/ibm-stock-is-priced-for-debt-not-decline/2026-12-28?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "VIG Pays Quarterly. WisdomTree’s $16 Billion Dividend Growth ETF Pays Every Month and Has Averaged About 12.5% a Year Si",
+   "label": "Microsoft Corp. (MSFT) Surged as Azure Acceleration Calms AI Spending Fears",
    "value": {
-    "headline": "VIG Pays Quarterly. WisdomTree’s $16 Billion Dividend Growth ETF Pays Every Month and Has Averaged About 12.5% a Year Since 2013",
+    "headline": "Microsoft Corp. (MSFT) Surged as Azure Acceleration Calms AI Spending Fears",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798219998,
-    "url": "https://247wallst.com/investing/etf/2026/12/25/vig-pays-quarterly-wisdomtrees-16-billion-dividend-growth-etf-pays-every-month-and-has-averaged-about-12-5-a-year-since-2013/?.tsrc=rss",
+    "ts": 1798486728,
+    "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-surged-azure-193848264.html?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/etf/2026/12/25/vig-pays-quarterly-wisdomtrees-16-billion-dividend-growth-etf-pays-every-month-and-has-averaged-about-12-5-a-year-since-2013/?.tsrc=rss"
+     "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-surged-azure-193848264.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+   "label": "Better-Than-Expected Earnings Reaffirm Growth Prospects in Microsoft Corp. (MSFT)",
    "value": {
-    "headline": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+    "headline": "Better-Than-Expected Earnings Reaffirm Growth Prospects in Microsoft Corp. (MSFT)",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798216088,
-    "url": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/?.tsrc=rss",
+    "ts": 1798486074,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/better-expected-earnings-reaffirm-growth-192754491.html?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/better-expected-earnings-reaffirm-growth-192754491.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy",
+   "label": "The gigawatt club: How Big Tech hyperscalers win either way on AI in 2027",
    "value": {
-    "headline": "Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy",
+    "headline": "The gigawatt club: How Big Tech hyperscalers win either way on AI in 2027",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798214877,
-    "url": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h&.tsrc=rss",
+    "ts": 1798483627,
+    "url": "https://finance.yahoo.com/video/the-gigawatt-club-how-big-tech-hyperscalers-win-either-way-on-ai-in-2027-184707709.html?.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h&.tsrc=rss"
+     "https://finance.yahoo.com/video/the-gigawatt-club-how-big-tech-hyperscalers-win-either-way-on-ai-in-2027-184707709.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -684,23 +684,8 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  },
-  {
-   "source": "hackernews",
-   "kind": "sentiment",
-   "label": "HN 討論熱度 4 篇 / 1426 分 / 449 留言",
-   "value": {
-    "metric": "hn_buzz",
-    "points": 1426,
-    "comments": 449,
-    "n": 4,
-    "window_hours": 72
-   },
-   "severity": "warn",
-   "as_of": "2026-12-26",
-   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
    "source": "sec_ftd",
@@ -714,7 +699,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

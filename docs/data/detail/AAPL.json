@@ -1,17 +1,9 @@
 {
  "stock": "AAPL",
  "name": "蘋果",
- "price": 345.67,
- "change_pct": 0.95,
+ "price": 343.73,
+ "change_pct": -0.56,
  "ohlc": [
-  {
-   "time": "2026-10-01",
-   "o": 329.75,
-   "h": 332.23,
-   "l": 325.56,
-   "c": 330.07,
-   "v": 36306300
-  },
   {
    "time": "2026-10-02",
    "o": 333.01,
@@ -483,13 +475,21 @@
    "l": 342.6,
    "c": 345.67,
    "v": 12929900
+  },
+  {
+   "time": "2026-12-28",
+   "o": 346.89,
+   "h": 347.99,
+   "l": 342.71,
+   "c": 343.73,
+   "v": 14857951
   }
  ],
  "sr": {
-  "price": 345.67,
+  "price": 343.73,
   "resistance": [
-   347.89,
-   351.16
+   344.01,
+   345.08
   ],
   "support": [
    343.72,
@@ -498,7 +498,6 @@
   "strong_support": 242.57
  },
  "spark": [
-  330.07,
   333.44,
   332.64,
   333.38,
@@ -557,150 +556,154 @@
   342.01,
   341.54,
   342.43,
-  345.67
+  345.67,
+  343.73
  ],
- "spark_start": "2026-10-01",
- "spark_end": "2026-12-24",
+ "spark_start": "2026-10-02",
+ "spark_end": "2026-12-28",
  "fundamental": {
-  "pe_trailing": 38.49332,
-  "pe_forward": 32.69384,
+  "pe_trailing": 38.28174,
+  "pe_forward": 32.514133,
   "eps_trailing": 8.98,
   "eps_forward": 10.57294,
-  "stale": true,
+  "stale": false,
   "source": "yfinance"
  },
- "levels": null,
+ "levels": {
+  "entry": 343.73,
+  "stop": 331.07,
+  "target": 375.37,
+  "atr_bracket": 375.37,
+  "measured_move": 365.68,
+  "target_band": [
+   365.68,
+   375.37
+  ],
+  "stop_pct": -3.7,
+  "target_pct": 9.2,
+  "rr": 2.5,
+  "atr_pct": 1.8,
+  "swing_stop": 321.3,
+  "chandelier": 340.33,
+  "fib_targets": []
+ },
  "generated_for": "detail",
  "overlays": [
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Billionaire George Soros’ Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+   "label": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
    "value": {
-    "headline": "Billionaire George Soros’ Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+    "headline": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798235315,
-    "url": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/?.tsrc=rss",
+    "ts": 1798490940,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html?.tsrc=rss"
     ]
    },
-   "severity": "warn",
-   "as_of": "2026-12-26",
+   "severity": "info",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
+   "label": "Warren Buffett Wanted a Moat. This $12 Billion ETF Owns Only Companies Morningstar Says Have One, and Has Averaged About",
    "value": {
-    "headline": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
+    "headline": "Warren Buffett Wanted a Moat. This $12 Billion ETF Owns Only Companies Morningstar Says Have One, and Has Averaged About 13.8% a Year Since 2012",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798232565,
-    "url": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss",
+    "ts": 1798486406,
+    "url": "https://247wallst.com/investing/etf/2026/12/28/warren-buffett-wanted-a-moat-this-12-billion-etf-owns-only-companies-morningstar-says-have-one-and-has-averaged-about-13-8-a-year-since-2012/?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss"
+     "https://247wallst.com/investing/etf/2026/12/28/warren-buffett-wanted-a-moat-this-12-billion-etf-owns-only-companies-morningstar-says-have-one-and-has-averaged-about-13-8-a-year-since-2012/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
+   "label": "蘋果衝刺 AI 眼鏡打造可搜尋記憶庫 預計2027年底上市 台積、玉晶光等有望受惠",
    "value": {
-    "headline": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
+    "headline": "蘋果衝刺 AI 眼鏡打造可搜尋記憶庫 預計2027年底上市 台積、玉晶光等有望受惠",
     "sources": [
-     "yahoo_us"
+     "udn"
     ],
     "source_count": 1,
-    "ts": 1798209241,
-    "url": "https://www.ibtimes.com/ceo-departure-market-value-risk-study-3811076?.tsrc=rss",
+    "ts": 1798480594,
+    "url": "https://money.udn.com/money/story/11162/9967214",
     "urls": [
-     "https://www.ibtimes.com/ceo-departure-market-value-risk-study-3811076?.tsrc=rss"
+     "https://money.udn.com/money/story/11162/9967214"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
+   "label": "Are Magnificent Seven Stocks Cheap Right Now? (Hint: There's Only One)",
    "value": {
-    "headline": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
+    "headline": "Are Magnificent Seven Stocks Cheap Right Now? (Hint: There's Only One)",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798202268,
-    "url": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-securing-ai-123748440.html?.tsrc=rss",
+    "ts": 1798478402,
+    "url": "https://www.fool.com/investing/2026/12/28/are-magnificent-seven-stocks-cheap-right-now-hint-there-s-only-one/?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-securing-ai-123748440.html?.tsrc=rss"
+     "https://www.fool.com/investing/2026/12/28/are-magnificent-seven-stocks-cheap-right-now-hint-there-s-only-one/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Tech Tops 40% of the Market, Craig Johnson Says. That’s “Only Happened One Other Time.” Nvidia and Apple Should Worry",
+   "label": "“I Would Short Nvidia,” Says SaaStr’s Jason Lemkin, and Buy Apple, Amazon and Meta. Who’s Right?",
    "value": {
-    "headline": "Tech Tops 40% of the Market, Craig Johnson Says. That’s “Only Happened One Other Time.” Nvidia and Apple Should Worry",
+    "headline": "“I Would Short Nvidia,” Says SaaStr’s Jason Lemkin, and Buy Apple, Amazon and Meta. Who’s Right?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798200425,
-    "url": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc&.tsrc=rss",
+    "ts": 1798477564,
+    "url": "https://www.tikr.com/blog/i-would-short-nvidia-says-saastrs-jason-lemkin-and-buy-apple-amazon-and-meta-whos-right?ref=yahoofinance&tlnk=yf-261228-3gr7g8ww&.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc&.tsrc=rss"
+     "https://www.tikr.com/blog/i-would-short-nvidia-says-saastrs-jason-lemkin-and-buy-apple-amazon-and-meta-whos-right?ref=yahoofinance&tlnk=yf-261228-3gr7g8ww&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 19,
+    "headline_count": 18,
     "max_source_count": 1,
     "distinct_sources": [
+     "udn",
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  },
-  {
-   "source": "hackernews",
-   "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 198 分 / 159 留言",
-   "value": {
-    "metric": "hn_buzz",
-    "points": 198,
-    "comments": 159,
-    "n": 20,
-    "window_hours": 72
-   },
-   "severity": "info",
-   "as_of": "2026-12-26",
-   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
    "source": "sec_ftd",
@@ -714,7 +717,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

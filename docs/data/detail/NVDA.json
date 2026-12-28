@@ -1,17 +1,9 @@
 {
  "stock": "NVDA",
  "name": "NVIDIA",
- "price": 141.83,
- "change_pct": 0.72,
+ "price": 142.04,
+ "change_pct": 0.15,
  "ohlc": [
-  {
-   "time": "2026-10-01",
-   "o": 229.61,
-   "h": 231.92,
-   "l": 227.8,
-   "c": 230.49,
-   "v": 98591400
-  },
   {
    "time": "2026-10-02",
    "o": 235.68,
@@ -478,15 +470,23 @@
   },
   {
    "time": "2026-12-24",
-   "o": 140.03,
+   "o": 140.02,
    "h": 143.57,
    "l": 139.88,
    "c": 141.83,
-   "v": 116821516
+   "v": 116821500
+  },
+  {
+   "time": "2026-12-28",
+   "o": 138.65,
+   "h": 142.29,
+   "l": 137.71,
+   "c": 142.04,
+   "v": 123083995
   }
  ],
  "sr": {
-  "price": 141.83,
+  "price": 142.04,
   "resistance": [
    145.93,
    159.72
@@ -498,7 +498,6 @@
   "strong_support": 118.25
  },
  "spark": [
-  230.49,
   233.58,
   238.52,
   238.86,
@@ -557,16 +556,17 @@
   141.44,
   134.93,
   140.81,
-  141.83
+  141.83,
+  142.04
  ],
- "spark_start": "2026-10-01",
- "spark_end": "2026-12-24",
+ "spark_start": "2026-10-02",
+ "spark_end": "2026-12-28",
  "fundamental": {
-  "pe_trailing": 15.856981,
-  "pe_forward": 8.471084,
-  "eps_trailing": 8.88,
-  "eps_forward": 16.62243,
-  "stale": true,
+  "pe_trailing": 15.252449,
+  "pe_forward": 8.533349,
+  "eps_trailing": 9.31,
+  "eps_forward": 16.64063,
+  "stale": false,
   "source": "yfinance"
  },
  "levels": null,
@@ -575,116 +575,116 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
+   "label": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027",
    "value": {
-    "headline": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
+    "headline": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798154837,
-    "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss",
+    "ts": 1798491002,
+    "url": "https://www.fool.com/investing/2026/12/28/the-obesity-drug-race-just-got-reset-heres-where-lilly-novo-viking-and-pfizer-stand-heading-into-2027/?.tsrc=rss",
     "urls": [
-     "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss"
+     "https://www.fool.com/investing/2026/12/28/the-obesity-drug-race-just-got-reset-heres-where-lilly-novo-viking-and-pfizer-stand-heading-into-2027/?.tsrc=rss"
     ]
    },
-   "severity": "warn",
-   "as_of": "2026-12-25",
+   "severity": "info",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
+   "label": "Semiconductor stocks just had their wildest year since the dot-com bust",
    "value": {
-    "headline": "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
+    "headline": "Semiconductor stocks just had their wildest year since the dot-com bust",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798154402,
-    "url": "https://www.fool.com/investing/2026/12/24/here-s-how-many-shares-of-coca-cola-you-d-need-for-usd10-000-in-yearly-dividends/?.tsrc=rss",
+    "ts": 1798490755,
+    "url": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/12/24/here-s-how-many-shares-of-coca-cola-you-d-need-for-usd10-000-in-yearly-dividends/?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
+   "label": "Target Stock Is Beating Nvidia by 86% in 2026",
    "value": {
-    "headline": "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
+    "headline": "Target Stock Is Beating Nvidia by 86% in 2026",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798151782,
-    "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt?.tsrc=rss",
+    "ts": 1798489963,
+    "url": "https://247wallst.com/investing/2026/12/28/target-stock-is-beating-nvidia-by-86-in-2026/?.tsrc=rss",
     "urls": [
-     "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt?.tsrc=rss"
+     "https://247wallst.com/investing/2026/12/28/target-stock-is-beating-nvidia-by-86-in-2026/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+   "label": "Why Dell Stock Took a Hit on Monday",
    "value": {
-    "headline": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+    "headline": "Why Dell Stock Took a Hit on Monday",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798151087,
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss",
+    "ts": 1798488985,
+    "url": "https://www.fool.com/investing/2026/12/28/why-dell-stock-took-a-hit-on-monday/?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss"
+     "https://www.fool.com/investing/2026/12/28/why-dell-stock-took-a-hit-on-monday/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
+   "label": "Nvidia’s Jensen Huang backup plan has a $273 million problem",
    "value": {
-    "headline": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
+    "headline": "Nvidia’s Jensen Huang backup plan has a $273 million problem",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798150802,
-    "url": "https://www.fool.com/investing/2026/12/24/nvidia-flagged-new-risk-for-ai-boom-where-id-invest-instead-in-2027/?.tsrc=rss",
+    "ts": 1798488780,
+    "url": "https://www.thestreet.com/investing/nvidias-jensen-huang-backup-plan-has-a-273-million-problem?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/12/24/nvidia-flagged-new-risk-for-ai-boom-where-id-invest-instead-in-2027/?.tsrc=rss"
+     "https://www.thestreet.com/investing/nvidias-jensen-huang-backup-plan-has-a-273-million-problem?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 18 則（最高 1 來源確認）",
+   "label": "新聞聲量 19 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 18,
+    "headline_count": 19,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-28",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
@@ -699,7 +699,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-28",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

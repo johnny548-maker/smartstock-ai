@@ -1,17 +1,9 @@
 {
  "stock": "META",
  "name": "Meta",
- "price": 736.89,
- "change_pct": 0.91,
+ "price": 728.22,
+ "change_pct": -1.18,
  "ohlc": [
-  {
-   "time": "2026-10-01",
-   "o": 727.97,
-   "h": 735.32,
-   "l": 720.96,
-   "c": 725.38,
-   "v": 12408400
-  },
   {
    "time": "2026-10-02",
    "o": 732.69,
@@ -483,10 +475,18 @@
    "l": 729.51,
    "c": 736.89,
    "v": 5385100
+  },
+  {
+   "time": "2026-12-28",
+   "o": 726.67,
+   "h": 733.0,
+   "l": 722.0,
+   "c": 728.22,
+   "v": 7151425
   }
  ],
  "sr": {
-  "price": 736.89,
+  "price": 728.22,
   "resistance": [
    741.52,
    747.03
@@ -498,7 +498,6 @@
   "strong_support": 518.97
  },
  "spark": [
-  725.38,
   727.52,
   741.33,
   738.32,
@@ -557,34 +556,35 @@
   722.49,
   732.04,
   730.22,
-  736.89
+  736.89,
+  728.22
  ],
- "spark_start": "2026-10-01",
- "spark_end": "2026-12-24",
+ "spark_start": "2026-10-02",
+ "spark_end": "2026-12-28",
  "fundamental": {
-  "pe_trailing": 25.14125,
-  "pe_forward": 20.72362,
+  "pe_trailing": 24.845446,
+  "pe_forward": 20.480146,
   "eps_trailing": 29.31,
-  "eps_forward": 35.55798,
-  "stale": true,
+  "eps_forward": 35.55736,
+  "stale": false,
   "source": "yfinance"
  },
  "levels": {
-  "entry": 736.89,
-  "stop": 688.69,
-  "target": 857.38,
-  "atr_bracket": 857.38,
+  "entry": 728.22,
+  "stop": 682.67,
+  "target": 842.08,
+  "atr_bracket": 842.08,
   "measured_move": 763.33,
   "target_band": [
    763.33,
-   857.38
+   842.08
   ],
-  "stop_pct": -6.5,
-  "target_pct": 16.4,
+  "stop_pct": -6.3,
+  "target_pct": 15.6,
   "rr": 2.5,
-  "atr_pct": 3.3,
-  "swing_stop": 614.75,
-  "chandelier": 672.05,
+  "atr_pct": 3.1,
+  "swing_stop": 615.14,
+  "chandelier": 672.21,
   "fib_targets": []
  },
  "generated_for": "detail",
@@ -592,132 +592,131 @@
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Billionaire George Soros’ Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+   "label": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
    "value": {
-    "headline": "Billionaire George Soros’ Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+    "headline": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798235315,
-    "url": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/?.tsrc=rss",
+    "ts": 1798490940,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html?.tsrc=rss"
     ]
    },
-   "severity": "warn",
-   "as_of": "2026-12-26",
+   "severity": "info",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
+   "label": "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It.",
    "value": {
-    "headline": "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
+    "headline": "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It.",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798220871,
-    "url": "https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/?.tsrc=rss",
+    "ts": 1798490342,
+    "url": "https://www.fool.com/investing/2026/12/28/meta-stock-has-gained-31-since-nov-20-here-s-the-1-number-that-could-change-my-mind-about-it/?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/?.tsrc=rss"
+     "https://www.fool.com/investing/2026/12/28/meta-stock-has-gained-31-since-nov-20-here-s-the-1-number-that-could-change-my-mind-about-it/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Prediction: This Stock Could Double by the End of 2027",
+   "label": "You can ask an outside AI bot to shop on Amazon now, but it still can’t hit “buy”",
    "value": {
-    "headline": "Prediction: This Stock Could Double by the End of 2027",
+    "headline": "You can ask an outside AI bot to shop on Amazon now, but it still can’t hit “buy”",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798218255,
-    "url": "https://247wallst.com/investing/2026/12/25/prediction-this-stock-could-double-by-the-end-of-2027/?.tsrc=rss",
+    "ts": 1798489579,
+    "url": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/2026/12/25/prediction-this-stock-could-double-by-the-end-of-2027/?.tsrc=rss"
+     "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Dad Is 74 and Keeps $600,000 in CDs at the Bank Down the Street for Less Than 2%. A 10-Year Treasury Pays About 5%, or $",
+   "label": "Amazon-Backed Anthropic's Lock-Up Is A Calendar, Not A Cliff",
    "value": {
-    "headline": "Dad Is 74 and Keeps $600,000 in CDs at the Bank Down the Street for Less Than 2%. A 10-Year Treasury Pays About 5%, or $19,000 More a Year. He Says He Sleeps Fine. Is He Wrong?",
+    "headline": "Amazon-Backed Anthropic's Lock-Up Is A Calendar, Not A Cliff",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798211424,
-    "url": "https://247wallst.com/personal-finance/2026/12/25/dad-is-74-and-keeps-600000-in-cds-at-the-bank-down-the-street-for-less-than-2-a-10-year-treasury-pays-about-5-or-19000-more-a-year-he-says-he-sleeps-fine-is-he-wrong/?.tsrc=rss",
+    "ts": 1798486203,
+    "url": "https://www.trefis.com/stock/amzn/articles/638961/amazon-backed-anthropic-s-lock-up-is-a-calendar-not-a-cliff/2026-12-28?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/personal-finance/2026/12/25/dad-is-74-and-keeps-600000-in-cds-at-the-bank-down-the-street-for-less-than-2-a-10-year-treasury-pays-about-5-or-19000-more-a-year-he-says-he-sleeps-fine-is-he-wrong/?.tsrc=rss"
+     "https://www.trefis.com/stock/amzn/articles/638961/amazon-backed-anthropic-s-lock-up-is-a-calendar-not-a-cliff/2026-12-28?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
+   "label": "Roblox Stock's Run Was Hiding In Plain Sight",
    "value": {
-    "headline": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
+    "headline": "Roblox Stock's Run Was Hiding In Plain Sight",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798209241,
-    "url": "https://www.ibtimes.com/ceo-departure-market-value-risk-study-3811076?.tsrc=rss",
+    "ts": 1798485729,
+    "url": "https://www.trefis.com/stock/rblx/articles/639135/roblox-stock-s-run-was-hiding-in-plain-sight/2026-12-28?.tsrc=rss",
     "urls": [
-     "https://www.ibtimes.com/ceo-departure-market-value-risk-study-3811076?.tsrc=rss"
+     "https://www.trefis.com/stock/rblx/articles/639135/roblox-stock-s-run-was-hiding-in-plain-sight/2026-12-28?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "label": "新聞聲量 17 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 19,
+    "headline_count": 17,
     "max_source_count": 1,
     "distinct_sources": [
-     "cna",
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 101 分 / 15 留言",
+   "label": "HN 討論熱度 20 篇 / 294 分 / 202 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 101,
-    "comments": 15,
+    "points": 294,
+    "comments": 202,
     "n": 20,
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -732,7 +731,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]

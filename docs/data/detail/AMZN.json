@@ -1,17 +1,9 @@
 {
  "stock": "AMZN",
  "name": "亞馬遜",
- "price": 274.21,
- "change_pct": 0.36,
+ "price": 274.02,
+ "change_pct": -0.07,
  "ohlc": [
-  {
-   "time": "2026-10-01",
-   "o": 251.61,
-   "h": 251.83,
-   "l": 246.12,
-   "c": 248.23,
-   "v": 33243900
-  },
   {
    "time": "2026-10-02",
    "o": 251.51,
@@ -483,10 +475,18 @@
    "l": 273.15,
    "c": 274.21,
    "v": 13949800
+  },
+  {
+   "time": "2026-12-28",
+   "o": 272.15,
+   "h": 274.95,
+   "l": 271.91,
+   "c": 274.02,
+   "v": 14539513
   }
  ],
  "sr": {
-  "price": 274.21,
+  "price": 274.02,
   "resistance": [
    274.75,
    275.34
@@ -498,7 +498,6 @@
   "strong_support": 196.0
  },
  "spark": [
-  248.23,
   251.52,
   251.4,
   256.29,
@@ -557,149 +556,166 @@
   269.62,
   272.83,
   273.24,
-  274.21
+  274.21,
+  274.02
  ],
- "spark_start": "2026-10-01",
- "spark_end": "2026-12-24",
+ "spark_start": "2026-10-02",
+ "spark_end": "2026-12-28",
  "fundamental": {
-  "pe_trailing": 22.16734,
-  "pe_forward": 25.084734,
+  "pe_trailing": 22.15481,
+  "pe_forward": 25.070555,
   "eps_trailing": 12.37,
   "eps_forward": 10.93135,
   "stale": false,
   "source": "yfinance"
  },
- "levels": null,
+ "levels": {
+  "entry": 274.02,
+  "stop": 261.86,
+  "target": 304.43,
+  "atr_bracket": 304.43,
+  "measured_move": null,
+  "target_band": [
+   304.43
+  ],
+  "stop_pct": -4.4,
+  "target_pct": 11.1,
+  "rr": 2.5,
+  "atr_pct": 2.2,
+  "swing_stop": 243.74,
+  "chandelier": 254.41,
+  "fib_targets": []
+ },
  "generated_for": "detail",
  "overlays": [
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic",
+   "label": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
    "value": {
-    "headline": "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic",
+    "headline": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798236427,
-    "url": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-cancels-45-220707874.html?.tsrc=rss",
+    "ts": 1798490940,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-cancels-45-220707874.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "“The Bulk Power Overhang Is Over”: Why Generac Stock Keeps Surging",
+   "label": "Billionaire Paul Singer Had $886 Million Riding on 2 Stocks That Help Americans Find and Buy the Perfect Gift",
    "value": {
-    "headline": "“The Bulk Power Overhang Is Over”: Why Generac Stock Keeps Surging",
+    "headline": "Billionaire Paul Singer Had $886 Million Riding on 2 Stocks That Help Americans Find and Buy the Perfect Gift",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798221769,
-    "url": "https://247wallst.com/investing/2026/12/25/the-bulk-power-overhang-is-over-why-generac-stock-keeps-surging/?.tsrc=rss",
+    "ts": 1798490068,
+    "url": "https://247wallst.com/investing/2026/12/28/billionaire-paul-singer-had-886-million-riding-on-2-stocks-that-help-americans-find-and-buy-the-perfect-gift/?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/2026/12/25/the-bulk-power-overhang-is-over-why-generac-stock-keeps-surging/?.tsrc=rss"
+     "https://247wallst.com/investing/2026/12/28/billionaire-paul-singer-had-886-million-riding-on-2-stocks-that-help-americans-find-and-buy-the-perfect-gift/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+   "label": "How One Firm Is Using AI to Help Retailers Source Shoe Inventory",
    "value": {
-    "headline": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+    "headline": "How One Firm Is Using AI to Help Retailers Source Shoe Inventory",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798216088,
-    "url": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/?.tsrc=rss",
+    "ts": 1798490052,
+    "url": "https://wwd.com/footwear-news/shoe-industry-news/ai-platform-diva-wholesale-volume-inventory-brett-rose-1239466613/?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/?.tsrc=rss"
+     "https://wwd.com/footwear-news/shoe-industry-news/ai-platform-diva-wholesale-volume-inventory-brett-rose-1239466613/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
+   "label": "Amazon Trails Musk's Starlink as Satellite Launch Delays Mount",
    "value": {
-    "headline": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
+    "headline": "Amazon Trails Musk's Starlink as Satellite Launch Delays Mount",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798213122,
-    "url": "https://247wallst.com/investing/2026/12/25/new-nancy-pelosi-a-congresswoman-just-disclosed-3013-stock-trades-at-once/?.tsrc=rss",
+    "ts": 1798489882,
+    "url": "https://finance.yahoo.com/technology/articles/amazon-trails-musks-starlink-satellite-203122570.html?.tsrc=rss",
     "urls": [
-     "https://247wallst.com/investing/2026/12/25/new-nancy-pelosi-a-congresswoman-just-disclosed-3013-stock-trades-at-once/?.tsrc=rss"
+     "https://finance.yahoo.com/technology/articles/amazon-trails-musks-starlink-satellite-203122570.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "X-Energy's Q3: An Early Permit and a 12-Unit Deal",
+   "label": "You can ask an outside AI bot to shop on Amazon now, but it still can’t hit “buy”",
    "value": {
-    "headline": "X-Energy's Q3: An Early Permit and a 12-Unit Deal",
+    "headline": "You can ask an outside AI bot to shop on Amazon now, but it still can’t hit “buy”",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798212931,
-    "url": "https://www.fool.com/earnings/takeaways/2026/12/25/x-energy-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+    "ts": 1798489579,
+    "url": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/earnings/takeaways/2026/12/25/x-energy-3-key-takeaways-for-long-term-investors/?.tsrc=rss"
+     "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 19,
+    "headline_count": 18,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 11 篇 / 311 分 / 111 留言",
+   "label": "HN 討論熱度 9 篇 / 70 分 / 59 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 311,
-    "comments": 111,
-    "n": 11,
+    "points": 70,
+    "comments": 59,
+    "n": 9,
     "window_hours": 72
    },
-   "severity": "warn",
-   "as_of": "2026-12-26",
+   "severity": "info",
+   "as_of": "2026-12-28",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -714,7 +730,7 @@
     "elevated": true
    },
    "severity": "warn",
-   "as_of": "2026-12-26",
+   "as_of": "2026-12-28",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]
