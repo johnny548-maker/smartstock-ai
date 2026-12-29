@@ -1,8 +1,8 @@
 {
  "stock": "AVGO",
  "name": "博通",
- "price": 404.18,
- "change_pct": 1.46,
+ "price": null,
+ "change_pct": null,
  "ohlc": [
   {
    "time": "2026-10-02",
@@ -478,23 +478,17 @@
   },
   {
    "time": "2026-12-28",
-   "o": 398.54,
-   "h": 404.61,
-   "l": 393.62,
-   "c": 404.18,
-   "v": 11138708
+   "o": null,
+   "h": null,
+   "l": null,
+   "c": null,
+   "v": 15261755
   }
  ],
  "sr": {
-  "price": 404.18,
-  "resistance": [
-   406.03,
-   413.12
-  ],
-  "support": [
-   404.18,
-   403.74
-  ],
+  "price": null,
+  "resistance": [],
+  "support": [],
   "strong_support": 277.49
  },
  "spark": [
@@ -557,7 +551,7 @@
   388.94,
   399.65,
   398.38,
-  404.18
+  null
  ],
  "spark_start": "2026-10-02",
  "spark_end": "2026-12-28",
@@ -566,12 +560,32 @@
   "pe_forward": 13.118761,
   "eps_trailing": 9.31,
   "eps_forward": 30.80855,
-  "stale": false,
+  "stale": true,
   "source": "yfinance"
  },
  "levels": null,
  "generated_for": "detail",
  "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "SITM Stock's Dip Pays Only If The Cash Follows",
+   "value": {
+    "headline": "SITM Stock's Dip Pays Only If The Cash Follows",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798498397,
+    "url": "https://www.trefis.com/stock/sitm/articles/638925/sitm-stock-s-dip-pays-only-if-the-cash-follows/2026-12-28?.tsrc=rss",
+    "urls": [
+     "https://www.trefis.com/stock/sitm/articles/638925/sitm-stock-s-dip-pays-only-if-the-cash-follows/2026-12-28?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-29",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
   {
    "source": "news",
    "kind": "catalyst",
@@ -589,7 +603,7 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -609,7 +623,27 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Broadcom Stock Is Soaring. Here’s How High It Can Go in 2027.",
+   "value": {
+    "headline": "Broadcom Stock Is Soaring. Here’s How High It Can Go in 2027.",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798485422,
+    "url": "https://www.barchart.com/story/news/9456811/broadcom-stock-is-soaring-heres-how-high-it-can-go-in-2027?.tsrc=rss",
+    "urls": [
+     "https://www.barchart.com/story/news/9456811/broadcom-stock-is-soaring-heres-how-high-it-can-go-in-2027?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2026-12-29",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -629,47 +663,7 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-28",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Is Broadcom Stock a Buy Right Now?",
-   "value": {
-    "headline": "Is Broadcom Stock a Buy Right Now?",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1798482902,
-    "url": "https://www.fool.com/investing/2026/12/28/is-broadcom-stock-a-buy-right-now/?.tsrc=rss",
-    "urls": [
-     "https://www.fool.com/investing/2026/12/28/is-broadcom-stock-a-buy-right-now/?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-28",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Nvidia Out-Earned Micron and Broadcom Combined in Free Cash Flow. Memory’s Boom Still Trails Nvidia’s",
-   "value": {
-    "headline": "Nvidia Out-Earned Micron and Broadcom Combined in Free Cash Flow. Memory’s Boom Still Trails Nvidia’s",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1798482378,
-    "url": "https://www.tikr.com/blog/nvidia-out-earned-micron-and-broadcom-combined-in-free-cash-flow-memorys-boom-still-trails-nvidias?ref=yahoofinance&tlnk=yf-261228-xwx6jgqh&.tsrc=rss",
-    "urls": [
-     "https://www.tikr.com/blog/nvidia-out-earned-micron-and-broadcom-combined-in-free-cash-flow-memorys-boom-still-trails-nvidias?ref=yahoofinance&tlnk=yf-261228-xwx6jgqh&.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -684,7 +678,7 @@
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
@@ -699,7 +693,7 @@
     "window_hours": 72
    },
    "severity": "warn",
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -714,7 +708,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]
