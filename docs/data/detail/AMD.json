@@ -1,41 +1,9 @@
 {
  "stock": "AMD",
- "name": "AMD",
- "price": 504.94,
- "change_pct": -1.54,
+ "name": "Advanced Micro Devices, Inc. - Common Stock",
+ "price": 484.13,
+ "change_pct": 0.63,
  "ohlc": [
-  {
-   "time": "2026-09-28",
-   "o": 624.9,
-   "h": 629.75,
-   "l": 596.07,
-   "c": 607.87,
-   "v": 22124100
-  },
-  {
-   "time": "2026-09-29",
-   "o": 616.74,
-   "h": 624.13,
-   "l": 605.25,
-   "c": 607.57,
-   "v": 16513900
-  },
-  {
-   "time": "2026-09-30",
-   "o": 609.89,
-   "h": 615.17,
-   "l": 600.1,
-   "c": 611.76,
-   "v": 16749100
-  },
-  {
-   "time": "2026-10-01",
-   "o": 612.7,
-   "h": 619.3,
-   "l": 601.5,
-   "c": 615.73,
-   "v": 17134500
-  },
   {
    "time": "2026-10-02",
    "o": 635.95,
@@ -474,34 +442,62 @@
    "h": 515.64,
    "l": 491.23,
    "c": 512.84,
-   "v": 35012400
+   "v": 35086000
   },
   {
    "time": "2026-12-21",
-   "o": 506.38,
+   "o": 506.34,
    "h": 514.3,
    "l": 494.18,
    "c": 504.94,
-   "v": 19817846
+   "v": 19962500
+  },
+  {
+   "time": "2026-12-22",
+   "o": 479.3,
+   "h": 479.75,
+   "l": 463.0,
+   "c": 475.64,
+   "v": 24893900
+  },
+  {
+   "time": "2026-12-23",
+   "o": 470.0,
+   "h": 490.21,
+   "l": 467.4,
+   "c": 487.62,
+   "v": 15799300
+  },
+  {
+   "time": "2026-12-24",
+   "o": 484.7,
+   "h": 492.17,
+   "l": 478.03,
+   "c": 481.1,
+   "v": 9152000
+  },
+  {
+   "time": "2026-12-28",
+   "o": 473.2,
+   "h": 486.53,
+   "l": 467.79,
+   "c": 484.13,
+   "v": 14774800
   }
  ],
  "sr": {
-  "price": 504.94,
+  "price": 484.13,
   "resistance": [
-   517.35,
-   526.79
+   492.77,
+   515.64
   ],
   "support": [
-   502.6,
-   498.15
+   463.0,
+   402.69
   ],
-  "strong_support": 188.22
+  "strong_support": 370.4
  },
  "spark": [
-  607.87,
-  607.57,
-  611.76,
-  615.73,
   633.91,
   631.75,
   649.42,
@@ -557,165 +553,15 @@
   454.45,
   507.18,
   512.84,
-  504.94
+  504.94,
+  475.64,
+  487.62,
+  481.1,
+  484.13
  ],
- "spark_start": "2026-09-28",
- "spark_end": "2026-12-21",
- "fundamental": {
-  "pe_trailing": 106.584404,
-  "pe_forward": 28.276468,
-  "eps_trailing": 4.68,
-  "eps_forward": 17.64064,
-  "stale": true,
-  "source": "yfinance"
- },
+ "spark_start": "2026-10-02",
+ "spark_end": "2026-12-28",
+ "fundamental": null,
  "levels": null,
- "generated_for": "detail",
- "overlays": [
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "28 of 30 Chip Stocks Are Now Beating Nvidia",
-   "value": {
-    "headline": "28 of 30 Chip Stocks Are Now Beating Nvidia",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797881521,
-    "url": "https://247wallst.com/investing/2026/12/21/28-of-30-chip-stocks-are-now-beating-nvidia/?.tsrc=rss",
-    "urls": [
-     "https://247wallst.com/investing/2026/12/21/28-of-30-chip-stocks-are-now-beating-nvidia/?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-22",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "OpenAI Unveils GPT-Ada as AI Access Battle With Anthropic Intensifies",
-   "value": {
-    "headline": "OpenAI Unveils GPT-Ada as AI Access Battle With Anthropic Intensifies",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797881408,
-    "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64356336/openai-gpt-ada-anthropic?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-    "urls": [
-     "https://www.benzinga.com/markets/prediction-markets/26/12/64356336/openai-gpt-ada-anthropic?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-22",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "AMD Stock Falls 2.4% on China Chip Curbs Despite 'Not Material' China GPU Sales",
-   "value": {
-    "headline": "AMD Stock Falls 2.4% on China Chip Curbs Despite 'Not Material' China GPU Sales",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797881139,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-falls-2-4-192539599.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/amd-stock-falls-2-4-192539599.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-22",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Is Marvell Stock Priced Right Against Its Chip Peers?",
-   "value": {
-    "headline": "Is Marvell Stock Priced Right Against Its Chip Peers?",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797877580,
-    "url": "https://www.trefis.com/stock/mrvl/articles/637040/is-marvell-stock-priced-right-against-its-chip-peers/2026-12-21?.tsrc=rss",
-    "urls": [
-     "https://www.trefis.com/stock/mrvl/articles/637040/is-marvell-stock-priced-right-against-its-chip-peers/2026-12-21?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-22",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Cathie Wood’s ARK Boosted Its AMD Stake by 14% in Two Weeks. The Chip Stock Just Fell 3% Today After an 18% Weekly Surge",
-   "value": {
-    "headline": "Cathie Wood’s ARK Boosted Its AMD Stake by 14% in Two Weeks. The Chip Stock Just Fell 3% Today After an 18% Weekly Surge",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1797875908,
-    "url": "https://247wallst.com/investing/2026/12/21/cathie-woods-ark-boosted-its-amd-stake-by-14-in-two-weeks-the-chip-stock-just-fell-3-today-after-an-18-weekly-surge/?.tsrc=rss",
-    "urls": [
-     "https://247wallst.com/investing/2026/12/21/cathie-woods-ark-boosted-its-amd-stake-by-14-in-two-weeks-the-chip-stock-just-fell-3-today-after-an-18-weekly-surge/?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-22",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "sentiment",
-   "label": "新聞聲量 18 則（最高 1 來源確認）",
-   "value": {
-    "headline_count": 18,
-    "max_source_count": 1,
-    "distinct_sources": [
-     "yahoo_us"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-22",
-   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  },
-  {
-   "source": "hackernews",
-   "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 280 分 / 103 留言",
-   "value": {
-    "metric": "hn_buzz",
-    "points": 280,
-    "comments": 103,
-    "n": 20,
-    "window_hours": 72
-   },
-   "severity": "info",
-   "as_of": "2026-12-22",
-   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
-  },
-  {
-   "source": "sec_ftd",
-   "kind": "chip",
-   "label": "FTD 交割失敗偏高（連續 6 個交割日、累計 608,174 股交割失敗）",
-   "value": {
-    "total_shares": 608174,
-    "days": 6,
-    "max_shares": 470865,
-    "persistent": true,
-    "elevated": true
-   },
-   "severity": "warn",
-   "as_of": "2026-12-22",
-   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
-  }
- ]
+ "generated_for": "detail"
 }

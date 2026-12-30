@@ -1,8 +1,8 @@
 {
  "stock": "AAPL",
- "name": "蘋果",
- "price": 343.73,
- "change_pct": -0.56,
+ "name": "Apple Inc. - Common Stock",
+ "price": 343.76,
+ "change_pct": -0.55,
  "ohlc": [
   {
    "time": "2026-10-02",
@@ -478,24 +478,24 @@
   },
   {
    "time": "2026-12-28",
-   "o": 346.89,
+   "o": 346.92,
    "h": 347.99,
-   "l": 342.71,
-   "c": 343.73,
-   "v": 14857951
+   "l": 342.7,
+   "c": 343.76,
+   "v": 22996200
   }
  ],
  "sr": {
-  "price": 343.73,
+  "price": 343.76,
   "resistance": [
-   344.01,
-   345.08
+   347.89,
+   351.16
   ],
   "support": [
    343.72,
    340.56
   ],
-  "strong_support": 242.57
+  "strong_support": 323.2
  },
  "spark": [
   333.44,
@@ -557,168 +557,11 @@
   341.54,
   342.43,
   345.67,
-  343.73
+  343.76
  ],
  "spark_start": "2026-10-02",
  "spark_end": "2026-12-28",
- "fundamental": {
-  "pe_trailing": 38.28174,
-  "pe_forward": 32.514133,
-  "eps_trailing": 8.98,
-  "eps_forward": 10.57294,
-  "stale": false,
-  "source": "yfinance"
- },
- "levels": {
-  "entry": 343.73,
-  "stop": 331.07,
-  "target": 375.37,
-  "atr_bracket": 375.37,
-  "measured_move": 365.68,
-  "target_band": [
-   365.68,
-   375.37
-  ],
-  "stop_pct": -3.7,
-  "target_pct": 9.2,
-  "rr": 2.5,
-  "atr_pct": 1.8,
-  "swing_stop": 321.3,
-  "chandelier": 340.33,
-  "fib_targets": []
- },
- "generated_for": "detail",
- "overlays": [
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
-   "value": {
-    "headline": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1798490940,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html?.tsrc=rss",
-    "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-28",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Warren Buffett Wanted a Moat. This $12 Billion ETF Owns Only Companies Morningstar Says Have One, and Has Averaged About",
-   "value": {
-    "headline": "Warren Buffett Wanted a Moat. This $12 Billion ETF Owns Only Companies Morningstar Says Have One, and Has Averaged About 13.8% a Year Since 2012",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1798486406,
-    "url": "https://247wallst.com/investing/etf/2026/12/28/warren-buffett-wanted-a-moat-this-12-billion-etf-owns-only-companies-morningstar-says-have-one-and-has-averaged-about-13-8-a-year-since-2012/?.tsrc=rss",
-    "urls": [
-     "https://247wallst.com/investing/etf/2026/12/28/warren-buffett-wanted-a-moat-this-12-billion-etf-owns-only-companies-morningstar-says-have-one-and-has-averaged-about-13-8-a-year-since-2012/?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-28",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "蘋果衝刺 AI 眼鏡打造可搜尋記憶庫 預計2027年底上市 台積、玉晶光等有望受惠",
-   "value": {
-    "headline": "蘋果衝刺 AI 眼鏡打造可搜尋記憶庫 預計2027年底上市 台積、玉晶光等有望受惠",
-    "sources": [
-     "udn"
-    ],
-    "source_count": 1,
-    "ts": 1798480594,
-    "url": "https://money.udn.com/money/story/11162/9967214",
-    "urls": [
-     "https://money.udn.com/money/story/11162/9967214"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-28",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "Are Magnificent Seven Stocks Cheap Right Now? (Hint: There's Only One)",
-   "value": {
-    "headline": "Are Magnificent Seven Stocks Cheap Right Now? (Hint: There's Only One)",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1798478402,
-    "url": "https://www.fool.com/investing/2026/12/28/are-magnificent-seven-stocks-cheap-right-now-hint-there-s-only-one/?.tsrc=rss",
-    "urls": [
-     "https://www.fool.com/investing/2026/12/28/are-magnificent-seven-stocks-cheap-right-now-hint-there-s-only-one/?.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-28",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "catalyst",
-   "label": "“I Would Short Nvidia,” Says SaaStr’s Jason Lemkin, and Buy Apple, Amazon and Meta. Who’s Right?",
-   "value": {
-    "headline": "“I Would Short Nvidia,” Says SaaStr’s Jason Lemkin, and Buy Apple, Amazon and Meta. Who’s Right?",
-    "sources": [
-     "yahoo_us"
-    ],
-    "source_count": 1,
-    "ts": 1798477564,
-    "url": "https://www.tikr.com/blog/i-would-short-nvidia-says-saastrs-jason-lemkin-and-buy-apple-amazon-and-meta-whos-right?ref=yahoofinance&tlnk=yf-261228-3gr7g8ww&.tsrc=rss",
-    "urls": [
-     "https://www.tikr.com/blog/i-would-short-nvidia-says-saastrs-jason-lemkin-and-buy-apple-amazon-and-meta-whos-right?ref=yahoofinance&tlnk=yf-261228-3gr7g8ww&.tsrc=rss"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-28",
-   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
-  },
-  {
-   "source": "news",
-   "kind": "sentiment",
-   "label": "新聞聲量 18 則（最高 1 來源確認）",
-   "value": {
-    "headline_count": 18,
-    "max_source_count": 1,
-    "distinct_sources": [
-     "udn",
-     "yahoo_us"
-    ]
-   },
-   "severity": "info",
-   "as_of": "2026-12-28",
-   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
-  },
-  {
-   "source": "sec_ftd",
-   "kind": "chip",
-   "label": "FTD 交割失敗偏高（連續 6 個交割日、累計 190,102 股交割失敗）",
-   "value": {
-    "total_shares": 190102,
-    "days": 6,
-    "max_shares": 134357,
-    "persistent": true,
-    "elevated": true
-   },
-   "severity": "warn",
-   "as_of": "2026-12-28",
-   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
-  }
- ]
+ "fundamental": null,
+ "levels": null,
+ "generated_for": "detail"
 }
