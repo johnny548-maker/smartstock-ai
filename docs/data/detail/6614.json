@@ -1,17 +1,9 @@
 {
  "stock": "6614",
  "name": "資拓宏宇",
- "price": 88.4,
+ "price": 97.2,
  "change_pct": 9.95,
  "ohlc": [
-  {
-   "time": "2026-10-05",
-   "o": 35.5,
-   "h": 35.5,
-   "l": 35.15,
-   "c": 35.3,
-   "v": 64000
-  },
   {
    "time": "2026-10-06",
    "o": 35.2,
@@ -482,14 +474,20 @@
    "h": 88.4,
    "l": 86.9,
    "c": 88.4,
-   "v": 1810638
+   "v": 2286035
+  },
+  {
+   "time": "2026-12-31",
+   "o": 93.0,
+   "h": 97.2,
+   "l": 93.0,
+   "c": 97.2,
+   "v": 2213568
   }
  ],
  "sr": {
-  "price": 88.4,
-  "resistance": [
-   89.7
-  ],
+  "price": 97.2,
+  "resistance": [],
   "support": [
    66.71,
    62.3
@@ -497,7 +495,6 @@
   "strong_support": 31.15
  },
  "spark": [
-  35.3,
   35.9,
   35.5,
   35.25,
@@ -556,10 +553,11 @@
   81.2,
   73.1,
   80.4,
-  88.4
+  88.4,
+  97.2
  ],
- "spark_start": "2026-10-05",
- "spark_end": "2026-12-30",
+ "spark_start": "2026-10-06",
+ "spark_end": "2026-12-31",
  "fundamental": {
   "rev_yoy": 189.8,
   "rev_accel": true,
@@ -572,28 +570,28 @@
   {
    "source": "twse_t86",
    "kind": "inst",
-   "label": "三大法人買超 178,671 股",
+   "label": "三大法人買超 29,329 股",
    "value": {
-    "foreign": 213671,
+    "foreign": -15671,
     "trust": 0,
-    "dealer": -35000,
-    "total": 178671
+    "dealer": 45000,
+    "total": 29329
    },
    "severity": "info",
-   "as_of": "2026-12-30",
+   "as_of": "2026-12-31",
    "note": "法人買賣超為資訊性籌碼面 overlay，需回測驗證後才加權"
   },
   {
    "source": "twse_pe",
    "kind": "fundamental",
-   "label": "PE 55.5 / 殖利率 2.05% / PB 4.29",
+   "label": "PE 61.0 / 殖利率 1.87% / PB 4.72",
    "value": {
-    "pe": 55.45,
-    "yield": 2.05,
-    "pb": 4.29
+    "pe": 60.97,
+    "yield": 1.87,
+    "pb": 4.72
    },
    "severity": "info",
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "note": "本益比/殖利率/PB 來自 TWSE 公開資料，資訊性顯示用、不進評分"
   },
   {
@@ -601,32 +599,32 @@
    "kind": "chip",
    "label": "融券佔流通股 0.00%",
    "value": {
-    "short_today": 254,
+    "short_today": 307,
     "outstanding": 80660521,
-    "short_pct": 0.000314900024015466
+    "short_pct": 0.0003806075093415278
    },
    "severity": "info",
-   "as_of": "2026-12-30",
+   "as_of": "2026-12-31",
    "note": "融券餘額佔已發行股數比率，資訊性籌碼 overlay；需回測驗證後才加權"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "台股23檔逆風漲停!開盤即亮燈「這檔」連2根刷出777元創高 資拓宏宇、安碁資訊強勢鎖死",
+   "label": "台股4萬?凌晨有變數?!提前卡位主流股?!",
    "value": {
-    "headline": "台股23檔逆風漲停!開盤即亮燈「這檔」連2根刷出777元創高 資拓宏宇、安碁資訊強勢鎖死",
+    "headline": "台股4萬?凌晨有變數?!提前卡位主流股?!",
     "sources": [
-     "yahoo_tw"
+     "cnyes"
     ],
     "source_count": 1,
-    "ts": 1798594740,
-    "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A123%E6%AA%94%E9%80%86%E9%A2%A8%E6%BC%B2%E5%81%9C-%E9%96%8B%E7%9B%A4%E5%8D%B3%E4%BA%AE%E7%87%88-%E9%80%99%E6%AA%94-%E9%80%A32%E6%A0%B9%E5%88%B7%E5%87%BA777%E5%85%83%E5%89%B5%E9%AB%98-%E8%B3%87%E6%8B%93%E5%AE%8F%E5%AE%87-013900486.html",
+    "ts": 1798623650,
+    "url": "cnyes:6709256",
     "urls": [
-     "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A123%E6%AA%94%E9%80%86%E9%A2%A8%E6%BC%B2%E5%81%9C-%E9%96%8B%E7%9B%A4%E5%8D%B3%E4%BA%AE%E7%87%88-%E9%80%99%E6%AA%94-%E9%80%A32%E6%A0%B9%E5%88%B7%E5%87%BA777%E5%85%83%E5%89%B5%E9%AB%98-%E8%B3%87%E6%8B%93%E5%AE%8F%E5%AE%87-013900486.html"
+     "cnyes:6709256"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-30",
+   "as_of": "2026-12-31",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
@@ -637,11 +635,11 @@
     "headline_count": 1,
     "max_source_count": 1,
     "distinct_sources": [
-     "yahoo_tw"
+     "cnyes"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-30",
+   "as_of": "2026-12-31",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   }
  ],
@@ -1246,6 +1244,10 @@
    {
     "t": "2026-12-30",
     "v": 2563
+   },
+   {
+    "t": "2026-12-31",
+    "v": 2592
    }
   ],
   "holder_pct": [
