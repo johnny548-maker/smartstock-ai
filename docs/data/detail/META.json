@@ -1,33 +1,9 @@
 {
  "stock": "META",
  "name": "Meta",
- "price": 728.22,
- "change_pct": -1.18,
+ "price": null,
+ "change_pct": null,
  "ohlc": [
-  {
-   "time": "2026-10-02",
-   "o": 732.69,
-   "h": 741.01,
-   "l": 725.65,
-   "c": 727.52,
-   "v": 12964100
-  },
-  {
-   "time": "2026-10-05",
-   "o": 727.15,
-   "h": 746.13,
-   "l": 726.56,
-   "c": 741.33,
-   "v": 15215300
-  },
-  {
-   "time": "2026-10-06",
-   "o": 746.16,
-   "h": 747.03,
-   "l": 736.13,
-   "c": 738.32,
-   "v": 12563100
-  },
   {
    "time": "2026-10-07",
    "o": 737.73,
@@ -478,29 +454,44 @@
   },
   {
    "time": "2026-12-28",
-   "o": 726.67,
+   "o": 726.4,
    "h": 733.0,
    "l": 722.0,
-   "c": 728.22,
-   "v": 7151425
+   "c": 729.11,
+   "v": 8710400
+  },
+  {
+   "time": "2026-12-29",
+   "o": 726.44,
+   "h": 728.45,
+   "l": 719.61,
+   "c": 722.07,
+   "v": 7713800
+  },
+  {
+   "time": "2026-12-30",
+   "o": 721.28,
+   "h": 721.4,
+   "l": 699.2,
+   "c": 705.19,
+   "v": 11631000
+  },
+  {
+   "time": "2026-12-31",
+   "o": null,
+   "h": null,
+   "l": null,
+   "c": null,
+   "v": 14042412
   }
  ],
  "sr": {
-  "price": 728.22,
-  "resistance": [
-   741.52,
-   747.03
-  ],
-  "support": [
-   712.65,
-   711.14
-  ],
+  "price": null,
+  "resistance": [],
+  "support": [],
   "strong_support": 518.97
  },
  "spark": [
-  727.52,
-  741.33,
-  738.32,
   720.76,
   720.34,
   718.12,
@@ -557,166 +548,152 @@
   732.04,
   730.22,
   736.89,
-  728.22
+  729.11,
+  722.07,
+  705.19,
+  null
  ],
- "spark_start": "2026-10-02",
- "spark_end": "2026-12-28",
+ "spark_start": "2026-10-07",
+ "spark_end": "2026-12-31",
  "fundamental": {
-  "pe_trailing": 24.845446,
-  "pe_forward": 20.480146,
+  "pe_trailing": 23.989424,
+  "pe_forward": 19.774527,
   "eps_trailing": 29.31,
   "eps_forward": 35.55736,
   "stale": false,
   "source": "yfinance"
  },
- "levels": {
-  "entry": 728.22,
-  "stop": 682.67,
-  "target": 842.08,
-  "atr_bracket": 842.08,
-  "measured_move": 763.33,
-  "target_band": [
-   763.33,
-   842.08
-  ],
-  "stop_pct": -6.3,
-  "target_pct": 15.6,
-  "rr": 2.5,
-  "atr_pct": 3.1,
-  "swing_stop": 615.14,
-  "chandelier": 672.21,
-  "fib_targets": []
- },
+ "levels": null,
  "generated_for": "detail",
  "overlays": [
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
+   "label": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
    "value": {
-    "headline": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
+    "headline": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798490940,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html?.tsrc=rss",
+    "ts": 1798758811,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-28",
+   "as_of": "2027-01-01",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It.",
+   "label": "Anthropic's privacy problem just hit Wall Street",
    "value": {
-    "headline": "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It.",
+    "headline": "Anthropic's privacy problem just hit Wall Street",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798490342,
-    "url": "https://www.fool.com/investing/2026/12/28/meta-stock-has-gained-31-since-nov-20-here-s-the-1-number-that-could-change-my-mind-about-it/?.tsrc=rss",
+    "ts": 1798754849,
+    "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html?.tsrc=rss",
     "urls": [
-     "https://www.fool.com/investing/2026/12/28/meta-stock-has-gained-31-since-nov-20-here-s-the-1-number-that-could-change-my-mind-about-it/?.tsrc=rss"
+     "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-28",
+   "as_of": "2027-01-01",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "You can ask an outside AI bot to shop on Amazon now, but it still can’t hit “buy”",
+   "label": "The 2027 AI trade: Buy intelligence, question infrastructure",
    "value": {
-    "headline": "You can ask an outside AI bot to shop on Amazon now, but it still can’t hit “buy”",
+    "headline": "The 2027 AI trade: Buy intelligence, question infrastructure",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798489579,
-    "url": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/?.tsrc=rss",
+    "ts": 1798752492,
+    "url": "https://finance.yahoo.com/video/the-2027-ai-trade-buy-intelligence-question-infrastructure-212812917.html?.tsrc=rss",
     "urls": [
-     "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/?.tsrc=rss"
+     "https://finance.yahoo.com/video/the-2027-ai-trade-buy-intelligence-question-infrastructure-212812917.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-28",
+   "as_of": "2027-01-01",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Amazon-Backed Anthropic's Lock-Up Is A Calendar, Not A Cliff",
+   "label": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans “at Building Businesses” Before Zuckerberg Testifies",
    "value": {
-    "headline": "Amazon-Backed Anthropic's Lock-Up Is A Calendar, Not A Cliff",
+    "headline": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans “at Building Businesses” Before Zuckerberg Testifies",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798486203,
-    "url": "https://www.trefis.com/stock/amzn/articles/638961/amazon-backed-anthropic-s-lock-up-is-a-calendar-not-a-cliff/2026-12-28?.tsrc=rss",
+    "ts": 1798752027,
+    "url": "https://www.tikr.com/blog/bad-timing-for-meta-its-ai-chief-says-ai-will-beat-humans-at-building-businesses-before-zuckerberg-testifies?ref=yahoofinance&tlnk=yf-261231-m9cxr2m4&.tsrc=rss",
     "urls": [
-     "https://www.trefis.com/stock/amzn/articles/638961/amazon-backed-anthropic-s-lock-up-is-a-calendar-not-a-cliff/2026-12-28?.tsrc=rss"
+     "https://www.tikr.com/blog/bad-timing-for-meta-its-ai-chief-says-ai-will-beat-humans-at-building-businesses-before-zuckerberg-testifies?ref=yahoofinance&tlnk=yf-261231-m9cxr2m4&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-28",
+   "as_of": "2027-01-01",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Roblox Stock's Run Was Hiding In Plain Sight",
+   "label": "Netflix Stock At Half Off Was Never The Bottom",
    "value": {
-    "headline": "Roblox Stock's Run Was Hiding In Plain Sight",
+    "headline": "Netflix Stock At Half Off Was Never The Bottom",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798485729,
-    "url": "https://www.trefis.com/stock/rblx/articles/639135/roblox-stock-s-run-was-hiding-in-plain-sight/2026-12-28?.tsrc=rss",
+    "ts": 1798744202,
+    "url": "https://www.trefis.com/stock/nflx/articles/640788/netflix-stock-at-half-off-was-never-the-bottom/2026-12-31?.tsrc=rss",
     "urls": [
-     "https://www.trefis.com/stock/rblx/articles/639135/roblox-stock-s-run-was-hiding-in-plain-sight/2026-12-28?.tsrc=rss"
+     "https://www.trefis.com/stock/nflx/articles/640788/netflix-stock-at-half-off-was-never-the-bottom/2026-12-31?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-28",
+   "as_of": "2027-01-01",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 17 則（最高 1 來源確認）",
+   "label": "新聞聲量 20 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 17,
+    "headline_count": 20,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2026-12-28",
+   "as_of": "2027-01-01",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 294 分 / 202 留言",
+   "label": "HN 討論熱度 20 篇 / 52 分 / 12 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 294,
-    "comments": 202,
+    "points": 52,
+    "comments": 12,
     "n": 20,
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2026-12-28",
+   "as_of": "2027-01-01",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -724,14 +701,14 @@
    "kind": "chip",
    "label": "FTD 交割失敗偏高（連續 8 個交割日）",
    "value": {
-    "total_shares": 7826,
+    "total_shares": 29111,
     "days": 8,
-    "max_shares": 2800,
+    "max_shares": 17523,
     "persistent": true,
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2026-12-28",
+   "as_of": "2027-01-01",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]
