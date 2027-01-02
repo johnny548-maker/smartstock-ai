@@ -1,33 +1,9 @@
 {
  "stock": "AVGO",
- "name": "Broadcom Inc. - Common Stock",
- "price": 404.12,
- "change_pct": 1.44,
+ "name": "博通",
+ "price": 386.85,
+ "change_pct": -1.74,
  "ohlc": [
-  {
-   "time": "2026-10-02",
-   "o": 349.22,
-   "h": 356.69,
-   "l": 346.78,
-   "c": 354.49,
-   "v": 24639600
-  },
-  {
-   "time": "2026-10-05",
-   "o": 357.13,
-   "h": 363.2,
-   "l": 355.48,
-   "c": 361.84,
-   "v": 21481600
-  },
-  {
-   "time": "2026-10-06",
-   "o": 366.35,
-   "h": 380.14,
-   "l": 363.34,
-   "c": 375.12,
-   "v": 30834300
-  },
   {
    "time": "2026-10-07",
    "o": 371.91,
@@ -483,21 +459,45 @@
    "l": 393.62,
    "c": 404.12,
    "v": 15926100
+  },
+  {
+   "time": "2026-12-29",
+   "o": 400.0,
+   "h": 405.65,
+   "l": 397.5,
+   "c": 397.98,
+   "v": 13278200
+  },
+  {
+   "time": "2026-12-30",
+   "o": 399.75,
+   "h": 402.04,
+   "l": 390.61,
+   "c": 393.69,
+   "v": 16416800
+  },
+  {
+   "time": "2026-12-31",
+   "o": 390.65,
+   "h": 391.85,
+   "l": 385.25,
+   "c": 386.85,
+   "v": 14154300
   }
  ],
  "sr": {
-  "price": 404.12,
-  "resistance": [],
+  "price": 386.85,
+  "resistance": [
+   397.13,
+   403.0
+  ],
   "support": [
-   327.98,
-   327.2
+   368.39,
+   368.16
   ],
   "strong_support": 277.49
  },
  "spark": [
-  354.49,
-  361.84,
-  375.12,
   375.82,
   359.48,
   360.87,
@@ -554,11 +554,168 @@
   388.94,
   399.65,
   398.38,
-  404.12
+  404.12,
+  397.98,
+  393.69,
+  386.85
  ],
- "spark_start": "2026-10-02",
- "spark_end": "2026-12-28",
- "fundamental": null,
+ "spark_start": "2026-10-07",
+ "spark_end": "2026-12-31",
+ "fundamental": {
+  "pe_trailing": 41.552094,
+  "pe_forward": 12.566418,
+  "eps_trailing": 9.31,
+  "eps_forward": 30.78443,
+  "stale": false,
+  "source": "yfinance"
+ },
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth ",
+   "value": {
+    "headline": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798828584,
+    "url": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq&.tsrc=rss",
+    "urls": [
+     "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq&.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2027-01-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Oracle and Broadcom line up $15.7 billion bet on OpenAI",
+   "value": {
+    "headline": "Oracle and Broadcom line up $15.7 billion bet on OpenAI",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798828357,
+    "url": "https://www.thestreet.com/technology/oracle-and-broadcom-line-up-15-7-billion-bet-on-openai?.tsrc=rss",
+    "urls": [
+     "https://www.thestreet.com/technology/oracle-and-broadcom-line-up-15-7-billion-bet-on-openai?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2027-01-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
+   "value": {
+    "headline": "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798823235,
+    "url": "https://www.tikr.com/blog/ai-compute-is-really-a-race-of-two-nvidia-and-broadcom-per-gil-luria-so-where-does-that-leave-amd?ref=yahoofinance&tlnk=yf-270101-jqqv52pr&.tsrc=rss",
+    "urls": [
+     "https://www.tikr.com/blog/ai-compute-is-really-a-race-of-two-nvidia-and-broadcom-per-gil-luria-so-where-does-that-leave-amd?ref=yahoofinance&tlnk=yf-270101-jqqv52pr&.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2027-01-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year",
+   "value": {
+    "headline": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798823145,
+    "url": "https://247wallst.com/investing/2027/01/01/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-nvda-sank-27-in-2026-heres-what-it-means-for-a-64-year-old-with-200000-in-nvidia/?.tsrc=rss",
+    "urls": [
+     "https://247wallst.com/investing/2027/01/01/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-nvda-sank-27-in-2026-heres-what-it-means-for-a-64-year-old-with-200000-in-nvidia/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2027-01-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
+   "value": {
+    "headline": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798820858,
+    "url": "https://247wallst.com/investing/2027/01/01/the-chip-crash-spared-just-4-of-21-stocks-led-by-broadcom-and-nxp/?.tsrc=rss",
+    "urls": [
+     "https://247wallst.com/investing/2027/01/01/the-chip-crash-spared-just-4-of-21-stocks-led-by-broadcom-and-nxp/?.tsrc=rss"
+    ]
+   },
+   "severity": "warn",
+   "as_of": "2027-01-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 20 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 20,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2027-01-02",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "hackernews",
+   "kind": "sentiment",
+   "label": "HN 討論熱度 20 篇 / 896 分 / 1250 留言",
+   "value": {
+    "metric": "hn_buzz",
+    "points": 896,
+    "comments": 1250,
+    "n": 20,
+    "window_hours": 72
+   },
+   "severity": "warn",
+   "as_of": "2027-01-02",
+   "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 6 個交割日）",
+   "value": {
+    "total_shares": 24512,
+    "days": 6,
+    "max_shares": 11228,
+    "persistent": true,
+    "elevated": false
+   },
+   "severity": "warn",
+   "as_of": "2027-01-02",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }

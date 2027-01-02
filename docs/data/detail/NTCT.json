@@ -1,17 +1,9 @@
 {
  "stock": "NTCT",
  "name": "NetScout Systems",
- "price": 41.56,
- "change_pct": 2.39,
+ "price": 40.86,
+ "change_pct": -1.68,
  "ohlc": [
-  {
-   "time": "2026-10-06",
-   "o": 41.47,
-   "h": 41.81,
-   "l": 40.82,
-   "c": 40.99,
-   "v": 460500
-  },
   {
    "time": "2026-10-07",
    "o": 40.53,
@@ -483,13 +475,21 @@
    "l": 40.89,
    "c": 41.56,
    "v": 529500
+  },
+  {
+   "time": "2026-12-31",
+   "o": 41.64,
+   "h": 42.05,
+   "l": 40.28,
+   "c": 40.86,
+   "v": 770500
   }
  ],
  "sr": {
-  "price": 41.56,
+  "price": 40.86,
   "resistance": [
-   41.81,
-   42.37
+   40.88,
+   40.92
   ],
   "support": [
    40.71,
@@ -498,7 +498,6 @@
   "strong_support": 18.12
  },
  "spark": [
-  40.99,
   40.07,
   39.3,
   40.69,
@@ -557,11 +556,144 @@
   39.14,
   39.79,
   40.59,
-  41.56
+  41.56,
+  40.86
  ],
- "spark_start": "2026-10-06",
- "spark_end": "2026-12-30",
+ "spark_start": "2026-10-07",
+ "spark_end": "2026-12-31",
  "fundamental": null,
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "3 US Cybersecurity Stocks Worth Watching After The Fed Cyber Risk Warning",
+   "value": {
+    "headline": "3 US Cybersecurity Stocks Worth Watching After The Fed Cyber Risk Warning",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798733324,
+    "url": "https://finance.yahoo.com/technology/ai/articles/3-us-cybersecurity-stocks-worth-160844853.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/technology/ai/articles/3-us-cybersecurity-stocks-worth-160844853.html?.tsrc=rss"
+    ]
+   },
+   "severity": "warn",
+   "as_of": "2027-01-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "NetScout Systems (NTCT) Stock Still Looks Cheap Against Its Cash Flow",
+   "value": {
+    "headline": "NetScout Systems (NTCT) Stock Still Looks Cheap Against Its Cash Flow",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798618175,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/netscout-systems-ntct-stock-still-080935003.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/netscout-systems-ntct-stock-still-080935003.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2027-01-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "How Unusual Is Viavi Solutions' Latest Sales Growth?",
+   "value": {
+    "headline": "How Unusual Is Viavi Solutions' Latest Sales Growth?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797977529,
+    "url": "https://www.trefis.com/stock/viav/articles/637596/how-unusual-is-viavi-solutions-latest-sales-growth/2026-12-22?.tsrc=rss",
+    "urls": [
+     "https://www.trefis.com/stock/viav/articles/637596/how-unusual-is-viavi-solutions-latest-sales-growth/2026-12-22?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2027-01-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "NETSCOUT Brings Network Intelligence to the Post-Quantum Cryptography Transition",
+   "value": {
+    "headline": "NETSCOUT Brings Network Intelligence to the Post-Quantum Cryptography Transition",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797944700,
+    "url": "https://finance.yahoo.com/technology/ai/articles/netscout-brings-network-intelligence-post-130500034.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/technology/ai/articles/netscout-brings-network-intelligence-post-130500034.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2027-01-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "DDoS Protection and Mitigation Market Forecast to Grow from $6.90 Billion (2026) to $13.01 Billion by 2031, Profiling Ak",
+   "value": {
+    "headline": "DDoS Protection and Mitigation Market Forecast to Grow from $6.90 Billion (2026) to $13.01 Billion by 2031, Profiling Akamai, Cloudflare, NETSCOUT & 30 Other Key Players",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1797525900,
+    "url": "https://finance.yahoo.com/technology/articles/ddos-protection-mitigation-market-forecast-164500035.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/technology/articles/ddos-protection-mitigation-market-forecast-164500035.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2027-01-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 19,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2027-01-02",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 3 個交割日）",
+   "value": {
+    "total_shares": 6917,
+    "days": 3,
+    "max_shares": 5434,
+    "persistent": true,
+    "elevated": false
+   },
+   "severity": "warn",
+   "as_of": "2027-01-02",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }

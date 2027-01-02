@@ -1,33 +1,9 @@
 {
  "stock": "AMZN",
- "name": "Amazon.com, Inc. - Common Stock",
- "price": 274.04,
- "change_pct": -0.06,
+ "name": "亞馬遜",
+ "price": 270.02,
+ "change_pct": -0.67,
  "ohlc": [
-  {
-   "time": "2026-10-02",
-   "o": 251.51,
-   "h": 253.56,
-   "l": 250.02,
-   "c": 251.52,
-   "v": 33433400
-  },
-  {
-   "time": "2026-10-05",
-   "o": 250.19,
-   "h": 254.53,
-   "l": 250.18,
-   "c": 251.4,
-   "v": 39273900
-  },
-  {
-   "time": "2026-10-06",
-   "o": 253.4,
-   "h": 256.68,
-   "l": 251.08,
-   "c": 256.29,
-   "v": 34120800
-  },
   {
    "time": "2026-10-07",
    "o": 254.23,
@@ -483,23 +459,45 @@
    "l": 271.9,
    "c": 274.04,
    "v": 21316400
+  },
+  {
+   "time": "2026-12-29",
+   "o": 273.29,
+   "h": 274.63,
+   "l": 272.37,
+   "c": 273.99,
+   "v": 18779100
+  },
+  {
+   "time": "2026-12-30",
+   "o": 274.48,
+   "h": 275.43,
+   "l": 269.94,
+   "c": 271.84,
+   "v": 25279100
+  },
+  {
+   "time": "2026-12-31",
+   "o": 271.66,
+   "h": 271.97,
+   "l": 267.47,
+   "c": 270.02,
+   "v": 24761700
   }
  ],
  "sr": {
-  "price": 274.04,
+  "price": 270.02,
   "resistance": [
-   275.34
+   274.0,
+   274.75
   ],
   "support": [
-   249.19,
-   248.6
+   257.04,
+   256.16
   ],
-  "strong_support": 229.36
+  "strong_support": 196.0
  },
  "spark": [
-  251.52,
-  251.4,
-  256.29,
   259.92,
   254.06,
   262.43,
@@ -556,11 +554,153 @@
   272.83,
   273.24,
   274.21,
-  274.04
+  274.04,
+  273.99,
+  271.84,
+  270.02
  ],
- "spark_start": "2026-10-02",
- "spark_end": "2026-12-28",
- "fundamental": null,
+ "spark_start": "2026-10-07",
+ "spark_end": "2026-12-31",
+ "fundamental": {
+  "pe_trailing": 21.810984,
+  "pe_forward": 24.701431,
+  "eps_trailing": 12.38,
+  "eps_forward": 10.93135,
+  "stale": false,
+  "source": "yfinance"
+ },
  "levels": null,
- "generated_for": "detail"
+ "generated_for": "detail",
+ "overlays": [
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "1 Reason to Buy Amazon Stock for the New Year",
+   "value": {
+    "headline": "1 Reason to Buy Amazon Stock for the New Year",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798836601,
+    "url": "https://www.fool.com/investing/2027/01/01/1-reason-to-buy-amazon-stock-for-the-new-year/?.tsrc=rss",
+    "urls": [
+     "https://www.fool.com/investing/2027/01/01/1-reason-to-buy-amazon-stock-for-the-new-year/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2027-01-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in 2027",
+   "value": {
+    "headline": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in 2027",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798830901,
+    "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/?.tsrc=rss",
+    "urls": [
+     "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2027-01-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Here Comes 2027: Analysts Choose 3 Top Picks for the New Year",
+   "value": {
+    "headline": "Here Comes 2027: Analysts Choose 3 Top Picks for the New Year",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798830000,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/comes-2027-analysts-choose-3-190000724.html?.tsrc=rss",
+    "urls": [
+     "https://finance.yahoo.com/markets/stocks/articles/comes-2027-analysts-choose-3-190000724.html?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2027-01-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "How Much Risk is AI Market Concentration Posing?",
+   "value": {
+    "headline": "How Much Risk is AI Market Concentration Posing?",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798826400,
+    "url": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing?.tsrc=rss",
+    "urls": [
+     "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2027-01-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "catalyst",
+   "label": "Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth Abou",
+   "value": {
+    "headline": "Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth About $100,000. What Was Left for Him to Claim Was About $8,000",
+    "sources": [
+     "yahoo_us"
+    ],
+    "source_count": 1,
+    "ts": 1798823472,
+    "url": "https://247wallst.com/personal-finance/2027/01/01/delaware-decided-his-amazon-stock-was-abandoned-and-took-over-the-account-by-2015-the-shares-would-have-been-worth-about-100000-what-was-left-for-him-to-claim-was-about-8000/?.tsrc=rss",
+    "urls": [
+     "https://247wallst.com/personal-finance/2027/01/01/delaware-decided-his-amazon-stock-was-abandoned-and-took-over-the-account-by-2015-the-shares-would-have-been-worth-about-100000-what-was-left-for-him-to-claim-was-about-8000/?.tsrc=rss"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2027-01-02",
+   "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
+  },
+  {
+   "source": "news",
+   "kind": "sentiment",
+   "label": "新聞聲量 19 則（最高 1 來源確認）",
+   "value": {
+    "headline_count": 19,
+    "max_source_count": 1,
+    "distinct_sources": [
+     "yahoo_us"
+    ]
+   },
+   "severity": "info",
+   "as_of": "2027-01-02",
+   "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
+  },
+  {
+   "source": "sec_ftd",
+   "kind": "chip",
+   "label": "FTD 交割失敗偏高（連續 7 個交割日）",
+   "value": {
+    "total_shares": 51668,
+    "days": 7,
+    "max_shares": 30847,
+    "persistent": true,
+    "elevated": false
+   },
+   "severity": "warn",
+   "as_of": "2027-01-02",
+   "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
+  }
+ ]
 }

@@ -1,8 +1,8 @@
 {
  "stock": "META",
  "name": "Meta",
- "price": null,
- "change_pct": null,
+ "price": 703.13,
+ "change_pct": -0.29,
  "ohlc": [
   {
    "time": "2026-10-07",
@@ -478,17 +478,23 @@
   },
   {
    "time": "2026-12-31",
-   "o": null,
-   "h": null,
-   "l": null,
-   "c": null,
-   "v": 14042412
+   "o": 704.09,
+   "h": 705.05,
+   "l": 693.25,
+   "c": 703.13,
+   "v": 14051700
   }
  ],
  "sr": {
-  "price": null,
-  "resistance": [],
-  "support": [],
+  "price": 703.13,
+  "resistance": [
+   741.52,
+   744.64
+  ],
+  "support": [
+   651.43,
+   644.35
+  ],
   "strong_support": 518.97
  },
  "spark": [
@@ -551,149 +557,166 @@
   729.11,
   722.07,
   705.19,
-  null
+  703.13
  ],
  "spark_start": "2026-10-07",
  "spark_end": "2026-12-31",
  "fundamental": {
   "pe_trailing": 23.989424,
-  "pe_forward": 19.774527,
+  "pe_forward": 19.774183,
   "eps_trailing": 29.31,
-  "eps_forward": 35.55736,
+  "eps_forward": 35.55798,
   "stale": false,
   "source": "yfinance"
  },
- "levels": null,
+ "levels": {
+  "entry": 703.13,
+  "stop": 661.58,
+  "target": 807.01,
+  "atr_bracket": 807.01,
+  "measured_move": 867.31,
+  "target_band": [
+   807.01,
+   867.31
+  ],
+  "stop_pct": -5.9,
+  "target_pct": 14.8,
+  "rr": 2.5,
+  "atr_pct": 3.0,
+  "swing_stop": 615.74,
+  "chandelier": 678.44,
+  "fib_targets": []
+ },
  "generated_for": "detail",
  "overlays": [
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
+   "label": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the",
    "value": {
-    "headline": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
+    "headline": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798758811,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html?.tsrc=rss",
+    "ts": 1798843020,
+    "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html?.tsrc=rss"
+     "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2027-01-01",
+   "as_of": "2027-01-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Anthropic's privacy problem just hit Wall Street",
+   "label": "Meta (META) Stock Looks Like A Bargain On Earnings",
    "value": {
-    "headline": "Anthropic's privacy problem just hit Wall Street",
+    "headline": "Meta (META) Stock Looks Like A Bargain On Earnings",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798754849,
-    "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html?.tsrc=rss",
+    "ts": 1798837675,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/meta-meta-stock-looks-bargain-210755065.html?.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html?.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/meta-meta-stock-looks-bargain-210755065.html?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2027-01-01",
+   "as_of": "2027-01-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "The 2027 AI trade: Buy intelligence, question infrastructure",
+   "label": "Opinion: “Meta Could Benefit From an AI Bust,” per Dan Niles. Here Are His Other 2027 Picks",
    "value": {
-    "headline": "The 2027 AI trade: Buy intelligence, question infrastructure",
+    "headline": "Opinion: “Meta Could Benefit From an AI Bust,” per Dan Niles. Here Are His Other 2027 Picks",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798752492,
-    "url": "https://finance.yahoo.com/video/the-2027-ai-trade-buy-intelligence-question-infrastructure-212812917.html?.tsrc=rss",
+    "ts": 1798837501,
+    "url": "https://www.tikr.com/blog/opinion-meta-could-benefit-from-an-ai-bust-per-dan-niles-here-are-his-other-2027-picks?ref=yahoofinance&tlnk=yf-270101-3f772mxp&.tsrc=rss",
     "urls": [
-     "https://finance.yahoo.com/video/the-2027-ai-trade-buy-intelligence-question-infrastructure-212812917.html?.tsrc=rss"
+     "https://www.tikr.com/blog/opinion-meta-could-benefit-from-an-ai-bust-per-dan-niles-here-are-his-other-2027-picks?ref=yahoofinance&tlnk=yf-270101-3f772mxp&.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2027-01-01",
+   "as_of": "2027-01-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans “at Building Businesses” Before Zuckerberg Testifies",
+   "label": "What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?",
    "value": {
-    "headline": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans “at Building Businesses” Before Zuckerberg Testifies",
+    "headline": "What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798752027,
-    "url": "https://www.tikr.com/blog/bad-timing-for-meta-its-ai-chief-says-ai-will-beat-humans-at-building-businesses-before-zuckerberg-testifies?ref=yahoofinance&tlnk=yf-261231-m9cxr2m4&.tsrc=rss",
+    "ts": 1798834021,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-platforms-meta-discovery-200701647.html?.tsrc=rss",
     "urls": [
-     "https://www.tikr.com/blog/bad-timing-for-meta-its-ai-chief-says-ai-will-beat-humans-at-building-businesses-before-zuckerberg-testifies?ref=yahoofinance&tlnk=yf-261231-m9cxr2m4&.tsrc=rss"
+     "https://finance.yahoo.com/markets/stocks/articles/could-meta-platforms-meta-discovery-200701647.html?.tsrc=rss"
     ]
    },
-   "severity": "info",
-   "as_of": "2027-01-01",
+   "severity": "warn",
+   "as_of": "2027-01-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "catalyst",
-   "label": "Netflix Stock At Half Off Was Never The Bottom",
+   "label": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in 2027",
    "value": {
-    "headline": "Netflix Stock At Half Off Was Never The Bottom",
+    "headline": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in 2027",
     "sources": [
      "yahoo_us"
     ],
     "source_count": 1,
-    "ts": 1798744202,
-    "url": "https://www.trefis.com/stock/nflx/articles/640788/netflix-stock-at-half-off-was-never-the-bottom/2026-12-31?.tsrc=rss",
+    "ts": 1798830901,
+    "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/?.tsrc=rss",
     "urls": [
-     "https://www.trefis.com/stock/nflx/articles/640788/netflix-stock-at-half-off-was-never-the-bottom/2026-12-31?.tsrc=rss"
+     "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/?.tsrc=rss"
     ]
    },
    "severity": "info",
-   "as_of": "2027-01-01",
+   "as_of": "2027-01-02",
    "note": "新聞催化為資訊性 overlay，高 buzz 常為已漲後報導，需回測"
   },
   {
    "source": "news",
    "kind": "sentiment",
-   "label": "新聞聲量 20 則（最高 1 來源確認）",
+   "label": "新聞聲量 18 則（最高 1 來源確認）",
    "value": {
-    "headline_count": 20,
+    "headline_count": 18,
     "max_source_count": 1,
     "distinct_sources": [
      "yahoo_us"
     ]
    },
    "severity": "info",
-   "as_of": "2027-01-01",
+   "as_of": "2027-01-02",
    "note": "多來源新聞聚合（buzz）為資訊性情緒 overlay；高聲量常為已漲後，需回測"
   },
   {
    "source": "hackernews",
    "kind": "sentiment",
-   "label": "HN 討論熱度 20 篇 / 52 分 / 12 留言",
+   "label": "HN 討論熱度 20 篇 / 204 分 / 66 留言",
    "value": {
     "metric": "hn_buzz",
-    "points": 52,
-    "comments": 12,
+    "points": 204,
+    "comments": 66,
     "n": 20,
     "window_hours": 72
    },
    "severity": "info",
-   "as_of": "2027-01-01",
+   "as_of": "2027-01-02",
    "note": "Hacker News 討論熱度＝科技圈關注度，非看多訊號；高度反指標風險，僅科技類股適用，資訊性 overlay，需回測驗證後才加權"
   },
   {
@@ -708,7 +731,7 @@
     "elevated": false
    },
    "severity": "warn",
-   "as_of": "2027-01-01",
+   "as_of": "2027-01-02",
    "note": "交割失敗(FTD)持續/偏高為資訊性籌碼面 overlay：可能反映結算壓力/軋空燃料，但放空沉重或已大跌的標的本就常態偏高 — 非買進訊號，需回測驗證後才加權"
   }
  ]
